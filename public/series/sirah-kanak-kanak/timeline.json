@@ -1,0 +1,108 @@
+{
+ "birthYear": 570,
+ "phases": [
+  {
+   "id": "latar",
+   "hue": 30,
+   "start": "ep1",
+   "ms": "Sebelum kelahiran",
+   "en": "Before the birth"
+  },
+  {
+   "id": "kelahiran",
+   "hue": 15,
+   "start": "ep4",
+   "ms": "Kelahiran & kanak-kanak",
+   "en": "Birth & childhood"
+  },
+  {
+   "id": "remaja",
+   "hue": 195,
+   "start": "ep7",
+   "ms": "Remaja & dewasa muda",
+   "en": "Youth & early adulthood"
+  },
+  {
+   "id": "wahyu",
+   "hue": 255,
+   "start": "ep11",
+   "ms": "Wahyu pertama",
+   "en": "The first revelation"
+  },
+  {
+   "id": "dakwah",
+   "hue": 140,
+   "start": "ep16",
+   "ms": "Dakwah rahsia & terbuka",
+   "en": "Secret & open call"
+  },
+  {
+   "id": "tekanan",
+   "hue": 350,
+   "start": "ep18",
+   "ms": "Tekanan & penyiksaan",
+   "en": "Pressure & persecution"
+  },
+  {
+   "id": "habsyah",
+   "hue": 300,
+   "start": "ep21",
+   "ms": "Hijrah ke Habsyah",
+   "en": "Migration to Abyssinia"
+  },
+  {
+   "id": "hamzah-umar",
+   "hue": 165,
+   "start": "ep23",
+   "ms": "Hamzah & Umar memeluk Islam",
+   "en": "Hamzah & Umar embrace Islam"
+  },
+  {
+   "id": "boikot",
+   "hue": 85,
+   "start": "ep25",
+   "ms": "Boikot",
+   "en": "The boycott"
+  },
+  {
+   "id": "duka",
+   "hue": 225,
+   "start": "ep26",
+   "ms": "Tahun kesedihan & Taif",
+   "en": "Year of sorrow & Ta'if"
+  },
+  {
+   "id": "isra",
+   "hue": 45,
+   "start": "ep28",
+   "ms": "Isra' & Mi'raj",
+   "en": "Isra' & Mi'raj"
+  }
+ ],
+ "years": {
+  "ep1": 570,
+  "ep4": 570,
+  "ep5": 576,
+  "ep6": 578,
+  "ep7": 582,
+  "ep8": 585,
+  "ep9": 595,
+  "ep10": 605,
+  "ep11": 610,
+  "ep13": 610,
+  "ep15": 610,
+  "ep16": 611,
+  "ep17": 613,
+  "ep18": 613,
+  "ep19": 614,
+  "ep20": 614,
+  "ep21": 614,
+  "ep22": 614,
+  "ep23": 615,
+  "ep24": 615,
+  "ep25": 616,
+  "ep26": 619,
+  "ep27": 619,
+  "ep28": 621
+ }
+}

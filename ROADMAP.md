@@ -16,7 +16,7 @@
 
 ## Next
 1. **More episodes.** All 49 episodes of Sirah Impak Sosial now have notes. Sirah Kanak-kanak is complete (28 of 28). Later series: Tadabbur Impak Sosial (4 videos), then picks from Kuliah Khas.
-   Reuse hadith already verified in the first series with `scripts/reuse_hadith.py`. Add Sirah Kanak-kanak to `TIMELINE_SERIES` once it has a `timeline.json`.
+   Reuse hadith already verified in the first series with `scripts/reuse_hadith.py`.
 2. **English notes.** The interface is bilingual. Notes are translated per episode as `notes.en.json` (`scripts/english_notes.py`); every episode so far has one; new episodes need theirs added.
 3. Notes for Sirah Impak Sosial are complete (49 of 49 done). Sirah Kanak-kanak: 28 of 28 (new hadith unverified, see notes).
 4. Hadith verification: work through [docs/hadith-review.md](docs/hadith-review.md), checking Arabic text, source and
