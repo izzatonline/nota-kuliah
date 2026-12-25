@@ -135,13 +135,14 @@
    "kind": "hadith",
    "ref": "Orang paling dekat dengan Nabi SAW ialah yang terbaik akhlaknya",
    "t": 395,
-   "arabic": null,
+   "arabic": "إِنَّ مِنْ أَحَبِّكُمْ إِلَىَّ وَأَقْرَبِكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ أَحَاسِنَكُمْ أَخْلاَقًا وَإِنَّ أَبْغَضَكُمْ إِلَىَّ وَأَبْعَدَكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ الثَّرْثَارُونَ وَالْمُتَشَدِّقُونَ وَالْمُتَفَيْهِقُونَ",
    "translation": "Orang yang paling aku kasihi dan paling hampir denganku pada hari kiamat ialah yang terbaik akhlaknya. Orang yang paling aku benci dan paling jauh daripadaku ialah yang banyak cakap tanpa ilmu, yang membesar-besarkan diri dalam bicara dan yang sombong dalam bicara.",
    "context": "Ustaz membacakannya sebagai peringatan tentang menahan lidah, terutama di media sosial.",
-   "narrator": "Abdullah bin Amr",
-   "source": "Imam At-Tirmidhi",
-   "grade": null,
-   "verified": false
+   "narrator": "Jabir bin Abdullah RA",
+   "source": "Jami' at-Tirmidhi 2018 (Kitab 27, Hadis 124)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2018"
   },
   {
    "id": "q53-1",
@@ -364,13 +365,14 @@
    "kind": "hadith",
    "ref": "Jibril menyampaikan berita gembira pengislaman Umar",
    "t": 4565,
-   "arabic": null,
+   "arabic": "لَمَّا أَسْلَمَ عُمَرُ نَزَلَ جِبْرِيلُ فَقَالَ يَا مُحَمَّدُ لَقَدِ اسْتَبْشَرَ أَهْلُ السَّمَاءِ بِإِسْلاَمِ عُمَرَ",
    "translation": "Apabila Umar memeluk Islam, Jibril turun dan berkata: Wahai Muhammad, penduduk langit bergembira dengan pengislaman Umar.",
    "context": "Ustaz menyebutnya sebagai riwayat Ibn Abbas yang terdapat dalam buku-buku tafsir.",
    "narrator": "Ibn Abbas",
-   "source": "Buku-buku tafsir (menurut ustaz)",
-   "grade": null,
-   "verified": false
+   "source": "Sunan Ibn Majah 103 (Muqaddimah, Hadis 103)",
+   "grade": "Daif (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/ibnmajah:103"
   },
   {
    "id": "h5",

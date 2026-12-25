@@ -128,13 +128,14 @@
    "kind": "hadith",
    "ref": "Hadis Abu Hurairah: lapangkan masa untuk ibadah",
    "t": 225,
-   "arabic": "يَا ابْنَ آدَمَ تَفَرَّغْ لِعِبَادَتِي أَمْلَأْ صَدْرَكَ غِنًى وَأَسُدَّ فَقْرَكَ، وَإِلَّا تَفْعَلْ مَلَأْتُ يَدَيْكَ شُغْلًا وَلَمْ أَسُدَّ فَقْرَكَ",
+   "arabic": "يَا ابْنَ آدَمَ تَفَرَّغْ لِعِبَادَتِي أَمْلأْ صَدْرَكَ غِنًى وَأَسُدَّ فَقْرَكَ وَإِلاَّ تَفْعَلْ مَلأْتُ يَدَيْكَ شُغْلاً وَلَمْ أَسُدَّ فَقْرَكَ",
    "translation": "Wahai anak Adam, lapangkanlah dirimu untuk beribadah kepada-Ku, nescaya Aku penuhkan dadamu dengan rasa cukup dan menutup kefakiranmu. Jika tidak, Aku penuhi tanganmu dengan kesibukan dan tidak menutup kefakiranmu.",
    "context": "Ustaz menghubungkannya dengan hadis lain bahawa orang yang hanya memikirkan dunia akan melihat kefakiran di antara dua matanya.",
    "narrator": "Abu Hurairah RA",
-   "source": "Tirmidhi, Ibn Majah, Ahmad",
-   "grade": "Sahih",
-   "verified": false
+   "source": "Jami' at-Tirmidhi 2466 (Kitab 37, Hadis 52)",
+   "grade": "Hasan (Darussalam); ustaz: Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2466"
   },
   {
    "id": "q20-132",

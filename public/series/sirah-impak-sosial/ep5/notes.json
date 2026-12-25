@@ -172,15 +172,16 @@
   {
    "id": "h4",
    "kind": "hadith",
-   "ref": "Aku dilahirkan pada tahun Gajah",
+   "ref": "Nabi SAW dilahirkan pada tahun Gajah",
    "t": 677,
-   "arabic": null,
-   "translation": "Nabi SAW bersabda bahawa baginda dilahirkan pada tahun Gajah.",
+   "arabic": "وُلِدْتُ أَنَا وَرَسُولُ اللَّهِ، صلى الله عليه وسلم عَامَ الْفِيلِ",
+   "translation": "Qais bin Makhramah berkata: aku dan Rasulullah SAW dilahirkan pada tahun Gajah.",
    "context": "Ustaz menyatakan sejarawan dan pengkaji sirah bersetuju tahun lahir ialah tahun Gajah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Al-Bayhaqi",
-   "grade": null,
-   "verified": false
+   "narrator": "Qais bin Makhramah RA",
+   "source": "Jami' at-Tirmidhi 3619 (Kitab 49, Hadis 15)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3619"
   },
   {
    "id": "h6",
@@ -214,13 +215,14 @@
    "kind": "hadith",
    "ref": "Dipanggil pada hari kiamat dengan nama dan nama ayah",
    "t": 2010,
-   "arabic": null,
+   "arabic": "إِنَّكُمْ تُدْعَوْنَ يَوْمَ الْقِيَامَةِ بِأَسْمَائِكُمْ وَأَسْمَاءِ آبَائِكُمْ فَأَحْسِنُوا أَسْمَاءَكُمْ",
    "translation": "Nabi SAW bersabda bahawa pada hari kiamat kamu akan dipanggil dengan nama kamu dan nama ayah kamu, maka perelokkanlah nama kamu.",
    "context": "Ustaz menyebut sanadnya baik, dan menyimpulkan nama itu penting dan nama ayah tidak patut ditukar.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Abu Dawud dan Al-Bayhaqi",
-   "grade": "Sanad baik (disebut ustaz)",
-   "verified": false
+   "narrator": "Abu Ad-Darda' RA",
+   "source": "Sunan Abi Dawud 4948 (Kitab 43, Hadis 176)",
+   "grade": "Daif (Al-Albani); ustaz: sanad baik",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/abudawud:4948"
   },
   {
    "id": "h9",

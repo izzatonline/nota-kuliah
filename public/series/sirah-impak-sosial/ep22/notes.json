@@ -141,14 +141,15 @@
    "kind": "hadith",
    "ref": "Sebaik-baik doa ialah doa hari Arafah",
    "t": 1257,
-   "arabic": null,
+   "arabic": "خَيْرُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ",
    "translation": "Sebaik-baik doa ialah doa pada hari Arafah.",
    "context": "Ustaz menyatakan hadis ini dikatakan diriwayatkan oleh Imam Tirmidhi.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Imam Tirmidhi",
-   "grade": null,
-   "verified": false,
-   "dua": "adab-arafah"
+   "narrator": "Amr bin Shu'aib, daripada ayahnya, daripada datuknya",
+   "source": "Jami' at-Tirmidhi 3585 (Kitab 48, Hadis 216)",
+   "grade": "Daif (Darussalam); Tirmidhi: Hasan gharib",
+   "verified": true,
+   "dua": "adab-arafah",
+   "sourceUrl": "https://sunnah.com/tirmidhi:3585"
   },
   {
    "id": "q2-201",
@@ -178,13 +179,14 @@
    "kind": "hadith",
    "ref": "Pertemuan Nabi SAW dengan Ibrahim AS di langit ketujuh",
    "t": 2106,
-   "arabic": null,
+   "arabic": "مَرْحَبًا بِالاِبْنِ الصَّالِحِ وَالنَّبِيِّ الصَّالِحِ … يَا مُحَمَّدُ أَقْرِئْ أُمَّتَكَ مِنِّي السَّلاَمَ",
    "translation": "Aku masuk lalu melihat Ibrahim; dia menyambutku dengan 'selamat datang wahai nabi yang soleh dan anak yang soleh', dan berpesan, 'Sampaikan salamku kepada umatmu.'",
    "context": "Digabungkan daripada beberapa riwayat; bahagian pesan salam daripada Tirmidhi.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Tirmidhi",
-   "grade": null,
-   "verified": false
+   "narrator": "Malik bin Sa'sa'ah RA; Abdullah bin Mas'ud RA",
+   "source": "Sahih al-Bukhari 3887 (Kitab 63, Hadis 112); pesan salam: Jami' at-Tirmidhi 3462 (Kitab 48, Hadis 93)",
+   "grade": "Sambutan: Sahih. Pesan salam: Daif (Darussalam); Tirmidhi: Hasan gharib",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3887"
   },
   {
    "id": "q2-129",
@@ -203,13 +205,14 @@
    "kind": "hadith",
    "ref": "Syurga tanahnya harum dan zikir menyuburkannya",
    "t": 2304,
-   "arabic": null,
+   "arabic": "وَأَخْبِرْهُمْ أَنَّ الْجَنَّةَ طَيِّبَةُ التُّرْبَةِ عَذْبَةُ الْمَاءِ وَأَنَّهَا قِيعَانٌ وَأَنَّ غِرَاسَهَا سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ",
    "translation": "Beritahu mereka bahawa syurga tanahnya harum, airnya segar dan ia tanah lapang yang tanamannya ialah Subhanallah, Alhamdulillah, La ilaha illallah, Allahu Akbar.",
    "context": "Pesan Ibrahim kepada umat Nabi Muhammad SAW.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Tirmidhi",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Mas'ud RA",
+   "source": "Jami' at-Tirmidhi 3462 (Kitab 48, Hadis 93)",
+   "grade": "Daif (Darussalam); Tirmidhi: Hasan gharib",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3462"
   },
   {
    "id": "h5",

@@ -122,13 +122,14 @@
    "kind": "hadith",
    "ref": "Tujuh orang yang pertama menzahirkan Islam",
    "t": 402,
-   "arabic": null,
-   "translation": "Tujuh orang yang pertama menzahirkan Islam ialah Rasulullah SAW, Abu Bakar, Ammar dan ibunya Sumayyah, Suhaib dan Bilal; Nabi SAW dilindungi melalui bapa saudaranya dan Abu Bakar melalui kaumnya, manakala yang lain dipakaikan baju besi dan dijemur di panas, kecuali Bilal yang tidak mempedulikan dirinya demi Allah.",
-   "context": "Hadis Ibn Mas'ud yang dinyatakan sahih dalam Sunan Ibn Majah.",
+   "arabic": "كَانَ أَوَّلَ مَنْ أَظْهَرَ إِسْلاَمَهُ سَبْعَةٌ رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَبُو بَكْرٍ وَعَمَّارٌ وَأُمُّهُ سُمَيَّةُ وَصُهَيْبٌ وَبِلاَلٌ وَالْمِقْدَادُ … فَأَمَّا رَسُولُ اللَّهِ صلى الله عليه وسلم فَمَنَعَهُ اللَّهُ بِعَمِّهِ أَبِي طَالِبٍ وَأَمَّا أَبُو بَكْرٍ فَمَنَعَهُ اللَّهُ بِقَوْمِهِ وَأَمَّا سَائِرُهُمْ فَأَخَذَهُمُ الْمُشْرِكُونَ وَأَلْبَسُوهُمْ أَدْرَاعَ الْحَدِيدِ وَصَهَرُوهُمْ فِي الشَّمْسِ فَمَا مِنْهُمْ مِنْ أَحَدٍ إِلاَّ وَقَدْ وَاتَاهُمْ عَلَى مَا أَرَادُوا إِلاَّ بِلاَلاً فَإِنَّهُ قَدْ هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ",
+   "translation": "Tujuh orang yang pertama menzahirkan Islam ialah Rasulullah SAW, Abu Bakar, Ammar dan ibunya Sumayyah, Suhaib, Bilal dan Miqdad. Nabi SAW dilindungi melalui bapa saudaranya dan Abu Bakar melalui kaumnya. Yang lain dipakaikan baju besi dan dijemur di panas. Di bawah seksaan itu mereka menuruti kehendak musyrikin, kecuali Bilal yang tidak mempedulikan dirinya demi Allah.",
+   "context": "Hadis Ibn Mas'ud yang dinyatakan ustaz sebagai sahih dalam Sunan Ibn Majah.",
    "narrator": "Abdullah bin Mas'ud",
-   "source": "Sunan Ibn Majah",
-   "grade": "Sahih",
-   "verified": false
+   "source": "Sunan Ibn Majah 150 (Muqaddimah, Hadis 150)",
+   "grade": "Hasan (Darussalam); ustaz: Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/ibnmajah:150"
   },
   {
    "id": "h1",

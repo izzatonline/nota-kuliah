@@ -262,13 +262,14 @@
    "kind": "hadith",
    "ref": "Jibril solat bersama Nabi dalam dua hari: awal dan akhir waktu",
    "t": 3775,
-   "arabic": null,
+   "arabic": "أَمَّنِي جِبْرِيلُ عَلَيْهِ السَّلاَمُ عِنْدَ الْبَيْتِ مَرَّتَيْنِ فَصَلَّى الظُّهْرَ فِي الأُولَى مِنْهُمَا حِينَ كَانَ الْفَىْءُ مِثْلَ الشِّرَاكِ ثُمَّ صَلَّى الْعَصْرَ حِينَ كَانَ كُلُّ شَيْءٍ مِثْلَ ظِلِّهِ ثُمَّ صَلَّى الْمَغْرِبَ حِينَ وَجَبَتِ الشَّمْسُ وَأَفْطَرَ الصَّائِمُ ثُمَّ صَلَّى الْعِشَاءَ حِينَ غَابَ الشَّفَقُ … ثُمَّ الْتَفَتَ إِلَىَّ جِبْرِيلُ فَقَالَ يَا مُحَمَّدُ هَذَا وَقْتُ الأَنْبِيَاءِ مِنْ قَبْلِكَ. وَالْوَقْتُ فِيمَا بَيْنَ هَذَيْنِ الْوَقْتَيْنِ",
    "translation": "Nabi SAW menceritakan bahawa Jibril solat zuhur bersamanya ketika matahari tergelincir, asar ketika bayang sama panjang, maghrib ketika orang berbuka puasa, dan isyak ketika cahaya merah hilang. Pada hari kedua dia solat pada hujung waktu, lalu berkata, inilah waktu para Nabi sebelummu, dan waktu solat berada antara kedua-dua waktu ini.",
    "context": "Ustaz menyebut kursus dua hari ini cara belajar yang sangat berkesan, dan tidak membincangkan perbezaan fiqah waktu maghrib dan isyak.",
    "narrator": "Ibn Abbas RA",
-   "source": "Sunan Abu Dawud dan Tirmidhi",
-   "grade": "Hasan (disebut ustaz)",
-   "verified": false
+   "source": "Jami' at-Tirmidhi 149 (Kitab 2, Hadis 1)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:149"
   },
   {
    "id": "h12",

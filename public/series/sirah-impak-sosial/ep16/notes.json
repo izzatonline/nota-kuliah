@@ -156,15 +156,16 @@
   {
    "id": "h3",
    "kind": "hadith",
-   "ref": "Hajar Aswad menjadi hitam kerana dosa orang musyrik",
+   "ref": "Hajar Aswad menjadi hitam kerana dosa manusia",
    "t": 1758,
-   "arabic": null,
-   "translation": "Hajar Aswad turun dari syurga lebih putih daripada salji, lalu menjadi hitam kerana dosa orang-orang musyrik.",
-   "context": "Ustaz menyebut ulama berbeza tentang kekuatan tambahan riwayat 'dosa orang musyrik'.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Imam Ahmad",
-   "grade": null,
-   "verified": false
+   "arabic": "نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ",
+   "translation": "Hajar Aswad turun dari syurga lebih putih daripada susu, lalu dihitamkan oleh dosa anak Adam.",
+   "context": "Ustaz menyampaikannya daripada riwayat Imam Ahmad dengan lafaz 'lebih putih daripada salji' dan 'dosa orang musyrik', dan menyebut ulama berbeza tentang kekuatan tambahan 'dosa orang musyrik'. Lafaz di sini daripada Tirmidhi.",
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Jami' at-Tirmidhi 877 (Kitab 9, Hadis 70)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:877"
   },
   {
    "id": "h4",

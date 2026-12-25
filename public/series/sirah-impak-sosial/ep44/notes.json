@@ -207,13 +207,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW menawarkan diri kepada kabilah",
    "t": 1372,
-   "arabic": null,
+   "arabic": "كَانَ النَّبِيُّ صلى الله عليه وسلم يَعْرِضُ نَفْسَهُ بِالْمَوْقِفِ فَقَالَ أَلاَ رَجُلٌ يَحْمِلُنِي إِلَى قَوْمِهِ فَإِنَّ قُرَيْشًا قَدْ مَنَعُونِي أَنْ أُبَلِّغَ كَلاَمَ رَبِّي",
    "translation": "Jabir RA meriwayatkan bahawa Nabi SAW menawarkan dirinya di tempat perhimpunan musim haji, bertanya adakah seseorang yang mahu membawanya ke dalam kaumnya kerana Quraish menghalangnya menyampaikan kalam Tuhannya.",
    "context": "Ustaz menyebut riwayat ini sahih dan menerangkan konsep kabilah tidak boleh bertukar sokongan kecuali dalam keadaan jarang.",
    "narrator": "Jabir RA",
-   "source": "Tirmidhi",
-   "grade": "sahih",
-   "verified": false
+   "source": "Jami' at-Tirmidhi 2925 (Kitab 45, Hadis 51)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2925"
   },
   {
    "id": "h2",
