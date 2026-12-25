@@ -150,13 +150,14 @@
    "kind": "hadith",
    "ref": "Orang yang bergaul dengan manusia dan bersabar",
    "t": 879,
-   "arabic": null,
+   "arabic": "الْمُسْلِمَ إِذَا كَانَ يُخَالِطَ النَّاسَ وَيَصْبِرُ عَلَى أَذَاهُمْ خَيْرٌ مِنَ الْمُسْلِمِ الَّذِي لاَ يُخَالِطُ النَّاسَ وَلاَ يَصْبِرُ عَلَى أَذَاهُمْ",
    "translation": "Orang yang bergaul dengan manusia dan bersabar dengan sakitnya bergaul itu lebih baik daripada orang yang tidak bergaul dan tidak bersabar dengan sakitnya.",
    "context": "Ustaz menyebut hadis ini ketika menerangkan sifat pendakwah, dengan nada bahawa hari ini kita dapat merasakan sakitnya melalui ruang komen.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Seorang sahabat Nabi SAW (nama tidak disebut)",
+   "source": "Jami' at-Tirmidhi 2507 (Kitab 37, Hadis 93)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2507"
   },
   {
    "id": "h2",
@@ -177,13 +178,14 @@
    "kind": "hadith",
    "ref": "Aisyah: Abdullah bin Ummi Maktum dan Surah Abasa",
    "t": 1409,
-   "arabic": null,
-   "translation": "Aisyah RA berkata ayat Abasa turun tentang Abdullah bin Ummi Maktum yang buta; dia datang kepada Nabi meminta diajar dan disucikan ketika Nabi sedang bercakap dengan pembesar Quraish, lalu Nabi berkerut dahi dan menyambung percakapannya.",
+   "arabic": "فِي ابْنِ أُمِّ مَكْتُومٍ الأَعْمَى أَتَى رَسُولَ اللَّهِ صلى الله عليه وسلم فَجَعَلَ يَقُولُ يَا رَسُولَ اللَّهِ أَرْشِدْنِي وَعِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم رَجُلٌ مِنْ عُظَمَاءِ الْمُشْرِكِينَ فَجَعَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُعْرِضُ عَنْهُ وَيُقْبِلُ عَلَى الآخَرِ",
+   "translation": "Aisyah RA berkata surah 'Abasa turun tentang Ibn Ummi Maktum yang buta. Dia datang kepada Rasulullah SAW dan berkata: wahai Rasulullah, tunjukilah aku. Ketika itu ada seorang pembesar musyrikin bersama baginda, lalu baginda berpaling daripadanya dan menghadap orang itu.",
    "context": "Ustaz menyebut Nabi menerima teguran itu tanpa justifikasi dan menyambut Abdullah dengan memuliakannya.",
    "narrator": "Aisyah RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Jami' at-Tirmidhi 3331 (Kitab 47, Hadis 383)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3331"
   },
   {
    "id": "q80-1",
@@ -238,13 +240,14 @@
    "kind": "hadith",
    "ref": "Ka'ab bin Malik mendoakan As'ad bin Zurarah",
    "t": 3452,
-   "arabic": null,
+   "arabic": "إِذَا سَمِعَ النِّدَاءَ، يَوْمَ الْجُمُعَةِ تَرَحَّمَ لأَسْعَدَ بْنِ زُرَارَةَ. فَقُلْتُ لَهُ إِذَا سَمِعْتَ النِّدَاءَ، تَرَحَّمْتَ لأَسْعَدَ بْنِ زُرَارَةَ قَالَ لأَنَّهُ أَوَّلُ مَنْ جَمَّعَ بِنَا فِي هَزْمِ النَّبِيتِ مِنْ حَرَّةِ بَنِي بَيَاضَةَ فِي نَقِيعٍ يُقَالُ لَهُ نَقِيعُ الْخَضِمَاتِ. قُلْتُ كَمْ أَنْتُمْ يَوْمَئِذٍ قَالَ أَرْبَعُونَ",
    "translation": "Abdul Rahman bin Ka'ab bin Malik meriwayatkan bahawa apabila Ka'ab mendengar azan Jumaat dia mendoakan rahmat untuk As'ad bin Zurarah, kerana dialah orang pertama yang mengumpulkan mereka untuk solat Jumaat di Naqi' al-Khadimat sebanyak empat puluh orang.",
    "context": "Ustaz menyebut perbezaan mazhab tentang bilangan minimum solat Jumaat dan konteks fiqh minoriti.",
-   "narrator": "Abdul Rahman bin Ka'ab bin Malik",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Ka'ab bin Malik RA",
+   "source": "Sunan Abi Dawud 1069 (Kitab 2, Hadis 680)",
+   "grade": "Hasan (Al-Albani)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/abudawud:1069"
   },
   {
    "id": "q62-9",

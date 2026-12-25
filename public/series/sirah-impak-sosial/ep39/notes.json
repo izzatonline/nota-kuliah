@@ -135,14 +135,15 @@
    "kind": "hadith",
    "ref": "Doa memohon perlindungan daripada hilangnya nikmat",
    "t": 116,
-   "arabic": "اللهم إني أعوذ بك من زوال نعمتك وتحول عافيتك وفجاءة نقمتك وجميع سخطك",
+   "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
    "translation": "Ya Allah, aku berlindung kepada-Mu daripada hilangnya nikmat-Mu, berubahnya kesejahteraan-Mu, kemurkaan-Mu yang datang tiba-tiba, dan seluruh kemurkaan-Mu.",
    "context": "Doa yang Nabi SAW ajar apabila kita menikmati nikmat dan bimbang ia hilang.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false,
-   "dua": "nikmat"
+   "narrator": "Abdullah bin Umar RA",
+   "source": "Sahih Muslim 2739 (Kitab 49, Hadis 8)",
+   "grade": "Sahih",
+   "verified": true,
+   "dua": "nikmat",
+   "sourceUrl": "https://sunnah.com/muslim:2739"
   },
   {
    "id": "h1",
@@ -316,13 +317,14 @@
    "kind": "hadith",
    "ref": "Kaum berkuku tembaga",
    "t": 3129,
-   "arabic": null,
+   "arabic": "لَمَّا عُرِجَ بِي مَرَرْتُ بِقَوْمٍ لَهُمْ أَظْفَارٌ مِنْ نُحَاسٍ يَخْمِشُونَ وُجُوهَهُمْ وَصُدُورَهُمْ فَقُلْتُ مَنْ هَؤُلاَءِ يَا جِبْرِيلُ قَالَ هَؤُلاَءِ الَّذِينَ يَأْكُلُونَ لُحُومَ النَّاسِ وَيَقَعُونَ فِي أَعْرَاضِهِمْ",
    "translation": "Aku melewati satu kaum yang mempunyai kuku tembaga, mereka mencakar muka dan dada mereka sendiri. Jibril berkata: mereka orang yang memakan daging manusia dan mencemarkan kehormatan mereka.",
    "context": "Dikaitkan dengan larangan mengumpat dalam Surah Al-Hujurat.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Anas bin Malik RA",
+   "source": "Sunan Abi Dawud 4878 (Kitab 43, Hadis 106)",
+   "grade": "Sahih (Al-Albani)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/abudawud:4878"
   },
   {
    "id": "q49-12",
@@ -376,13 +378,14 @@
    "kind": "hadith",
    "ref": "Susu, madu dan arak",
    "t": 3668,
-   "arabic": null,
-   "translation": "Dibawa kepada Nabi SAW bekas berisi susu, madu dan arak. Baginda mengambil susu dan meminumnya, lalu Jibril berkata: engkau telah memilih fitrah.",
+   "arabic": "فَأُتِيتُ بِثَلاَثَةِ أَقْدَاحٍ، قَدَحٌ فِيهِ لَبَنٌ، وَقَدَحٌ فِيهِ عَسَلٌ، وَقَدَحٌ فِيهِ خَمْرٌ، فَأَخَذْتُ الَّذِي فِيهِ اللَّبَنُ فَشَرِبْتُ فَقِيلَ لِي أَصَبْتَ الْفِطْرَةَ أَنْتَ وَأُمَّتُكَ",
+   "translation": "Dibawa kepadaku tiga bekas: susu, madu dan arak. Aku mengambil susu dan meminumnya, lalu dikatakan kepadaku: engkau telah menepati fitrah, engkau dan umatmu.",
    "context": "Perbezaan kecil pada item yang ditawarkan antara dua riwayat.",
    "narrator": "Anas bin Malik RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 5610 (Kitab 74, Hadis 36)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5610"
   },
   {
    "id": "h20",

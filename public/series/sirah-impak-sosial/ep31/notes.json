@@ -351,14 +351,15 @@
    "kind": "hadith",
    "ref": "Doa Nabi SAW untuk menguatkan Islam dengan Umar atau Abu Jahal",
    "t": 4264,
-   "arabic": null,
+   "arabic": "اللَّهُمَّ أَعِزَّ الإِسْلاَمَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ بِأَبِي جَهْلٍ أَوْ بِعُمَرَ بْنِ الْخَطَّابِ",
    "translation": "Ya Allah, kuatkan Islam dengan salah seorang daripada dua lelaki yang paling Engkau cintai, Umar bin al-Khattab atau Amr bin Hisham.",
    "context": "Ustaz menyebut doa ini ketika Umar membaca Surah Taha dan terkesan dengan firman Allah yang memilihnya.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false,
-   "dua": "umar"
+   "narrator": "Abdullah bin Umar RA",
+   "source": "Jami' at-Tirmidhi 3681 (Kitab 49, Hadis 77)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "dua": "umar",
+   "sourceUrl": "https://sunnah.com/tirmidhi:3681"
   },
   {
    "id": "h3",
@@ -393,26 +394,28 @@
    "kind": "hadith",
    "ref": "Syaitan mengambil jalan lain daripada Umar",
    "t": 4917,
-   "arabic": null,
+   "arabic": "وَالَّذِي نَفْسِي بِيَدِهِ مَا لَقِيَكَ الشَّيْطَانُ قَطُّ سَالِكًا فَجًّا إِلاَّ سَلَكَ فَجًّا غَيْرَ فَجِّكَ",
    "translation": "Nabi SAW bersabda bahawa apabila Umar berjalan di satu jalan, syaitan akan mengambil jalan lain.",
    "context": "Ustaz mengaitkannya dengan perubahan Umar daripada orang yang digeruni kepada pembela Islam.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Sa'd bin Abi Waqqas RA",
+   "source": "Sahih al-Bukhari 3294 (Kitab 59, Hadis 103)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3294"
   },
   {
    "id": "h6",
    "kind": "hadith",
    "ref": "Jika ada nabi selepas Nabi SAW, tentu Umar",
    "t": 5232,
-   "arabic": null,
+   "arabic": "لَوْ كَانَ بَعْدِي نَبِيٌّ لَكَانَ عُمَرَ بْنَ الْخَطَّابِ",
    "translation": "Nabi SAW bersabda jika ada nabi selepas baginda, tentulah Umar orangnya.",
    "context": "Ustaz menyebutnya untuk menunjukkan kedudukan tinggi Umar, dan bahawa orang yang pernah jauh boleh menjadi sangat mulia.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Uqbah bin Amir RA",
+   "source": "Jami' at-Tirmidhi 3686 (Kitab 49, Hadis 82)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3686"
   }
  ],
  "books": [

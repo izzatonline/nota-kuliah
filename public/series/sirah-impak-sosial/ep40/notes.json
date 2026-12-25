@@ -135,13 +135,14 @@
    "kind": "hadith",
    "ref": "Kenyataan Anas bin Malik RA: hari paling gelap di Madinah",
    "t": 1047,
-   "arabic": null,
-   "translation": "Anas bin Malik RA menyebut hari paling gelap di Madinah ialah hari Nabi SAW wafat, ketika semua orang bermuram dan menangis.",
+   "arabic": "لَمَّا كَانَ الْيَوْمُ الَّذِي دَخَلَ فِيهِ رَسُولُ اللَّهِ صلى الله عليه وسلم الْمَدِينَةَ أَضَاءَ مِنْهَا كُلُّ شَيْءٍ فَلَمَّا كَانَ الْيَوْمُ الَّذِي مَاتَ فِيهِ أَظْلَمَ مِنْهَا كُلُّ شَيْءٍ",
+   "translation": "Pada hari Rasulullah SAW memasuki Madinah, segala-galanya di situ bercahaya. Pada hari baginda wafat, segala-galanya di situ menjadi gelap.",
    "context": "Ustaz menggunakannya untuk menggambarkan kesan besar kehilangan seorang tokoh yang memainkan semua peranan.",
    "narrator": "Anas bin Malik RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Jami' at-Tirmidhi 3618 (Kitab 49, Hadis 14)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3618"
   },
   {
    "id": "h10",
@@ -216,13 +217,14 @@
    "kind": "hadith",
    "ref": "Hadis: Islam seperti khemah, solat tiangnya",
    "t": 2485,
-   "arabic": null,
-   "translation": "Islam seperti khemah dan solat ialah tiangnya. Jika tiang patah, khemah tidak berdiri.",
-   "context": "Ustaz mengaitkannya dengan sebab solat tidak boleh ditinggalkan dalam apa keadaan sekalipun.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "رَأْسُ الأَمْرِ الإِسْلاَمُ وَعَمُودُهُ الصَّلاَةُ وَذِرْوَةُ سَنَامِهِ الْجِهَادُ",
+   "translation": "Kepala segala urusan ialah Islam, tiangnya solat, dan puncaknya jihad.",
+   "context": "Ustaz mengaitkannya dengan sebab solat tidak boleh ditinggalkan dalam apa keadaan sekalipun. Ustaz menghuraikannya dengan perumpamaan khemah: jika tiang patah, khemah tidak berdiri.",
+   "narrator": "Muaz bin Jabal RA",
+   "source": "Jami' at-Tirmidhi 2616 (Kitab 40, Hadis 11)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2616"
   },
   {
    "id": "q4-43",
@@ -240,13 +242,14 @@
    "kind": "hadith",
    "ref": "Hadis: dua sungai syurga dan dua sungai bumi",
    "t": 2624,
-   "arabic": null,
-   "translation": "Antara sungai yang Nabi SAW lihat ada dua sungai syurga dan dua sungai di bumi, iaitu Nil dan Furat. Sebahagian ulama menyebut dua sungai lagi ialah Salsabil dan sungai yang mengalir ke Al-Kawthar.",
-   "context": "Disebut sebagai makluman, ulama berbeza pendapat tentang butirannya.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "فِي أَصْلِهَا أَرْبَعَةُ أَنْهَارٍ نَهْرَانِ بَاطِنَانِ وَنَهْرَانِ ظَاهِرَانِ، فَسَأَلْتُ جِبْرِيلَ فَقَالَ أَمَّا الْبَاطِنَانِ فَفِي الْجَنَّةِ، وَأَمَّا الظَّاهِرَانِ النِّيلُ وَالْفُرَاتُ",
+   "translation": "Di pangkal Sidratul Muntaha ada empat sungai: dua yang tersembunyi dan dua yang zahir. Dua yang tersembunyi berada di syurga, dan dua yang zahir ialah Nil dan Furat.",
+   "context": "Disebut sebagai makluman, ulama berbeza pendapat tentang butirannya. Sebahagian ulama menyebut dua sungai syurga itu ialah Salsabil dan sungai yang mengalir ke Al-Kawthar.",
+   "narrator": "Malik bin Sa'sa'ah RA",
+   "source": "Sahih al-Bukhari 3207 (Kitab 59, Hadis 18)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3207"
   },
   {
    "id": "h12",
@@ -289,13 +292,14 @@
    "kind": "hadith",
    "ref": "Hadis Sidratul Muntaha: daun seperti telinga gajah",
    "t": 2978,
-   "arabic": null,
+   "arabic": "وَإِذَا وَرَقُهَا كَآذَانِ الْفِيَلَةِ وَإِذَا ثَمَرُهَا كَالْقِلاَلِ - قَالَ - فَلَمَّا غَشِيَهَا مِنْ أَمْرِ اللَّهِ مَا غَشِيَ تَغَيَّرَتْ فَمَا أَحَدٌ مِنْ خَلْقِ اللَّهِ يَسْتَطِيعُ أَنْ يَنْعَتَهَا مِنْ حُسْنِهَا",
    "translation": "Daun-daunnya seperti telinga gajah dan buahnya seperti tempayan besar. Apabila diselaputi urusan Allah, ia berubah rupa sehingga tiada makhluk yang mampu menggambarkan keindahannya.",
    "context": "Ustaz menyebut dalam riwayat lain Nabi SAW melihat warna-warna yang tidak dikenalinya.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Anas bin Malik RA",
+   "source": "Sahih Muslim 162a (Kitab 1, Hadis 316)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:162a"
   },
   {
    "id": "h14",

@@ -153,13 +153,14 @@
    "kind": "hadith",
    "ref": "Hadis amal terakhir",
    "t": 1709,
-   "arabic": null,
-   "translation": "Seseorang dibangkitkan dalam keadaan amalnya yang terakhir. Orang yang mati dalam ihram dibangkitkan dalam ihram.",
+   "arabic": "يُبْعَثُ كُلُّ عَبْدٍ عَلَى مَا مَاتَ عَلَيْهِ … اغْسِلُوهُ بِمَاءٍ وَسِدْرٍ، وَكَفِّنُوهُ فِي ثَوْبَيْنِ، وَلاَ تُحَنِّطُوهُ وَلاَ تُخَمِّرُوا رَأْسَهُ، فَإِنَّهُ يُبْعَثُ يَوْمَ الْقِيَامَةِ مُلَبِّيًا",
+   "translation": "Setiap hamba dibangkitkan dalam keadaan ketika dia mati. Tentang lelaki yang mati dalam ihram di Arafah: dia akan dibangkitkan pada hari kiamat dalam keadaan bertalbiah.",
    "context": "Ustaz mengajak kita bertanya apakah amal terakhir kita, kaitannya dengan orang yang berhenti bermakna selepas pencen.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Jabir bin Abdullah RA; Abdullah bin Abbas RA",
+   "source": "Sahih Muslim 2878a (Kitab 53, Hadis 101); kisah ihram: Sahih al-Bukhari 1265 (Kitab 23, Hadis 26)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2878a"
   },
   {
    "id": "q1-5",
@@ -190,26 +191,28 @@
    "kind": "hadith",
    "ref": "Hadis memuliakan tetamu",
    "t": 1937,
-   "arabic": null,
-   "translation": "Sesiapa yang beriman kepada hari akhirat hendaklah memuliakan tetamunya.",
+   "arabic": "وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+   "translation": "Sesiapa yang beriman kepada Allah dan hari akhirat hendaklah memuliakan tetamunya.",
    "context": "Menyambung iman dengan layanan kepada tetamu.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 6018 (Kitab 78, Hadis 49)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:6018"
   },
   {
    "id": "h13",
    "kind": "hadith",
    "ref": "Hadis ibu saudara sebelah ibu",
    "t": 2063,
-   "arabic": null,
+   "arabic": "الْخَالَةُ بِمَنْزِلَةِ الأُمِّ",
    "translation": "Kedudukan ibu saudara sebelah ibu seperti ibu kandung.",
    "context": "Salah satu cara berbakti kepada ibu yang telah meninggal ialah memuliakan ibu saudaranya.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Al-Bara' bin Azib RA",
+   "source": "Sahih al-Bukhari 2699 (Kitab 53, Hadis 9)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:2699"
   },
   {
    "id": "h14",
@@ -286,13 +289,14 @@
    "kind": "hadith",
    "ref": "Hadis tiga anugerah di Sidratul Muntaha",
    "t": 3246,
-   "arabic": null,
+   "arabic": "فَأُعْطِيَ رَسُولُ اللَّهِ صلى الله عليه وسلم ثَلاَثًا أُعْطِيَ الصَّلَوَاتِ الْخَمْسَ وَأُعْطِيَ خَوَاتِيمَ سُورَةِ الْبَقَرَةِ وَغُفِرَ لِمَنْ لَمْ يُشْرِكْ بِاللَّهِ مِنْ أُمَّتِهِ شَيْئًا الْمُقْحِمَاتُ",
    "translation": "Nabi SAW dikurniakan lima solat, dua ayat akhir Surah Al-Baqarah, dan keampunan dosa besar bagi umatnya yang tidak mensyirikkan Allah.",
    "context": "Ustaz menyebut Allah boleh mengampuni atau menghukum dahulu, tetapi tidak kekal di neraka seperti orang kafir. Kalimah tauhid ialah lesen terbesar.",
    "narrator": "Abdullah bin Mas'ud RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Sahih Muslim 173 (Kitab 1, Hadis 336)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:173"
   },
   {
    "id": "q2-285",
@@ -324,13 +328,14 @@
    "kind": "hadith",
    "ref": "Hadis dua ayat akhir Al-Baqarah pada waktu malam",
    "t": 3557,
-   "arabic": null,
+   "arabic": "مَنْ قَرَأَ بِالآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ",
    "translation": "Sesiapa yang membaca dua ayat terakhir Surah Al-Baqarah pada suatu malam, kedua-duanya mencukupinya.",
    "context": "Ulama berbeza menafsirkan 'mencukupi': setara qiyamullail, melindungi daripada gangguan syaitan, melindungi daripada keburukan, mencukupi sebagai zikir malam, atau semuanya.",
-   "narrator": "Abdullah bin Mas'ud RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Mas'ud Al-Ansari RA",
+   "source": "Sahih al-Bukhari 5009 (Kitab 66, Hadis 31)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5009"
   },
   {
    "id": "h19",
@@ -374,13 +379,14 @@
    "kind": "hadith",
    "ref": "Hadis pena diangkat",
    "t": 3774,
-   "arabic": null,
-   "translation": "Tidak dipertanggungjawabkan atas kita perkara yang dilakukan kerana terlupa, dipaksa atau tertidur.",
+   "arabic": "إِنَّ اللَّهَ وَضَعَ عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ … رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ",
+   "translation": "Allah memaafkan umatku atas kesilapan, kelupaan dan apa yang mereka dipaksa melakukannya. Dalam hadis lain: pena diangkat daripada tiga golongan, antaranya orang yang tidur sehingga dia bangun.",
    "context": "Ustaz memberi contoh terlepas waktu solat kerana tertidur atau jet lag.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Abbas RA; Ali bin Abi Talib RA",
+   "source": "Sunan Ibn Majah 2045 (Kitab 10, Hadis 30); pena diangkat: Sunan Abi Dawud 4403 (Kitab 40, Hadis 53)",
+   "grade": "Sahih (Darussalam). Pena diangkat: Sahih (Al-Albani)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/ibnmajah:2045"
   }
  ],
  "books": [

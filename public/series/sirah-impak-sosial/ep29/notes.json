@@ -180,14 +180,15 @@
    "kind": "hadith",
    "ref": "Doa Nabi SAW untuk Umar",
    "t": 3097,
-   "arabic": null,
-   "translation": "Ya Allah kuatkanlah Islam dengan salah seorang daripada dua Umar yang Engkau cintai.",
+   "arabic": "اللَّهُمَّ أَعِزَّ الإِسْلاَمَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ بِأَبِي جَهْلٍ أَوْ بِعُمَرَ بْنِ الْخَطَّابِ",
+   "translation": "Ya Allah, muliakanlah Islam dengan salah seorang daripada dua lelaki ini yang lebih Engkau cintai: Abu Jahal atau Umar bin Al-Khattab.",
    "context": "Ustaz menekankan jangan berputus asa daripada sesiapa.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false,
-   "dua": "umar"
+   "narrator": "Abdullah bin Umar RA",
+   "source": "Jami' at-Tirmidhi 3681 (Kitab 49, Hadis 77)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "dua": "umar",
+   "sourceUrl": "https://sunnah.com/tirmidhi:3681"
   },
   {
    "id": "h6",

@@ -251,13 +251,14 @@
    "kind": "hadith",
    "ref": "Keutamaan La ilaha illallah",
    "t": 4345,
-   "arabic": null,
-   "translation": "Sesiapa mengucap La ilaha illallah masuk syurga; sesiapa yang akhir katanya La ilaha illallah masuk syurga.",
+   "arabic": "مَا مِنْ عَبْدٍ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ. ثُمَّ مَاتَ عَلَى ذَلِكَ، إِلاَّ دَخَلَ الْجَنَّةَ … مَنْ كَانَ آخِرُ كَلاَمِهِ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ",
+   "translation": "Tiada seorang hamba pun yang mengucap La ilaha illallah, kemudian mati atas kalimah itu, melainkan dia masuk syurga. Sesiapa yang akhir katanya La ilaha illallah masuk syurga.",
    "context": "Disebut ketika menerangkan keistimewaan kalimah ini.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Dzar RA; Muaz bin Jabal RA",
+   "source": "Sahih al-Bukhari 5827 (Kitab 77, Hadis 44); akhir kata: Sunan Abi Dawud 3116 (Kitab 21, Hadis 28)",
+   "grade": "Sahih. Akhir kata: Sahih (Al-Albani)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5827"
   }
  ],
  "books": [

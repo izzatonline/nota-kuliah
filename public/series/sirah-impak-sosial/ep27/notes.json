@@ -245,13 +245,14 @@
    "kind": "hadith",
    "ref": "Khabbab mengadu kepada Nabi SAW",
    "t": 4419,
-   "arabic": null,
+   "arabic": "كَانَ الرَّجُلُ فِيمَنْ قَبْلَكُمْ يُحْفَرُ لَهُ فِي الأَرْضِ فَيُجْعَلُ فِيهِ، فَيُجَاءُ بِالْمِنْشَارِ، فَيُوضَعُ عَلَى رَأْسِهِ فَيُشَقُّ بِاثْنَتَيْنِ، وَمَا يَصُدُّهُ ذَلِكَ عَنْ دِينِهِ … وَاللَّهِ لَيُتِمَّنَّ هَذَا الأَمْرَ حَتَّى يَسِيرَ الرَّاكِبُ مِنْ صَنْعَاءَ إِلَى حَضْرَمَوْتَ، لاَ يَخَافُ إِلاَّ اللَّهَ أَوِ الذِّئْبَ عَلَى غَنَمِهِ، وَلَكِنَّكُمْ تَسْتَعْجِلُونَ",
    "translation": "Khabbab bertanya mengapa Nabi SAW tidak memohon pertolongan untuk mereka; Nabi SAW menjawab orang sebelum kamu ditangkap, digergaji dua atau disikat dagingnya tetapi tidak berganjak daripada agama mereka; Allah pasti menyempurnakan urusan ini, tetapi kamu tergesa-gesa.",
    "context": "Motivasi untuk bersabar, dan bukan tanda Nabi SAW tidak kasihan.",
-   "narrator": "Khabbab bin Al-Arat",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Khabbab bin Al-Arat RA",
+   "source": "Sahih al-Bukhari 3612 (Kitab 61, Hadis 119)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3612"
   },
   {
    "id": "q29-1",
@@ -278,15 +279,16 @@
   {
    "id": "h13",
    "kind": "hadith",
-   "ref": "Umat seperti buih di lautan",
+   "ref": "Umat seperti buih yang dibawa banjir",
    "t": 4996,
-   "arabic": null,
-   "translation": "Kamu akan ramai tetapi seperti buih di lautan, ditimpa penyakit wahan iaitu cinta dunia dan takut mati.",
+   "arabic": "بَلْ أَنْتُمْ يَوْمَئِذٍ كَثِيرٌ وَلَكِنَّكُمْ غُثَاءٌ كَغُثَاءِ السَّيْلِ وَلَيَنْزِعَنَّ اللَّهُ مِنْ صُدُورِ عَدُوِّكُمُ الْمَهَابَةَ مِنْكُمْ وَلَيَقْذِفَنَّ اللَّهُ فِي قُلُوبِكُمُ الْوَهَنَ. فَقَالَ قَائِلٌ يَا رَسُولَ اللَّهِ وَمَا الْوَهَنُ قَالَ حُبُّ الدُّنْيَا وَكَرَاهِيَةُ الْمَوْتِ",
+   "translation": "Kamu pada waktu itu ramai, tetapi kamu seperti buih yang dibawa banjir. Allah mencabut rasa gerun terhadap kamu daripada dada musuh kamu, dan mencampakkan wahan ke dalam hati kamu, iaitu cinta dunia dan benci akan kematian.",
    "context": "Mengapa umat lemah walaupun ramai dan kaya.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Thauban RA",
+   "source": "Sunan Abi Dawud 4297 (Kitab 39, Hadis 7)",
+   "grade": "Sahih (Al-Albani)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/abudawud:4297"
   }
  ],
  "books": [
