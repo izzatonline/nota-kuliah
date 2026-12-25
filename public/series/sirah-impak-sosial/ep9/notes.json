@@ -135,13 +135,14 @@
    "kind": "hadith",
    "ref": "Bercita-cita mati syahid",
    "t": 101,
-   "arabic": null,
-   "translation": "Kita semua hendaklah bercita-cita untuk mati dengan satu kematian yang mulia, iaitu mati syahid.",
-   "context": "Ustaz mengingatkan bahawa kita berdoa dan bercita-cita tinggi, dan caranya urusan Allah, seperti doa Umar al-Khattab.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "مَنْ سَأَلَ اللَّهَ الشَّهَادَةَ بِصِدْقٍ بَلَّغَهُ اللَّهُ مَنَازِلَ الشُّهَدَاءِ وَإِنْ مَاتَ عَلَى فِرَاشِهِ",
+   "translation": "Sesiapa yang memohon mati syahid daripada Allah dengan jujur, Allah menyampaikannya ke darjat para syuhada walaupun dia mati di atas katilnya.",
+   "context": "Ustaz mengajak kita bercita-cita mati syahid. Kita berdoa dan bercita-cita tinggi, dan caranya urusan Allah, seperti doa Umar al-Khattab.",
+   "narrator": "Sahl bin Hunaif RA",
+   "source": "Sahih Muslim 1909 (Kitab 33, Hadis 225)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:1909"
   },
   {
    "id": "h1",

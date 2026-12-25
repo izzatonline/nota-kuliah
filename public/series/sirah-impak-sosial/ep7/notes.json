@@ -173,16 +173,17 @@
   {
    "id": "h3",
    "kind": "hadith",
-   "ref": "Doa ialah tulang belakang ibadah",
+   "ref": "Doa ialah inti ibadah",
    "t": 769,
-   "arabic": null,
-   "translation": "Doa ialah tulang belakang ibadah.",
-   "context": "Ustaz menjelaskan solat, umrah dan haji sebahagian besarnya ialah doa.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false,
-   "dua": "adab-ibadah"
+   "arabic": "الدُّعَاءُ مُخُّ الْعِبَادَةِ",
+   "translation": "Doa ialah inti ibadah.",
+   "context": "Ustaz menyampaikannya sebagai 'tulang belakang ibadah' dan menjelaskan solat, umrah dan haji sebahagian besarnya ialah doa. Riwayat yang sahih berbunyi 'Doa itulah ibadah' (Jami' at-Tirmidhi 3372).",
+   "narrator": "Anas bin Malik RA",
+   "source": "Jami' at-Tirmidhi 3371 (Kitab 48, Hadis 2)",
+   "grade": "Daif (Darussalam)",
+   "verified": true,
+   "dua": "adab-ibadah",
+   "sourceUrl": "https://sunnah.com/tirmidhi:3371"
   },
   {
    "id": "q28-7",

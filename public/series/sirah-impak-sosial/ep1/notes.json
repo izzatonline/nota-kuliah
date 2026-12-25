@@ -148,13 +148,14 @@
    "kind": "hadith",
    "ref": "Hadis Mi'raj: Nabi Ibrahim di langit ketujuh",
    "t": 239,
-   "arabic": null,
+   "arabic": "فَإِذَا أَنَا بِإِبْرَاهِيمَ صلى الله عليه وسلم مُسْنِدًا ظَهْرَهُ إِلَى الْبَيْتِ الْمَعْمُورِ … مَرْحَبًا بِالاِبْنِ الصَّالِحِ وَالنَّبِيِّ الصَّالِحِ … وَأَنَا أَشْبَهُ وَلَدِ إِبْرَاهِيمَ صلى الله عليه وسلم بِهِ … يَا مُحَمَّدُ أَقْرِئْ أُمَّتَكَ مِنِّي السَّلاَمَ",
    "translation": "Nabi Ibrahim tersandar di Baitul Ma'mur dan menyambut 'selamat datang wahai anakku yang salih'. Nabi SAW bersabda aku paling serupa dengan ayahku Ibrahim, dan Ibrahim mengirim salam kepada umat Baginda.",
-   "context": "Ustaz menghubungkan selawat Ibrahimiyah dalam tahiyat dengan salam Nabi Ibrahim kepada kita.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "context": "Ustaz menghubungkan selawat Ibrahimiyah dalam tahiyat dengan salam Nabi Ibrahim kepada kita. Digabungkan daripada beberapa riwayat.",
+   "narrator": "Anas bin Malik RA; Malik bin Sa'sa'ah RA; Abu Hurairah RA; Abdullah bin Mas'ud RA",
+   "source": "Sahih Muslim 162a; sambutan: Sahih al-Bukhari 3887; keserupaan: Sahih al-Bukhari 3394; pesan salam: Jami' at-Tirmidhi 3462",
+   "grade": "Sahih. Pesan salam: Daif (Darussalam); Tirmidhi: Hasan gharib",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:162a"
   },
   {
    "id": "h9",
@@ -339,13 +340,14 @@
    "kind": "hadith",
    "ref": "Hadis: Amr bin Luhayy menarik ususnya di neraka",
    "t": 3022,
-   "arabic": null,
-   "translation": "Nabi SAW melihat Amr bin Luhayy menarik ususnya di dalam neraka, kerana dialah orang pertama yang mengubah agama Ibrahim kepada syirik.",
-   "context": "Disebut dalam konteks permulaan berhala di Mekah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "رَأَيْتُ عَمْرَو بْنَ عَامِرِ بْنِ لُحَىٍّ الْخُزَاعِيَّ يَجُرُّ قُصْبَهُ فِي النَّارِ، وَكَانَ أَوَّلَ مَنْ سَيَّبَ السَّوَائِبَ",
+   "translation": "Nabi SAW melihat Amr bin Amir bin Luhayy menarik ususnya di dalam neraka. Dialah orang pertama yang melepaskan haiwan untuk berhala.",
+   "context": "Disebut dalam konteks permulaan berhala di Mekah. Ustaz menyebutnya sebagai orang pertama yang mengubah agama Ibrahim kepada syirik.",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 3521 (Kitab 61, Hadis 31)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3521"
   }
  ],
  "books": [

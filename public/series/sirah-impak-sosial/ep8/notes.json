@@ -136,13 +136,14 @@
    "kind": "hadith",
    "ref": "Kaab bin Malik dan senyuman Nabi SAW yang marah",
    "t": 1275,
-   "arabic": null,
+   "arabic": "فَجِئْتُهُ فَلَمَّا سَلَّمْتُ عَلَيْهِ تَبَسَّمَ تَبَسُّمَ الْمُغْضَبِ",
    "translation": "Kaab bin Malik yang tidak menyertai Perang Tabuk menyebut bahawa Nabi SAW tersenyum kepadanya, tetapi senyuman orang yang marah.",
    "context": "Ustaz menggunakannya untuk menunjukkan sahabat boleh membaca wajah Nabi SAW, sebagai contoh kecerdasan emosi daripada hubungan jangka panjang.",
    "narrator": "Kaab bin Malik",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 4418 (Kitab 64, Hadis 440)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:4418"
   },
   {
    "id": "h1",
@@ -187,13 +188,14 @@
    "kind": "hadith",
    "ref": "Nabi menangis di kubur ibunya",
    "t": 2255,
-   "arabic": null,
-   "translation": "Nabi SAW menziarahi kubur ibunya dan menangis teresak-esak sehingga basah janggutnya, lalu para sahabat turut menangis.",
-   "context": "Ustaz menyebutnya sebagai bukti kasih sayang yang mendalam dan bahawa kehilangan dialami oleh Nabi sendiri.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "زَارَ النَّبِيُّ صلى الله عليه وسلم قَبْرَ أُمِّهِ فَبَكَى وَأَبْكَى مَنْ حَوْلَهُ",
+   "translation": "Nabi SAW menziarahi kubur ibunya lalu menangis, dan orang di sekeliling baginda turut menangis.",
+   "context": "Ustaz menyebutnya sebagai bukti kasih sayang yang mendalam dan bahawa kehilangan dialami oleh Nabi sendiri. Ustaz menceritakan baginda menangis sehingga basah janggutnya; butiran itu tiada dalam lafaz Muslim ini.",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 976b (Kitab 11, Hadis 135)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:976b"
   }
  ],
  "books": [

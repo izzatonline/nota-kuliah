@@ -135,13 +135,14 @@
    "kind": "hadith",
    "ref": "Keturunan dipertimbangkan dalam memilih pasangan",
    "t": 308,
-   "arabic": null,
-   "translation": "Nabi SAW menyebut bahawa antara perkara yang dipertimbangkan dalam memilih pasangan ialah keturunan.",
+   "arabic": "تُنْكَحُ الْمَرْأَةُ لأَرْبَعٍ لِمَالِهَا وَلِحَسَبِهَا وَجَمَالِهَا وَلِدِينِهَا، فَاظْفَرْ بِذَاتِ الدِّينِ تَرِبَتْ يَدَاكَ",
+   "translation": "Wanita dinikahi kerana empat perkara: hartanya, keturunannya, kecantikannya dan agamanya. Pilihlah yang beragama, nescaya kamu beruntung.",
    "context": "Ustaz menyatakan keturunan tidak menentukan akhirat, tetapi mempertimbangkannya bukan perkara negatif.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 5090 (Kitab 67, Hadis 28)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5090"
   },
   {
    "id": "q106-1",
@@ -192,13 +193,14 @@
    "kind": "hadith",
    "ref": "Sutera diharamkan untuk lelaki",
    "t": 675,
-   "arabic": null,
+   "arabic": "حُرِّمَ لِبَاسُ الْحَرِيرِ وَالذَّهَبِ عَلَى ذُكُورِ أُمَّتِي وَأُحِلَّ لإِنَاثِهِمْ … رَخَّصَ النَّبِيُّ صلى الله عليه وسلم لِلزُّبَيْرِ وَعَبْدِ الرَّحْمَنِ فِي لُبْسِ الْحَرِيرِ لِحِكَّةٍ بِهِمَا",
    "translation": "Nabi SAW mengharamkan sutera untuk lelaki kecuali bagi yang menghidap penyakit kulit.",
    "context": "Ustaz menjelaskan konteksnya: sutera sangat mahal dan menjadi lambang kemewahan dan kebanggaan.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Musa Al-Asy'ari RA; Anas bin Malik RA",
+   "source": "Jami' at-Tirmidhi 1720 (Kitab 24, Hadis 1); pengecualian: Sahih al-Bukhari 5839 (Kitab 77, Hadis 56)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:1720"
   },
   {
    "id": "q3-67",
