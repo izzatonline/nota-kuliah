@@ -58,7 +58,7 @@ function PlaceCard({ p, makkah, open, onToggle }: { p: PlaceEntry; makkah?: Plac
           </span>
           <span className="min-w-0 flex-1">
             <span className="block font-medium leading-snug">{p.title}</span>
-            {!pin && <span className="block text-xs text-muted-foreground">{t('places.noPin')}</span>}
+            {!pin && <span className="block text-xs leading-relaxed text-muted-foreground">{p.note ?? t('places.noPin')}</span>}
             <PlaceWhere entry={p} makkah={makkah} />
           </span>
           <Badge variant="secondary" className="shrink-0">{p.mentions.length === 1 ? t('places.mention1') : t('places.mentions', { n: p.mentions.length })}</Badge>
@@ -66,7 +66,7 @@ function PlaceCard({ p, makkah, open, onToggle }: { p: PlaceEntry; makkah?: Plac
         </button>
         {open && (
           <div className="border-t px-4 pb-3 pt-2">
-            {p.note && <p className="mb-2 text-xs italic leading-relaxed text-muted-foreground">{p.note}</p>}
+            {pin && p.note && <p className="mb-2 text-xs italic leading-relaxed text-muted-foreground">{p.note}</p>}
             {p.osm && (
               <a href={`https://www.openstreetmap.org/${p.osm}`} target="_blank" rel="noopener noreferrer" className="mb-2 inline-flex items-center gap-1 text-xs text-primary underline-offset-2 hover:underline">
                 {t('places.source')} <ExternalLink className="size-3" aria-hidden />

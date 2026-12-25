@@ -179,21 +179,21 @@ export function LandingPage() {
   return (
     <div className="min-h-dvh overflow-y-auto bg-background">
       <header className="sticky top-0 z-30 border-b bg-background/80 backdrop-blur">
-        <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4 sm:px-6">
-          <BrandLink />
+        <div className="mx-auto flex h-14 max-w-6xl items-center gap-1 px-4 sm:gap-2 sm:px-6">
+          <BrandLink className="shrink-0" />
           <div className="flex-1" />
           {all && all.length > 0 && (
-            <Button asChild variant="ghost" size="sm" className="hidden sm:inline-flex">
+            <Button asChild variant="ghost" size="sm" className="hidden md:inline-flex">
               {browseTo === '#series' ? <a href="#series">{t('nav.episodes')}</a> : <Link to={browseTo}>{t('nav.episodes')}</Link>}
             </Button>
           )}
-          <Button asChild variant="ghost" size="sm" className="hidden sm:inline-flex">
+          <Button asChild variant="ghost" size="sm" className="hidden md:inline-flex">
             <Link to="/doa">{t('nav.doa')}</Link>
           </Button>
-          <Button asChild variant="ghost" size="sm" className="hidden sm:inline-flex">
+          <Button asChild variant="ghost" size="sm" className="hidden md:inline-flex">
             <Link to="/tokoh">{t('nav.tokoh')}</Link>
           </Button>
-          <Button asChild variant="ghost" size="sm" className="hidden sm:inline-flex">
+          <Button asChild variant="ghost" size="sm" className="hidden md:inline-flex">
             <Link to="/kitab">{t('nav.kitab')}</Link>
           </Button>
           <Button asChild variant="ghost" size="sm" className="hidden lg:inline-flex">
@@ -202,7 +202,7 @@ export function LandingPage() {
           <Button asChild variant="ghost" size="sm" className="hidden lg:inline-flex">
             <Link to="/istilah">{t('nav.istilah')}</Link>
           </Button>
-          <Button asChild variant="ghost" size="sm" className="hidden lg:inline-flex">
+          <Button asChild variant="ghost" size="sm" className="hidden xl:inline-flex">
             <Link to="/tempat">{t('nav.tempat')}</Link>
           </Button>
           <SearchButton onClick={open} label={t('search.button')} />

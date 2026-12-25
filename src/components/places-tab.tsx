@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { MapPin, MapPinOff } from 'lucide-react'
 import { Card, CardContent } from '@/components/ui/card'
@@ -55,6 +55,13 @@ export function PlacesTab({ notes }: { notes: Notes }) {
   const [entries, setEntries] = useState<Map<string, PlaceEntry> | null>(null)
   const [failed, setFailed] = useState(false)
   const [sel, setSel] = useState<string | null>(null)
+  const mapBox = useRef<HTMLDivElement>(null)
+  // The map is above the cards, so bring it back into view when a card asks to be shown on it.
+  const show = (key: string | null) => {
+    setSel(key)
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    mapBox.current?.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' })
+  }
   useEffect(() => {
     setFailed(false)
     loadPlaces(lang).then((i) => setEntries(new Map(i.groups.flatMap((g) => g.places).map((p) => [p.key, p])))).catch(() => setFailed(true))
@@ -84,14 +91,16 @@ export function PlacesTab({ notes }: { notes: Notes }) {
       ) : !entries ? (
         <Skeleton className="h-72 w-full rounded-xl" />
       ) : pins.length ? (
-        <Suspense fallback={<Skeleton className="h-72 w-full rounded-xl" />}><PlacesMap pins={pins} selected={sel} onSelect={setSel} label={t('places.mapLabel')} north={t('places.north')} /></Suspense>
+        <div ref={mapBox}>
+          <Suspense fallback={<Skeleton className="h-72 w-full rounded-xl" />}><PlacesMap pins={pins} selected={sel} onSelect={setSel} label={t('places.mapLabel')} north={t('places.north')} /></Suspense>
+        </div>
       ) : (
         <p className="rounded-lg border bg-muted/40 px-3 py-2 text-sm text-muted-foreground">{t('places.noPins')}</p>
       )}
       <div className="space-y-3">
         {list.map((p) => {
           const e = p.place ? entries?.get(p.place) : undefined
-          return <PlaceCard key={p.id} p={p} entry={e} makkah={entries?.get('makkah')} selected={!!e && sel === e.key} onShow={() => setSel(e?.key ?? null)} />
+          return <PlaceCard key={p.id} p={p} entry={e} makkah={entries?.get('makkah')} selected={!!e && sel === e.key} onShow={() => show(e?.key ?? null)} />
         })}
       </div>
     </div>
