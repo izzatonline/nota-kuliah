@@ -136,13 +136,14 @@
    "kind": "hadith",
    "ref": "Fadilat majlis ilmu",
    "t": 58,
-   "arabic": null,
+   "arabic": "وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلاَّ نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ وَحَفَّتْهُمُ الْمَلاَئِكَةُ … فَأُشْهِدُكُمْ أَنِّي قَدْ غَفَرْتُ لَهُمْ",
    "translation": "Nabi SAW menyebut bahawa dalam majlis ilmu diturunkan ketenangan dan diampunkan dosa orang yang hadir, dan sesiapa yang berjalan untuk menghadiri majlis ilmu akan dimudahkan Allah jalannya ke syurga.",
    "context": "Ustaz menyebutnya dalam pembukaan kuliah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 2699a (Kitab 48, Hadis 48); keampunan: Sahih al-Bukhari 6408 (Kitab 80, Hadis 103)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2699a"
   },
   {
    "id": "q46-15",
@@ -188,13 +189,14 @@
    "kind": "hadith",
    "ref": "Jangan sanjung Nabi sehingga seperti Nasrani",
    "t": 1666,
-   "arabic": null,
-   "translation": "Nabi SAW sangat berhati-hati tentang memuji dan mengagungkan baginda, dan memberi amaran supaya tidak menjadi seperti Nasrani yang mengangkat seorang Nabi menjadi anak Tuhan.",
+   "arabic": "لاَ تُطْرُونِي كَمَا أَطْرَتِ النَّصَارَى ابْنَ مَرْيَمَ، فَإِنَّمَا أَنَا عَبْدُهُ، فَقُولُوا عَبْدُ اللَّهِ وَرَسُولُهُ",
+   "translation": "Janganlah kamu menyanjungku berlebihan seperti orang Nasrani menyanjung anak Maryam. Aku hanyalah hamba-Nya, maka katakanlah: hamba Allah dan Rasul-Nya.",
    "context": "Ustaz menyebut ini ketika menegur ungkapan atau syair yang Nabi sendiri tidak benarkan.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Umar bin Al-Khattab RA",
+   "source": "Sahih al-Bukhari 3445 (Kitab 60, Hadis 115)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3445"
   },
   {
    "id": "h5",
@@ -227,28 +229,30 @@
   {
    "id": "h9",
    "kind": "hadith",
-   "ref": "Sebaik-baik nama ialah Abdullah dan Abdurrahman",
+   "ref": "Nama paling disukai Allah: Abdullah dan Abdurrahman",
    "t": 2226,
-   "arabic": null,
-   "translation": "Nabi SAW menyebut bahawa sebaik-baik nama ialah Abdullah dan Abdurrahman.",
+   "arabic": "إِنَّ أَحَبَّ أَسْمَائِكُمْ إِلَى اللَّهِ عَبْدُ اللَّهِ وَعَبْدُ الرَّحْمَنِ",
+   "translation": "Nama kamu yang paling disukai Allah ialah Abdullah dan Abdurrahman.",
    "context": "Disebut ustaz ketika membincangkan panduan memilih nama, yang turut menganjurkan nama para nabi.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Umar RA",
+   "source": "Sahih Muslim 2132 (Kitab 38, Hadis 2)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2132"
   },
   {
    "id": "h8",
    "kind": "hadith",
    "ref": "Nabi menukar nama Barrah kepada Zainab",
    "t": 2377,
-   "arabic": null,
+   "arabic": "إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَهَى عَنْ هَذَا الاِسْمِ وَسُمِّيتُ بَرَّةَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لاَ تُزَكُّوا أَنْفُسَكُمُ اللَّهُ أَعْلَمُ بِأَهْلِ الْبِرِّ مِنْكُمْ. فَقَالُوا بِمَ نُسَمِّيهَا قَالَ سَمُّوهَا زَيْنَبَ",
    "translation": "Nabi SAW melarang menamakan anak dengan nama Barrah, dengan bersabda janganlah kamu menganggap diri kamu suci kerana Allah lebih mengetahui siapa yang baik antara kamu, lalu mencadangkan nama Zainab.",
    "context": "Ustaz menyebut nama yang menyucikan diri dilarang, dan Nabi juga menukar nama Asiyah kepada Jamilah dan Huzn kepada Sahl; keluarga yang enggan menukar nama Huzn disebut sentiasa dalam kesedihan.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Zainab binti Abi Salamah RA",
+   "source": "Sahih Muslim 2142b (Kitab 38, Hadis 24)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2142b"
   },
   {
    "id": "h10",

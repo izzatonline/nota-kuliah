@@ -144,15 +144,16 @@
   {
    "id": "h1",
    "kind": "hadith",
-   "ref": "Malaikat menyampaikan selawat kepada Nabi SAW",
+   "ref": "Salam dan selawat kita sampai kepada Nabi SAW",
    "t": 138,
-   "arabic": null,
-   "translation": "Setiap kali seseorang berselawat kepada Nabi SAW, ada malaikat yang diutuskan khusus untuk menyampaikan selawat itu kepada baginda.",
+   "arabic": "إِنَّ لِلَّهِ مَلاَئِكَةً سَيَّاحِينَ فِي الأَرْضِ يُبَلِّغُونِي مِنْ أُمَّتِي السَّلاَمَ … وَصَلُّوا عَلَىَّ فَإِنَّ صَلاَتَكُمْ تَبْلُغُنِي حَيْثُ كُنْتُمْ",
+   "translation": "Allah mempunyai malaikat yang berjalan di bumi untuk menyampaikan salam umat Nabi SAW kepada baginda. Baginda juga bersabda: berselawatlah kepadaku, kerana selawat kamu sampai kepadaku di mana sahaja kamu berada.",
    "context": "Ustaz menyebutnya sebagai perkara menarik tentang selawat, dan selawat kita sampai walau di mana kita berada.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Mas'ud RA; Abu Hurairah RA",
+   "source": "Sunan an-Nasa'i 1282 (Kitab 13, Hadis 104); selawat: Sunan Abi Dawud 2042 (Kitab 11, Hadis 322)",
+   "grade": "Sahih (Darussalam; Al-Albani)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/nasai:1282"
   },
   {
    "id": "h2",

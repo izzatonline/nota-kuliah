@@ -159,28 +159,30 @@
   {
    "id": "h8",
    "kind": "hadith",
-   "ref": "Tiga keadaan tauriah dibolehkan",
+   "ref": "Tiga keadaan yang dibolehkan berdusta",
    "t": 1470,
-   "arabic": null,
-   "translation": "Dalam syariat, tiga keadaan dibolehkan untuk tidak menyatakan kebenaran sepenuhnya: dalam peperangan, antara suami dan isteri, dan ketika mendamaikan orang yang bergaduh.",
-   "context": "Ustaz menjelaskan ini ketika menerangkan nasihat rahib kepada ghulam yang dikira sebagai tauriah, jawapan yang berganda makna.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "لاَ يَحِلُّ الْكَذِبُ إِلاَّ فِي ثَلاَثٍ يُحَدِّثُ الرَّجُلُ امْرَأَتَهُ لِيُرْضِيَهَا وَالْكَذِبُ فِي الْحَرْبِ وَالْكَذِبُ لِيُصْلِحَ بَيْنَ النَّاسِ",
+   "translation": "Tidak halal berdusta kecuali dalam tiga keadaan: suami bercakap kepada isterinya untuk menyenangkan hatinya, dusta dalam peperangan, dan dusta untuk mendamaikan manusia.",
+   "context": "Ustaz menjelaskannya sebagai keadaan yang dibolehkan untuk tidak menyatakan kebenaran sepenuhnya, ketika menerangkan nasihat rahib kepada ghulam yang dikira sebagai tauriah, jawapan yang berganda makna.",
+   "narrator": "Asma binti Yazid RA",
+   "source": "Jami' at-Tirmidhi 1939 (Kitab 27, Hadis 45)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:1939"
   },
   {
    "id": "h7",
    "kind": "hadith",
    "ref": "Kaum terdahulu digergaji dan disikat dengan sikat besi",
    "t": 2126,
-   "arabic": null,
+   "arabic": "كَانَ الرَّجُلُ فِيمَنْ قَبْلَكُمْ يُحْفَرُ لَهُ فِي الأَرْضِ فَيُجْعَلُ فِيهِ، فَيُجَاءُ بِالْمِنْشَارِ، فَيُوضَعُ عَلَى رَأْسِهِ فَيُشَقُّ بِاثْنَتَيْنِ، وَمَا يَصُدُّهُ ذَلِكَ عَنْ دِينِهِ، وَيُمْشَطُ بِأَمْشَاطِ الْحَدِيدِ، مَا دُونَ لَحْمِهِ مِنْ عَظْمٍ أَوْ عَصَبٍ",
    "translation": "Apabila Khabbab bin Arat mengadu kepada Nabi SAW tentang penyeksaan, baginda mengingatkan bahawa kaum sebelum mereka digergaji kepala sehingga terbelah dua, dan ada yang disikat dengan sikat besi sehingga dagingnya terkoyak daripada tulang.",
    "context": "Ustaz menyebut hadis ini untuk menunjukkan bahawa kisah ghulam ialah kisah sahih yang menguatkan para sahabat ketika diuji di Mekah.",
    "narrator": "Khabbab bin Arat RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 3612 (Kitab 61, Hadis 119)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3612"
   },
   {
    "id": "q16-106",
