@@ -126,14 +126,15 @@
    "kind": "hadith",
    "ref": "Khutbatul hajah",
    "t": 799,
-   "arabic": null,
-   "translation": "Segala puji bagi Allah; kami memuji-Nya, memohon pertolongan, petunjuk dan keampunan-Nya, dan berlindung dengan Allah daripada kejahatan diri dan keburukan amal kami; sesiapa yang diberi petunjuk Allah, tiada yang menyesatkannya; aku bersaksi tiada Tuhan selain Allah dan Muhammad hamba serta rasul-Nya.",
-   "context": "Dibaca Nabi SAW ketika memulakan ucapan pada jamuan kedua; ustaz membacanya setiap kali memulakan kuliah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Ibn Hisham",
-   "grade": null,
-   "verified": false,
-   "dua": "khutbatul-hajah"
+   "arabic": "الْحَمْدُ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَنْ يَهْدِهِ اللَّهُ فَلاَ مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلاَ هَادِيَ لَهُ وَأَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+   "translation": "Segala puji bagi Allah; kami memuji-Nya dan memohon pertolongan-Nya, dan berlindung dengan Allah daripada kejahatan diri dan keburukan amal kami; sesiapa yang diberi petunjuk Allah, tiada yang menyesatkannya, dan sesiapa yang disesatkan-Nya, tiada yang memberinya petunjuk; aku bersaksi tiada Tuhan selain Allah Yang Esa, tiada sekutu bagi-Nya, dan Muhammad hamba serta rasul-Nya.",
+   "context": "Dibaca Nabi SAW ketika memulakan ucapan pada jamuan kedua; ustaz membacanya setiap kali memulakan kuliah. Kisah jamuan itu daripada Ibn Hisham; lafaz di sini daripada Ibn Majah.",
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Sunan Ibn Majah 1893 (Kitab 9, Hadis 49)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "dua": "khutbatul-hajah",
+   "sourceUrl": "https://sunnah.com/ibnmajah:1893"
   },
   {
    "id": "h5",

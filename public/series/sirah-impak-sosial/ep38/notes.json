@@ -305,13 +305,14 @@
    "kind": "hadith",
    "ref": "Persinggahan solat di Bayt Lahm",
    "t": 2197,
-   "arabic": null,
+   "arabic": "فَنَزَلْتُ فَصَلَّيْتُ فَقَالَ أَتَدْرِي أَيْنَ صَلَّيْتَ صَلَّيْتَ بِبَيْتِ لَحْمٍ حَيْثُ وُلِدَ عِيسَى عَلَيْهِ السَّلاَمُ",
    "translation": "Jibril memberitahu Nabi SAW bahawa baginda bersolat di Bayt Lahm, tempat Nabi Isa bin Maryam dilahirkan.",
    "context": "Stesen terakhir sebelum Baitul Maqdis.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Musnad Ahmad",
-   "grade": null,
-   "verified": false
+   "narrator": "Anas bin Malik RA",
+   "source": "Sunan an-Nasa'i 450 (Kitab 5, Hadis 3)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/nasai:450"
   },
   {
    "id": "h15",
@@ -332,13 +333,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW mengimamkan para nabi",
    "t": 2421,
-   "arabic": null,
-   "translation": "Semua nabi berdiri di belakang Nabi SAW dan bersolat berjemaah, dan menurut satu riwayat jumlah nabi ialah 124,000.",
-   "context": "Ustaz menyebut sebahagian ulama mengkritik riwayat bilangan itu.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Imam Ahmad",
-   "grade": "Dikritik sebahagian ulama (menurut ustaz)",
-   "verified": false
+   "arabic": "ثُمَّ دَخَلْتُ بَيْتَ الْمَقْدِسِ فَجُمِعَ لِيَ الأَنْبِيَاءُ عَلَيْهِمُ السَّلاَمُ فَقَدَّمَنِي جِبْرِيلُ حَتَّى أَمَمْتُهُمْ",
+   "translation": "Para nabi dihimpunkan untuk Nabi SAW di Baitul Maqdis, lalu Jibril mengedepankan baginda sehingga baginda mengimamkan mereka.",
+   "context": "Ustaz menyebut satu riwayat bahawa jumlah nabi ialah 124,000, dan sebahagian ulama mengkritik riwayat bilangan itu. Bilangan itu tiada dalam hadis ini.",
+   "narrator": "Anas bin Malik RA",
+   "source": "Sunan an-Nasa'i 450 (Kitab 5, Hadis 3)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/nasai:450"
   },
   {
    "id": "h17",
@@ -490,13 +492,14 @@
    "kind": "hadith",
    "ref": "Pesanan Nabi Ibrahim: tanam pokok syurga dengan zikir",
    "t": 3776,
-   "arabic": null,
-   "translation": "Nabi Ibrahim AS menyampaikan salam kepada umat Nabi SAW dan menyuruh memperbanyak tanaman di syurga, tanahnya subur dan tanamannya ialah tasbih, tahlil, tahmid dan takbir.",
-   "context": "Nabi Ibrahim bersandar di Bait al-Ma'mur di langit ketujuh.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "At-Tirmidhi",
-   "grade": null,
-   "verified": false
+   "arabic": "لَقِيتُ إِبْرَاهِيمَ لَيْلَةَ أُسْرِيَ بِي فَقَالَ يَا مُحَمَّدُ أَقْرِئْ أُمَّتَكَ مِنِّي السَّلاَمَ وَأَخْبِرْهُمْ أَنَّ الْجَنَّةَ طَيِّبَةُ التُّرْبَةِ عَذْبَةُ الْمَاءِ وَأَنَّهَا قِيعَانٌ وَأَنَّ غِرَاسَهَا سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ",
+   "translation": "Nabi Ibrahim AS menyampaikan salam kepada umat Nabi SAW dan memberitahu bahawa tanah syurga subur dan tanamannya ialah tasbih, tahmid, tahlil dan takbir.",
+   "context": "Nabi Ibrahim bersandar di Bait al-Ma'mur di langit ketujuh. Ustaz turut menyebut suruhan memperbanyak tanaman; lafaz itu tiada dalam riwayat Tirmidhi ini.",
+   "narrator": "Abdullah bin Mas'ud RA",
+   "source": "Jami' at-Tirmidhi 3462 (Kitab 48, Hadis 93)",
+   "grade": "Daif (Darussalam); Tirmidhi: Hasan gharib",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3462"
   },
   {
    "id": "h29",

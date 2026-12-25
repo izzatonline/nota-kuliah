@@ -148,13 +148,14 @@
    "kind": "hadith",
    "ref": "Khutbatul Wada': darah, harta dan kehormatan itu haram",
    "t": 922,
-   "arabic": "فَإِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ وَأَعْرَاضَكُمْ عَلَيْكُمْ حَرَامٌ",
-   "translation": "Sesungguhnya darah dan harta kamu haram ke atas kamu sebagaimana haramnya hari ini, di bulan ini, di tanah ini. Semua perkara jahiliah terhapus di bawah tapak kakiku.",
+   "arabic": "فَإِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ وَأَعْرَاضَكُمْ بَيْنَكُمْ حَرَامٌ كَحُرْمَةِ يَوْمِكُمْ هَذَا، فِي شَهْرِكُمْ هَذَا، فِي بَلَدِكُمْ هَذَا … كُلُّ شَىْءٍ مِنْ أَمْرِ الْجَاهِلِيَّةِ تَحْتَ قَدَمَىَّ مَوْضُوعٌ",
+   "translation": "Sesungguhnya darah, harta dan kehormatan kamu haram sesama kamu, sebagaimana haramnya hari ini, di bulan ini, di tanah ini. Semua perkara jahiliah terhapus di bawah tapak kakiku.",
    "context": "Nabi SAW bertanya hari, tanah dan bulan apakah ini untuk menarik perhatian, lalu menjawab bahawa darah, harta dan kehormatan sama haramnya. Ini prinsip pertama yang Baginda pesan.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Khutbatul Wada', dibaca ustaz daripada Ar-Rahiq Al-Makhtum",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Bakrah RA; Jabir bin Abdullah RA",
+   "source": "Sahih al-Bukhari 67 (Kitab 3, Hadis 9); bahagian jahiliah: Sahih Muslim 1218a (Kitab 15, Hadis 159)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:67"
   },
   {
    "id": "h5",
@@ -202,13 +203,14 @@
    "kind": "hadith",
    "ref": "Khutbatul Wada': sudahkah aku sampaikan",
    "t": 1123,
-   "arabic": null,
-   "translation": "Setiap pesan ditutup dengan soalan 'sudahkah aku sampaikan?', mereka menjawab ya, lalu Nabi SAW menunjuk ke langit dan berkata 'Ya Allah, saksikanlah'. Yang hadir diminta menyampaikan kepada yang tidak hadir.",
-   "context": "Ustaz mengaitkannya dengan tanggungjawab kita menyambung pesan itu, dengan baton kini di tangan kita.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Khutbatul Wada', dibaca ustaz daripada Ar-Rahiq Al-Makhtum",
-   "grade": null,
-   "verified": false
+   "arabic": "أَلاَ هَلْ بَلَّغْتُ. قَالُوا نَعَمْ. قَالَ اللَّهُمَّ اشْهَدْ، فَلْيُبَلِّغِ الشَّاهِدُ الْغَائِبَ … فَقَالَ بِإِصْبَعِهِ السَّبَّابَةِ يَرْفَعُهَا إِلَى السَّمَاءِ وَيَنْكُتُهَا إِلَى النَّاسِ اللَّهُمَّ اشْهَدِ اللَّهُمَّ اشْهَدْ. ثَلاَثَ مَرَّاتٍ",
+   "translation": "Nabi SAW bertanya 'sudahkah aku sampaikan?', mereka menjawab ya, lalu baginda bersabda 'Ya Allah, saksikanlah' sambil mengangkat jari telunjuk ke langit. Yang hadir diminta menyampaikan kepada yang tidak hadir.",
+   "context": "Ustaz mengaitkannya dengan tanggungjawab kita menyambung pesan itu, dengan baton kini di tangan kita. Menurut ustaz, soalan ini menutup setiap pesan.",
+   "narrator": "Abu Bakrah RA; Jabir bin Abdullah RA",
+   "source": "Sahih al-Bukhari 1741 (Kitab 25, Hadis 219); isyarat ke langit: Sahih Muslim 1218a (Kitab 15, Hadis 159)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:1741"
   },
   {
    "id": "h10",

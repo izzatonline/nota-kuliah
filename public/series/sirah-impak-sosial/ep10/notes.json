@@ -135,13 +135,14 @@
    "kind": "hadith",
    "ref": "Kisah rahib Bahira di Busra",
    "t": 676,
-   "arabic": null,
-   "translation": "Rahib melihat tanda kenabian di belakang Nabi SAW, bertanya hubungan Abu Talib dengannya, lalu menasihatkan Abu Talib pulang ke Makkah kerana bimbang anak itu ditahan oleh orang Rom.",
+   "arabic": "وَإِنِّي أَعْرِفُهُ بِخَاتَمِ النُّبُوَّةِ أَسْفَلَ مِنْ غُضْرُوفِ كَتِفِهِ مِثْلَ التُّفَّاحَةِ … فَإِنَّ الرُّومَ إِذَا رَأَوْهُ عَرَفُوهُ بِالصِّفَةِ فَيَقْتُلُونَهُ … أَنْشُدُكُمُ اللَّهَ أَيُّكُمْ وَلِيُّهُ قَالُوا أَبُو طَالِبٍ فَلَمْ يَزَلْ يُنَاشِدُهُ حَتَّى رَدَّهُ أَبُو طَالِبٍ",
+   "translation": "Rahib mengenali Nabi SAW melalui khatam kenabian di bawah tulang bahu baginda. Dia bertanya siapa penjaga baginda, lalu terus mendesak Abu Talib sehingga Abu Talib menghantar baginda pulang, kerana bimbang orang Rom akan mengenali dan membunuh baginda.",
    "context": "Ustaz menyebut sumber paling berautoriti kisah ini ialah riwayat Tirmidhi, tetapi ia dinilai daif dan banyak riwayatnya bercanggah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Tirmidhi",
-   "grade": "Daif (menurut ustaz)",
-   "verified": false
+   "narrator": "Abu Musa Al-Asy'ari RA",
+   "source": "Jami' at-Tirmidhi 3620 (Kitab 49, Hadis 16)",
+   "grade": "Daif (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3620"
   },
   {
    "id": "q2-146",

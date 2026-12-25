@@ -277,13 +277,14 @@
    "kind": "hadith",
    "ref": "Ibn Abbas RA tentang melihat dengan hati",
    "t": 1380,
-   "arabic": null,
+   "arabic": "رَآهُ بِقَلْبِهِ",
    "translation": "Nabi SAW melihat Allah dengan hatinya.",
    "context": "Ini tafsiran Ibn Abbas RA, bukan kata-kata Nabi SAW yang jelas. Inilah punca khilaf.",
    "narrator": "Abdullah bin Abbas RA",
-   "source": "Disebut oleh ustaz sebagai hadis yang kuat",
-   "grade": "Kuat",
-   "verified": false
+   "source": "Sahih Muslim 176a (Kitab 1, Hadis 341)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:176a"
   },
   {
    "id": "h-abudzar",
@@ -331,13 +332,14 @@
    "kind": "hadith",
    "ref": "Hadis perjanjian antara kita dengan mereka",
    "t": 2561,
-   "arabic": "الْعَهْدُ الَّذِي بَيْنَنَا وَبَيْنَهُمُ الصَّلَاةُ، فَمَنْ تَرَكَهَا فَقَدْ كَفَرَ",
+   "arabic": "الْعَهْدُ الَّذِي بَيْنَنَا وَبَيْنَهُمُ الصَّلاَةُ فَمَنْ تَرَكَهَا فَقَدْ كَفَرَ",
    "translation": "Perjanjian antara kita dengan mereka ialah solat. Sesiapa yang meninggalkannya, sungguh dia telah kufur.",
    "context": "Ustaz menegaskan maksudnya meninggalkan dengan sengaja dan tidak mengimani kefarduannya.",
-   "narrator": "Perawi tidak disebut dalam kuliah",
-   "source": "Tirmidhi, An-Nasa'i, Ibn Majah",
-   "grade": "Sahih",
-   "verified": false
+   "narrator": "Buraidah RA",
+   "source": "Jami' at-Tirmidhi 2621 (Kitab 40, Hadis 16)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2621"
   },
   {
    "id": "h-dusta",

@@ -210,13 +210,14 @@
    "kind": "hadith",
    "ref": "Ali menguruskan jenazah Abu Talib",
    "t": 2235,
-   "arabic": null,
+   "arabic": "إِنَّ عَمَّكَ الشَّيْخَ الضَّالَّ قَدْ مَاتَ. قَالَ اذْهَبْ فَوَارِ أَبَاكَ ثُمَّ لاَ تُحْدِثَنَّ شَيْئًا حَتَّى تَأْتِيَنِي. فَذَهَبْتُ فَوَارَيْتُهُ وَجِئْتُهُ فَأَمَرَنِي فَاغْتَسَلْتُ وَدَعَا لِي",
    "translation": "Ali berkata kepada Nabi SAW bahawa bapa saudaranya yang sesat telah mati; Nabi SAW menyuruhnya menguruskan dan menguburkannya, kemudian baginda mendoakan Ali.",
    "context": "Ustaz menyebut Ali tidak pernah merasa lebih gembira daripada hari mendengar doa itu.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Musnad Ahmad dan Sunan Abu Daud",
-   "grade": "Sahih",
-   "verified": false
+   "narrator": "Ali bin Abi Talib RA",
+   "source": "Sunan Abi Dawud 3214 (Kitab 21, Hadis 126)",
+   "grade": "Sahih (Al-Albani)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/abudawud:3214"
   },
   {
    "id": "h6",

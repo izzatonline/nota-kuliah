@@ -149,13 +149,14 @@
    "kind": "hadith",
    "ref": "Pesan Nabi Ibrahim: tanah syurga dan zikir",
    "t": 666,
-   "arabic": null,
+   "arabic": "لَقِيتُ إِبْرَاهِيمَ لَيْلَةَ أُسْرِيَ بِي فَقَالَ يَا مُحَمَّدُ أَقْرِئْ أُمَّتَكَ مِنِّي السَّلاَمَ وَأَخْبِرْهُمْ أَنَّ الْجَنَّةَ طَيِّبَةُ التُّرْبَةِ عَذْبَةُ الْمَاءِ وَأَنَّهَا قِيعَانٌ وَأَنَّ غِرَاسَهَا سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ",
    "translation": "Nabi Ibrahim berkata: wahai Muhammad, sampaikan salamku kepada umatmu dan beritahu mereka syurga itu subur tanahnya, manis airnya, lapang dan kosong, dan benihnya ialah Subhanallah, Alhamdulillah, La ilaha illallah dan Allahu akbar.",
-   "context": "Hadis yang dinilai sahih dan sebahagian ulama menghasankannya.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Tirmidhi dan Ahmad",
-   "grade": "Sahih, sebahagian ulama menghasankannya (menurut ustaz)",
-   "verified": false
+   "context": "Ustaz menyebut hadis ini dinilai sahih dan sebahagian ulama menghasankannya.",
+   "narrator": "Abdullah bin Mas'ud RA",
+   "source": "Jami' at-Tirmidhi 3462 (Kitab 48, Hadis 93)",
+   "grade": "Daif (Darussalam); Tirmidhi: Hasan gharib; ustaz: Sahih atau Hasan",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3462"
   },
   {
    "id": "h2",
@@ -175,13 +176,14 @@
    "kind": "hadith",
    "ref": "Azab pemakan riba: perut penuh ular",
    "t": 1045,
-   "arabic": null,
+   "arabic": "أَتَيْتُ لَيْلَةَ أُسْرِيَ بِي عَلَى قَوْمٍ بُطُونُهُمْ كَالْبُيُوتِ فِيهَا الْحَيَّاتُ تُرَى مِنْ خَارِجِ بُطُونِهِمْ فَقُلْتُ مَنْ هَؤُلاَءِ يَا جِبْرَائِيلُ قَالَ هَؤُلاَءِ أَكَلَةُ الرِّبَا",
    "translation": "Pada malam aku diisra'kan aku melewati satu kaum yang perut mereka seperti rumah, di dalamnya ular yang kelihatan dari luar. Jibril berkata: mereka pemakan riba.",
    "context": "Ustaz menyatakan hadis ini dihasankan ulama hadis.",
    "narrator": "Abu Hurairah RA",
-   "source": "Ibn Majah dan Ahmad",
-   "grade": "Hasan (menurut ustaz)",
-   "verified": false
+   "source": "Sunan Ibn Majah 2273 (Kitab 12, Hadis 137)",
+   "grade": "Daif (Darussalam); ustaz: Hasan",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/ibnmajah:2273"
   },
   {
    "id": "q2-278",
