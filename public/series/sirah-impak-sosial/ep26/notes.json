@@ -133,13 +133,14 @@
    "kind": "hadith",
    "ref": "Al-Kauthar ialah sungai di syurga",
    "t": 542,
-   "arabic": null,
-   "translation": "Al-Kauthar ialah sungai di syurga dan telaga Nabi SAW; luasnya sejauh perjalanan sebulan, airnya lebih putih daripada susu dan lebih harum daripada kasturi, cawannya seperti bintang di langit, dan sesiapa yang minum tidak akan dahaga selamanya.",
-   "context": "Huraian makna Al-Kauthar.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "الْكَوْثَرُ نَهْرٌ فِي الْجَنَّةِ … حَوْضِي مَسِيرَةُ شَهْرٍ، مَاؤُهُ أَبْيَضُ مِنَ اللَّبَنِ، وَرِيحُهُ أَطْيَبُ مِنَ الْمِسْكِ، وَكِيزَانُهُ كَنُجُومِ السَّمَاءِ، مَنْ شَرِبَ مِنْهَا فَلاَ يَظْمَأُ أَبَدًا",
+   "translation": "Al-Kauthar ialah sungai di syurga. Tentang telaga Nabi SAW: luasnya sejauh perjalanan sebulan, airnya lebih putih daripada susu dan lebih harum daripada kasturi, cawannya seperti bintang di langit, dan sesiapa yang minum daripadanya tidak akan dahaga selamanya.",
+   "context": "Huraian makna Al-Kauthar. Digabungkan daripada dua hadis.",
+   "narrator": "Abdullah bin Umar RA; Abdullah bin Amr RA",
+   "source": "Jami' at-Tirmidhi 3361 (Kitab 47, Hadis 413); telaga: Sahih al-Bukhari 6579 (Kitab 81, Hadis 167)",
+   "grade": "Hasan (Darussalam). Telaga: Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3361"
   },
   {
    "id": "q108-3",
@@ -245,13 +246,14 @@
    "kind": "hadith",
    "ref": "Islam bermula asing",
    "t": 2213,
-   "arabic": null,
+   "arabic": "بَدَأَ الإِسْلاَمُ غَرِيبًا وَسَيَعُودُ كَمَا بَدَأَ غَرِيبًا فَطُوبَى لِلْغُرَبَاءِ",
    "translation": "Islam bermula dalam keadaan asing dan akan kembali asing; maka beruntunglah orang-orang yang asing.",
    "context": "Peneguhan bagi minoriti yang bertahan dengan iman.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 145 (Kitab 1, Hadis 279)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:145"
   },
   {
    "id": "h19",

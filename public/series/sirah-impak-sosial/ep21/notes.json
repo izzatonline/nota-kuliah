@@ -9,7 +9,7 @@
  "summary": "Ustaz Azlan menceritakan sepuluh orang terawal memeluk Islam dan bagaimana dakwah bermula secara tertutup. Khadijah RA ialah orang pertama, diikuti Ali (berusia sekitar 10 tahun), Zaid bin Harithah, dan Abu Bakar yang kemudian membawa Uthman, Zubair, Abdul Rahman bin Auf, Talhah dan Sa'ad bin Abi Waqqas. Ustaz turut menyentuh solat dua rakaat yang diajar Jibril, hubungan keluarga yang menyokong dakwah, rumah Al-Arqam sebagai markas, dan petunjuk bahawa perubahan besar sering bermula daripada kelompok kecil yang berpegang dengan kebenaran.",
  "keyPoints": [
   "Khadijah RA ialah orang pertama memeluk Islam dan orang pertama yang diajar Nabi SAW solat.",
-  "Solat awal ialah dua rakaat sebelum matahari terbit dan selepas matahari terbenam, menurut hadis Aisyah.",
+  "Solat awal ialah dua rakaat sebelum matahari terbit dan selepas matahari terbenam, menurut ustaz.",
   "Ali bin Abi Talib, ketika itu sekitar 10 tahun, memeluk Islam selepas mengambil satu malam berfikir.",
   "Abu Bakar tidak teragak-agak menerima Islam dan membawa sebahagian besar sepuluh sahabat yang dijanjikan syurga.",
   "Rumah Al-Arqam, daripada kabilah Abu Jahal, menjadi markas dakwah tertutup selama sekitar tiga tahun.",
@@ -125,13 +125,14 @@
    "kind": "hadith",
    "ref": "Solat pertama difardukan dua rakaat",
    "t": 295,
-   "arabic": null,
-   "translation": "Solat yang mula-mula difardukan ialah dua rakaat, dua rakaat sebelum matahari terbit dan dua rakaat selepas matahari terbenam.",
-   "context": "Solat awal sebelum solat lima waktu diwajibkan.",
+   "arabic": "فَرَضَ اللَّهُ الصَّلاَةَ حِينَ فَرَضَهَا رَكْعَتَيْنِ رَكْعَتَيْنِ فِي الْحَضَرِ وَالسَّفَرِ، فَأُقِرَّتْ صَلاَةُ السَّفَرِ، وَزِيدَ فِي صَلاَةِ الْحَضَرِ",
+   "translation": "Ketika Allah mula-mula mewajibkan solat, ia dua rakaat dua rakaat, ketika bermukim dan bermusafir. Kemudian solat musafir dikekalkan, dan solat ketika bermukim ditambah.",
+   "context": "Solat awal sebelum solat lima waktu diwajibkan. Ustaz menyebut dua rakaat sebelum matahari terbit dan dua rakaat selepas matahari terbenam; waktu itu tiada dalam lafaz hadis ini.",
    "narrator": "Aisyah RA",
-   "source": "Sumber tidak disebut dalam kuliah",
+   "source": "Sahih al-Bukhari 350 (Kitab 8, Hadis 2)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:350"
   },
   {
    "id": "h2",

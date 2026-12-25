@@ -150,13 +150,14 @@
    "kind": "hadith",
    "ref": "Puasa Asyura",
    "t": 600,
-   "arabic": null,
+   "arabic": "قَدِمَ النَّبِيُّ صلى الله عليه وسلم الْمَدِينَةَ، فَرَأَى الْيَهُودَ تَصُومُ يَوْمَ عَاشُورَاءَ، فَقَالَ مَا هَذَا. قَالُوا هَذَا يَوْمٌ صَالِحٌ، هَذَا يَوْمٌ نَجَّى اللَّهُ بَنِي إِسْرَائِيلَ مِنْ عَدُوِّهِمْ، فَصَامَهُ مُوسَى. قَالَ فَأَنَا أَحَقُّ بِمُوسَى مِنْكُمْ. فَصَامَهُ وَأَمَرَ بِصِيَامِهِ … فَإِذَا كَانَ الْعَامُ الْمُقْبِلُ - إِنْ شَاءَ اللَّهُ - صُمْنَا الْيَوْمَ التَّاسِعَ",
    "translation": "Nabi SAW melihat Yahudi berpuasa pada 10 Muharram kerana Musa diselamatkan; baginda berkata kami lebih berhak ke atas Musa, lalu memerintahkan puasa dan bercadang menambah 9 Muharram tahun hadapan.",
-   "context": "Asas sunnah berpuasa Asyura dan Tasu'a.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "context": "Asas sunnah berpuasa Asyura dan Tasu'a. Rancangan berpuasa pada 9 Muharram datang daripada hadis yang berasingan.",
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Sahih al-Bukhari 2004 (Kitab 30, Hadis 109); hari kesembilan: Sahih Muslim 1134a (Kitab 13, Hadis 172)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:2004"
   },
   {
    "id": "q26-214",
@@ -216,15 +217,16 @@
   {
    "id": "h13",
    "kind": "hadith",
-   "ref": "Dengarlah Quran seperti baru diturunkan",
+   "ref": "Membaca Quran seperti baru diturunkan",
    "t": 2839,
-   "arabic": null,
-   "translation": "Sesiapa yang ingin mendengar Quran dibacakan seperti baru diturunkan, hendaklah mendengar Ibn Ummi Abd (Abdullah bin Mas'ud).",
+   "arabic": "مَنْ أَحَبَّ أَنْ يَقْرَأَ الْقُرْآنَ غَضًّا كَمَا أُنْزِلَ فَلْيَقْرَأْهُ عَلَى قِرَاءَةِ ابْنِ أُمِّ عَبْدٍ",
+   "translation": "Sesiapa yang ingin membaca Quran segar seperti ketika ia diturunkan, hendaklah membacanya menurut bacaan Ibn Ummi Abd (Abdullah bin Mas'ud).",
    "context": "Mengapa Abdullah bin Mas'ud berani membaca di khalayak.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Mas'ud RA, daripada Abu Bakar RA dan Umar RA",
+   "source": "Sunan Ibn Majah 138 (Muqaddimah, Hadis 138)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/ibnmajah:138"
   },
   {
    "id": "q25-4",
