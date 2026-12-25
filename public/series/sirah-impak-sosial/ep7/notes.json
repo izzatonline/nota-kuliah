@@ -135,13 +135,14 @@
    "kind": "hadith",
    "ref": "Aku bersama sangkaan hamba-Ku terhadap-Ku",
    "t": 225,
-   "arabic": null,
-   "translation": "Allah berfirman: Aku bersama sangkaan hamba-Ku terhadap-Ku dan Aku bersamanya apabila dia mengingati-Ku. Jika dia mengingati-Ku dalam satu majlis, Aku mengingatinya dalam majlis yang lebih tinggi dan lebih mulia.",
+   "arabic": "يَقُولُ اللَّهُ تَعَالَى أَنَا عِنْدَ ظَنِّ عَبْدِي بِي، وَأَنَا مَعَهُ إِذَا ذَكَرَنِي، فَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي، وَإِنْ ذَكَرَنِي فِي مَلأٍ ذَكَرْتُهُ فِي مَلأٍ خَيْرٍ مِنْهُمْ",
+   "translation": "Allah berfirman: Aku bersama sangkaan hamba-Ku terhadap-Ku dan Aku bersamanya apabila dia mengingati-Ku. Jika dia mengingati-Ku dalam dirinya, Aku mengingatinya dalam diri-Ku. Jika dia mengingati-Ku dalam satu kumpulan, Aku mengingatinya dalam kumpulan yang lebih baik daripada mereka.",
    "context": "Ustaz mengaitkan hadis qudsi ini dengan sangka baik Halimah terhadap takdir Allah.",
    "narrator": "Abu Hurairah RA",
-   "source": "Imam Bukhari dan Muslim",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 7405 (Kitab 97, Hadis 34)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:7405"
   },
   {
    "id": "q64-11",

@@ -135,13 +135,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW melamar Ummu Hani selepas Fathu Makkah",
    "t": 348,
-   "arabic": null,
+   "arabic": "خَطَبَ أُمَّ هَانِئٍ بِنْتَ أَبِي طَالِبٍ فَقَالَتْ يَا رَسُولَ اللَّهِ إِنِّي قَدْ كَبِرْتُ وَلِيَ عِيَالٌ. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم خَيْرُ نِسَاءٍ رَكِبْنَ … أَحْنَاهُ عَلَى وَلَدٍ فِي صِغَرِهِ",
    "translation": "Nabi SAW melamar Ummu Hani; beliau menjawab bahawa dirinya sudah tua dan mempunyai anak-anak, lalu Nabi SAW bersabda bahawa sebaik-baik wanita penunggang unta ialah yang paling penyayang terhadap anak kecil dan paling menjaga harta suaminya.",
    "context": "Hadis sahih yang menunjukkan lamaran berlaku selepas Fathu Makkah dan ditolak, bukan sebelum kenabian.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Imam Muslim",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 2527d (Kitab 44, Hadis 288), dengan lafaz 2527c",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2527d"
   },
   {
    "id": "h0",

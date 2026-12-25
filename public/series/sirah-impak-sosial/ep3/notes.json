@@ -147,13 +147,14 @@
    "kind": "hadith",
    "ref": "Kisah ghulam, rahib dan raja (Ashabul Ukhdud)",
    "t": 810,
-   "arabic": null,
+   "arabic": "كَانَ مَلِكٌ فِيمَنْ كَانَ قَبْلَكُمْ وَكَانَ لَهُ سَاحِرٌ … إِنَّكَ لَسْتَ بِقَاتِلِي حَتَّى تَفْعَلَ مَا آمُرُكَ بِهِ … تَجْمَعُ النَّاسَ فِي صَعِيدٍ وَاحِدٍ وَتَصْلُبُنِي عَلَى جِذْعٍ ثُمَّ خُذْ سَهْمًا مِنْ كِنَانَتِي ثُمَّ ضَعِ السَّهْمَ فِي كَبِدِ الْقَوْسِ ثُمَّ قُلْ بِاسْمِ اللَّهِ رَبِّ الْغُلاَمِ. ثُمَّ ارْمِنِي فَإِنَّكَ إِذَا فَعَلْتَ ذَلِكَ قَتَلْتَنِي … فَقَالَ النَّاسُ آمَنَّا بِرَبِّ الْغُلاَمِ",
    "translation": "Nabi SAW menceritakan bahawa sebelum kamu ada seorang raja yang mempunyai tukang sihir. Apabila tukang sihir itu tua, dia meminta seorang budak untuk diajar. Budak itu bertemu rahib yang mengajarnya tauhid, lalu dikurniakan kemampuan menyembuhkan orang sakit dengan izin Allah. Raja menyeksa rahib dan menteri yang beriman, tetapi budak itu tetap teguh. Akhirnya budak itu menunjukkan cara membunuhnya dengan memanah dan menyebut nama Tuhan budak ini; rakyat pun beriman dan raja menggali parit berapi untuk membakar mereka.",
    "context": "Ustaz menyebut kisah ini sahih dan diriwayatkan oleh Suhaib Ar-Rumi dalam Sahih Muslim. Ia berkait dengan Surah Al-Buruj menurut ramai ulama tafsir.",
    "narrator": "Suhaib Ar-Rumi RA",
-   "source": "Sahih Muslim",
-   "grade": "Sahih (disebut ustaz)",
-   "verified": false
+   "source": "Sahih Muslim 3005 (Kitab 55, Hadis 93)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:3005"
   },
   {
    "id": "h8",

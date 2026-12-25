@@ -129,13 +129,14 @@
    "kind": "hadith",
    "ref": "Hadis Aisyah tentang permulaan wahyu (sambungan)",
    "t": 473,
-   "arabic": null,
-   "translation": "Nabi SAW bertahannuth di Gua Hira dengan bekal, kemudian pulang kepada Khadijah; datang kepadanya al-haq, lalu Jibril berkata 'Bacalah', dan baginda menjawab 'Aku tidak boleh membaca'. Jibril memeluknya sehingga hampir hilang nafas, melepaskannya, berulang tiga kali, lalu menyampaikan lima ayat Al-Alaq.",
-   "context": "Hadis sahih dalam Sahih Bukhari, kitab permulaan wahyu, nombor satu.",
+   "arabic": "وَكَانَ يَخْلُو بِغَارِ حِرَاءٍ فَيَتَحَنَّثُ فِيهِ وَهُوَ التَّعَبُّدُ اللَّيَالِيَ ذَوَاتِ الْعَدَدِ قَبْلَ أَنْ يَنْزِعَ إِلَى أَهْلِهِ، وَيَتَزَوَّدُ لِذَلِكَ، ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ، فَيَتَزَوَّدُ لِمِثْلِهَا، حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ. قَالَ مَا أَنَا بِقَارِئٍ. قَالَ فَأَخَذَنِي فَغَطَّنِي حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي … فَأَخَذَنِي فَغَطَّنِي الثَّالِثَةَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ * خَلَقَ الإِنْسَانَ مِنْ عَلَقٍ * اقْرَأْ وَرَبُّكَ الأَكْرَمُ",
+   "translation": "Nabi SAW bertahannuth di Gua Hira dengan bekal, kemudian pulang kepada Khadijah untuk mengambil bekal lagi, hingga datang kepadanya al-haq. Malaikat berkata 'Bacalah', dan baginda menjawab 'Aku tidak boleh membaca'. Malaikat memeluknya sehingga baginda kepayahan, lalu melepaskannya. Ini berulang tiga kali, kemudian dibacakan ayat permulaan surah Al-Alaq.",
+   "context": "Hadis sahih dalam Sahih Bukhari, kitab permulaan wahyu, hadis nombor 3.",
    "narrator": "Aisyah RA",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 3 (Kitab 1, Hadis 3)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3"
   },
   {
    "id": "q93-7",
@@ -254,13 +255,14 @@
    "kind": "hadith",
    "ref": "Ucapan Khadijah kepada Nabi SAW",
    "t": 3331,
-   "arabic": null,
+   "arabic": "كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
    "translation": "Demi Allah, Allah tidak akan menghinakanmu; engkau menyambung silaturahim, memikul beban orang, memberi kepada yang tiada, memuliakan tetamu dan menolong mereka yang ditimpa musibah.",
    "context": "Khadijah meneguhkan Nabi SAW berdasarkan akhlak baginda sebelum kenabian.",
    "narrator": "Aisyah RA",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 3 (Kitab 1, Hadis 3)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3"
   },
   {
    "id": "h4",
@@ -293,13 +295,14 @@
    "kind": "hadith",
    "ref": "Percakapan Waraqah bin Naufal",
    "t": 4250,
-   "arabic": null,
+   "arabic": "هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى … لَمْ يَأْتِ رَجُلٌ قَطُّ بِمِثْلِ مَا جِئْتَ بِهِ إِلاَّ عُودِيَ، وَإِنْ يُدْرِكْنِي يَوْمُكَ أَنْصُرْكَ نَصْرًا مُؤَزَّرًا",
    "translation": "Waraqah berkata ini ialah namus yang diturunkan kepada Musa; dan sekiranya dia masih hidup ketika kaummu menghalaumu, dia akan menolong sepenuhnya, kerana tidak ada orang yang membawa seperti yang engkau bawa melainkan dimusuhi.",
    "context": "Bahagian akhir hadis Aisyah tentang pertemuan dengan Waraqah.",
    "narrator": "Aisyah RA",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 3 (Kitab 1, Hadis 3)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3"
   },
   {
    "id": "h6",

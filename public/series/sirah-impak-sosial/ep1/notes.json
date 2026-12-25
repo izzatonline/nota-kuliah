@@ -174,13 +174,14 @@
    "kind": "hadith",
    "ref": "Hadis Ibn Abbas: kisah Hajar dan Ismail",
    "t": 535,
-   "arabic": null,
+   "arabic": "آللَّهُ الَّذِي أَمَرَكَ بِهَذَا قَالَ نَعَمْ. قَالَتْ إِذًا لاَ يُضَيِّعُنَا … فَفَعَلَتْ ذَلِكَ سَبْعَ مَرَّاتٍ … فَذَلِكَ سَعْىُ النَّاسِ بَيْنَهُمَا",
    "translation": "Hajar dan Ismail ditinggalkan di Mekah dengan sedikit tamar dan air. Hajar bertanya sama ada Allah yang memerintahkan, lalu Ibrahim menjawab ya, dan Hajar berkata Allah tidak akan mensia-siakan mereka. Hajar berulang-alik antara Safa dan Marwah tujuh kali sebelum zam-zam terpancar.",
    "context": "Hadis yang panjang. Ustaz membaca bahagian-bahagian penting dan Nabi SAW menyebut sa'i sebagai kesinambungan perbuatan Hajar.",
    "narrator": "Abdullah bin Abbas RA",
-   "source": "Sahih Bukhari",
+   "source": "Sahih al-Bukhari 3364 (Kitab 60, Hadis 38)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3364"
   },
   {
    "id": "q14-37",

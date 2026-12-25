@@ -160,13 +160,14 @@
    "kind": "hadith",
    "ref": "Puasa hari Isnin kerana hari kelahiran Nabi",
    "t": 594,
-   "arabic": null,
-   "translation": "Seorang Arab Badui bertanya kepada Nabi SAW mengapa baginda berpuasa pada hari Isnin. Baginda menjawab bahawa itu hari baginda dilahirkan dan hari baginda dilantik menerima wahyu pertama.",
+   "arabic": "سُئِلَ عَنْ صَوْمِ الاِثْنَيْنِ فَقَالَ فِيهِ وُلِدْتُ وَفِيهِ أُنْزِلَ عَلَىَّ",
+   "translation": "Nabi SAW ditanya tentang puasa pada hari Isnin. Baginda menjawab bahawa pada hari itu baginda dilahirkan dan pada hari itu wahyu diturunkan kepada baginda.",
    "context": "Ustaz menyatakan ini fakta yang pasti kerana hadisnya sahih, dan sunnahnya ialah berpuasa serta bergembira pada hari Isnin.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Muslim",
-   "grade": "Sahih (disebut ustaz)",
-   "verified": false
+   "narrator": "Abu Qatadah Al-Ansari RA",
+   "source": "Sahih Muslim 1162e (Kitab 13, Hadis 256)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:1162e"
   },
   {
    "id": "h4",
@@ -197,15 +198,16 @@
   {
    "id": "h5",
    "kind": "hadith",
-   "ref": "Abu Lahab, Thuwaibah dan rehat pada hari Isnin",
+   "ref": "Abu Lahab dan Thuwaibah",
    "t": 1772,
-   "arabic": null,
-   "translation": "Abu Lahab memerdekakan Thuwaibah kerana gembira dengan kelahiran Nabi SAW. Al-Abbas kemudian bermimpi bahawa di dalam neraka Abu Lahab diberi kerehatan pada hari Isnin kerana kegembiraan itu.",
-   "context": "Ustaz menyebut hadis ini ada dalam Sahih Bukhari tetapi diperselisihkan; sebahagian ulama menjadikannya hujah, sebahagian menolak pemahaman itu. Ia disebut sebagai maklumat sahaja dan tiada anjuran umum daripadanya.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Bukhari",
+   "arabic": "وَثُوَيْبَةُ مَوْلاَةٌ لأَبِي لَهَبٍ كَانَ أَبُو لَهَبٍ أَعْتَقَهَا فَأَرْضَعَتِ النَّبِيَّ صلى الله عليه وسلم فَلَمَّا مَاتَ أَبُو لَهَبٍ أُرِيَهُ بَعْضُ أَهْلِهِ بِشَرِّ حِيبَةٍ قَالَ لَهُ مَاذَا لَقِيتَ قَالَ أَبُو لَهَبٍ لَمْ أَلْقَ بَعْدَكُمْ غَيْرَ أَنِّي سُقِيتُ فِي هَذِهِ بِعَتَاقَتِي ثُوَيْبَةَ",
+   "translation": "Urwah berkata: Thuwaibah ialah hamba Abu Lahab yang telah dimerdekakannya, lalu dia menyusukan Nabi SAW. Selepas Abu Lahab mati, seorang ahli keluarganya bermimpi melihatnya dalam keadaan yang buruk. Abu Lahab berkata dia tidak mendapat apa-apa kebaikan selepas meninggalkan mereka, cuma dia diberi sedikit minuman kerana memerdekakan Thuwaibah.",
+   "context": "Ustaz menyebut hadis ini ada dalam Sahih Bukhari tetapi diperselisihkan; sebahagian ulama menjadikannya hujah, sebahagian menolak pemahaman itu. Ia disebut sebagai maklumat sahaja dan tiada anjuran umum daripadanya. Ustaz menceritakan mimpi itu sebagai mimpi Al-Abbas dan mengaitkannya dengan hari Isnin; butiran itu tiada dalam lafaz Bukhari ini.",
+   "narrator": "Urwah bin Az-Zubair",
+   "source": "Sahih al-Bukhari 5101 (Kitab 67, Hadis 39)",
    "grade": "Diperselisihkan ulama (disebut ustaz)",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5101"
   },
   {
    "id": "h7",

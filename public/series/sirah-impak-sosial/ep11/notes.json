@@ -167,13 +167,14 @@
    "kind": "hadith",
    "ref": "Lelaki yang berpesan supaya dibakar",
    "t": 414,
-   "arabic": null,
+   "arabic": "كَانَ رَجُلٌ يُسْرِفُ عَلَى نَفْسِهِ، فَلَمَّا حَضَرَهُ الْمَوْتُ قَالَ لِبَنِيهِ إِذَا أَنَا مُتُّ فَأَحْرِقُونِي ثُمَّ اطْحَنُونِي ثُمَّ ذَرُّونِي فِي الرِّيحِ، فَوَاللَّهِ لَئِنْ قَدَرَ عَلَىَّ رَبِّي لَيُعَذِّبَنِّي عَذَابًا مَا عَذَّبَهُ أَحَدًا. فَلَمَّا مَاتَ فُعِلَ بِهِ ذَلِكَ، فَأَمَرَ اللَّهُ الأَرْضَ، فَقَالَ اجْمَعِي مَا فِيكِ مِنْهُ. فَفَعَلَتْ فَإِذَا هُوَ قَائِمٌ، فَقَالَ مَا حَمَلَكَ عَلَى مَا صَنَعْتَ قَالَ يَا رَبِّ، خَشْيَتُكَ. فَغَفَرَ لَهُ",
    "translation": "Seorang lelaki yang telah melampaui batas terhadap dirinya berputus asa dengan dosanya. Dia berpesan kepada anak-anaknya supaya apabila dia mati, mereka membakarnya, menghancurkannya menjadi debu dan melemparkannya supaya dibawa angin. Dia berkata, demi Allah, jika Tuhanku dapat menangkapku nescaya Dia mengazabku dengan azab yang tidak pernah Dia azabkan kepada sesiapa. Allah menghimpunkannya kembali dan bertanya mengapa dia berbuat demikian. Dia menjawab, semata-mata kerana takut kepada-Mu, lalu Allah mengampuninya.",
    "context": "Para ulama membincangkan sama ada perbuatan lelaki ini kufur, namun Allah mengampuninya kerana takut kepada-Nya. Ustaz berpegang pada keadilan dan rahmat Allah dalam hal ini.",
    "narrator": "Abu Hurairah RA",
-   "source": "Sahih al-Bukhari",
+   "source": "Sahih al-Bukhari 3481 (Kitab 60, Hadis 148)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3481"
   },
   {
    "id": "h4",
@@ -234,26 +235,28 @@
    "kind": "hadith",
    "ref": "Makanan terbaik hasil usaha tangan sendiri",
    "t": 1972,
-   "arabic": null,
+   "arabic": "مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ",
    "translation": "Tidak ada seseorang yang memakan makanan yang lebih baik daripada makanan yang terhasil daripada usaha tangannya sendiri.",
    "context": "Ustaz menekankan sifat bekerja secara mandiri dan mengingatkan bahawa rezeki ialah soal bergerak, bukan sekadar duduk beribadah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih al-Bukhari",
+   "narrator": "Al-Miqdam RA",
+   "source": "Sahih al-Bukhari 2072 (Kitab 34, Hadis 25)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:2072"
   },
   {
    "id": "h9",
    "kind": "hadith",
    "ref": "Memikul kayu api lebih baik daripada meminta-minta",
    "t": 2077,
-   "arabic": null,
+   "arabic": "لأَنْ يَحْتَطِبَ أَحَدُكُمْ حُزْمَةً عَلَى ظَهْرِهِ خَيْرٌ مِنْ أَنْ يَسْأَلَ أَحَدًا، فَيُعْطِيَهُ أَوْ يَمْنَعَهُ",
    "translation": "Sesungguhnya seseorang yang pergi memotong kayu api dan memikulnya di belakangnya lebih baik daripada seseorang yang meminta-minta, sama ada diberi ataupun ditolak.",
    "context": "Yang lebih baik ialah orang yang mencari nafkah dengan usaha kerasnya sendiri.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih al-Bukhari",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 2074 (Kitab 34, Hadis 27)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:2074"
   },
   {
    "id": "h10",
@@ -273,13 +276,14 @@
    "kind": "hadith",
    "ref": "Sombong pada penggembala unta, tenang pada penggembala kambing",
    "t": 2489,
-   "arabic": null,
+   "arabic": "الْفَخْرُ وَالْخُيَلاَءُ فِي الْفَدَّادِينَ أَهْلِ الْوَبَرِ وَالسَّكِينَةُ فِي أَهْلِ الْغَنَمِ",
    "translation": "Kesombongan dan rasa tinggi diri ada pada orang yang mengembala unta, manakala ketenangan dan kelembutan ada pada orang yang mengembala kambing.",
    "context": "Ustaz menegaskan hadis ini menyebut kambing secara khusus, bukan unta, kuda atau lembu, dan kerja yang kotor melembutkan hati.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Muslim",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 52f (Kitab 1, Hadis 94)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:52f"
   },
   {
    "id": "h12",

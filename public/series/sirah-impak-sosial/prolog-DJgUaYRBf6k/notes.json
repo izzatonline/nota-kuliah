@@ -314,13 +314,14 @@
    "kind": "hadith",
    "ref": "Hadis ziarah kubur dan ikhwan Nabi SAW",
    "t": 4459,
-   "arabic": "السَّلَامُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ",
+   "arabic": "السَّلاَمُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لاَحِقُونَ وَدِدْتُ أَنَّا قَدْ رَأَيْنَا إِخْوَانَنَا … أَنْتُمْ أَصْحَابِي وَإِخْوَانُنَا الَّذِينَ لَمْ يَأْتُوا بَعْدُ … فَإِنَّهُمْ يَأْتُونَ غُرًّا مُحَجَّلِينَ مِنَ الْوُضُوءِ وَأَنَا فَرَطُهُمْ عَلَى الْحَوْضِ أَلاَ لَيُذَادَنَّ رِجَالٌ عَنْ حَوْضِي كَمَا يُذَادُ الْبَعِيرُ الضَّالُّ أُنَادِيهِمْ أَلاَ هَلُمَّ. فَيُقَالُ إِنَّهُمْ قَدْ بَدَّلُوا بَعْدَكَ. فَأَقُولُ سُحْقًا سُحْقًا",
    "translation": "Nabi SAW menziarahi perkuburan, memberi salam kepada penghuninya, lalu berkata baginda rindu bertemu ikhwan, iaitu orang beriman yang belum lahir. Baginda akan mengenali mereka daripada cahaya anggota wuduk dan menunggu di telaga, tetapi sebahagian akan dihalau kerana menukar ajaran.",
    "context": "Sahabat bertanya 'bukankah kami saudaramu?' dan Baginda menjawab mereka sahabat, manakala ikhwan datang kemudian.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Muslim",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 249a (Kitab 2, Hadis 51)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:249a"
   },
   {
    "id": "q3-31",
