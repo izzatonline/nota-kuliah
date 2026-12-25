@@ -139,13 +139,14 @@
    "kind": "hadith",
    "ref": "Hajar Aswad turun daripada syurga dan menjadi hitam",
    "t": 1431,
-   "arabic": null,
+   "arabic": "نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ",
    "translation": "Nabi SAW bersabda bahawa Hajar Aswad turun daripada syurga, lebih putih daripada susu, lalu menjadi hitam kerana dosa anak-anak Adam.",
    "context": "Ustaz menyampaikan sabda Nabi SAW. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Jami' at-Tirmidhi 877 (Kitab 9, Hadis 70)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:877"
   },
   {
    "id": "h2",

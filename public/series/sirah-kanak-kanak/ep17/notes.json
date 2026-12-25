@@ -145,13 +145,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW di Bukit Safa",
    "t": 613,
-   "arabic": null,
-   "translation": "Nabi SAW naik ke Bukit Safa, memanggil kaumnya dan bertanya adakah mereka percaya jika diberitahu ada tentera di belakang bukit. Mereka menjawab ya, lalu baginda memberi amaran tentang azab, dan Abu Lahab mencelanya.",
+   "arabic": "أَرَأَيْتُمْ إِنْ أَخْبَرْتُكُمْ أَنَّ خَيْلاً تَخْرُجُ مِنْ سَفْحِ هَذَا الْجَبَلِ أَكُنْتُمْ مُصَدِّقِيَّ. قَالُوا مَا جَرَّبْنَا عَلَيْكَ كَذِبًا. قَالَ فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَىْ عَذَابٍ شَدِيدٍ … تَبًّا لَكَ مَا جَمَعْتَنَا إِلاَّ لِهَذَا",
+   "translation": "Nabi SAW naik ke Bukit Safa, memanggil kaumnya dan bertanya adakah mereka percaya jika diberitahu ada pasukan berkuda keluar dari kaki bukit itu. Mereka menjawab bahawa baginda tidak pernah berdusta. Lalu baginda memberi amaran tentang azab yang dahsyat, dan Abu Lahab mencelanya.",
    "context": "Ustaz menceritakan peristiwa ini. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Sahih al-Bukhari 4971 (Kitab 65, Hadis 493)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:4971"
   },
   {
    "id": "q111-1",

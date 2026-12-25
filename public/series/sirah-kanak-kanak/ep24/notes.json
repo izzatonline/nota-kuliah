@@ -134,14 +134,15 @@
    "kind": "hadith",
    "ref": "Doa Nabi SAW untuk menguatkan Islam dengan salah seorang Umar",
    "t": 444,
-   "arabic": null,
-   "translation": "Nabi SAW berdoa agar Allah menguatkan Islam dengan salah seorang daripada dua Umar yang paling dicintai-Nya.",
+   "arabic": "اللَّهُمَّ أَعِزَّ الإِسْلاَمَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ بِأَبِي جَهْلٍ أَوْ بِعُمَرَ بْنِ الْخَطَّابِ",
+   "translation": "Ya Allah, muliakanlah Islam dengan salah seorang daripada dua lelaki ini yang lebih Engkau cintai: Abu Jahal atau Umar bin Al-Khattab.",
    "context": "Ustaz menyebut doa Nabi SAW ini dan Khabbab mengulanginya kepada Umar. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false,
-   "dua": "umar"
+   "narrator": "Abdullah bin Umar RA",
+   "source": "Jami' at-Tirmidhi 3681 (Kitab 49, Hadis 77)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "dua": "umar",
+   "sourceUrl": "https://sunnah.com/tirmidhi:3681"
   },
   {
    "id": "q69-41",
@@ -192,13 +193,14 @@
    "kind": "hadith",
    "ref": "Syaitan menjauhi jalan Umar",
    "t": 2053,
-   "arabic": null,
+   "arabic": "وَالَّذِي نَفْسِي بِيَدِهِ مَا لَقِيَكَ الشَّيْطَانُ قَطُّ سَالِكًا فَجًّا إِلاَّ سَلَكَ فَجًّا غَيْرَ فَجِّكَ",
    "translation": "Ustaz menyebut bahawa jika Umar melalui suatu lorong yang ada syaitan, syaitan akan keluar dan mengambil jalan lain.",
    "context": "Ustaz menyebut kisah ini sebagai tanda ketegasan Umar. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Sa'd bin Abi Waqqas RA",
+   "source": "Sahih al-Bukhari 3294 (Kitab 59, Hadis 103)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3294"
   }
  ],
  "books": [],

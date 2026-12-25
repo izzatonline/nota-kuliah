@@ -200,13 +200,14 @@
    "kind": "hadith",
    "ref": "Hadis Jibril: Islam, iman, ihsan dan kiamat",
    "t": 781,
-   "arabic": null,
+   "arabic": "بَيْنَمَا نَحْنُ عِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم ذَاتَ يَوْمٍ إِذْ طَلَعَ عَلَيْنَا رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ شَدِيدُ سَوَادِ الشَّعَرِ لاَ يُرَى عَلَيْهِ أَثَرُ السَّفَرِ … يَا عُمَرُ أَتَدْرِي مَنِ السَّائِلُ. قُلْتُ اللَّهُ وَرَسُولُهُ أَعْلَمُ. قَالَ فَإِنَّهُ جِبْرِيلُ أَتَاكُمْ يُعَلِّمُكُمْ دِينَكُمْ",
    "translation": "Jibril datang dalam rupa seorang lelaki berpakaian putih dan bertanya kepada Nabi SAW tentang Islam, iman, ihsan dan tanda kiamat, lalu membenarkan jawapan baginda.",
    "context": "Ustaz menceritakan kisah ini dengan menerangkan jawapan Nabi SAW. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Umar bin Al-Khattab RA",
+   "source": "Sahih Muslim 8a (Kitab 1, Hadis 1)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:8a"
   },
   {
    "id": "q97-1",
@@ -268,13 +269,14 @@
    "kind": "hadith",
    "ref": "Carilah Laylatul Qadr pada sepuluh malam terakhir",
    "t": 1220,
-   "arabic": null,
+   "arabic": "تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْوِتْرِ مِنَ الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ",
    "translation": "Nabi SAW bersabda supaya Laylatul Qadr dicari pada sepuluh malam terakhir Ramadan, pada malam-malam ganjil.",
    "context": "Ustaz menyebut galakan Nabi SAW mencari malam itu. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Aisyah RA",
+   "source": "Sahih al-Bukhari 2017 (Kitab 32, Hadis 4)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:2017"
   }
  ],
  "books": [],

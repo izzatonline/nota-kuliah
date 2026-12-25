@@ -189,26 +189,28 @@
    "kind": "hadith",
    "ref": "Khadijah menenangkan Nabi SAW",
    "t": 619,
-   "arabic": null,
+   "arabic": "كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
    "translation": "Khadijah berkata Allah tidak akan merendahkannya kerana dia menyambung silaturahim, memuliakan tetamu dan menolong orang miskin.",
    "context": "Ustaz menceritakan kata-kata Khadijah. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Aisyah RA",
+   "source": "Sahih al-Bukhari 3 (Kitab 1, Hadis 3)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3"
   },
   {
    "id": "h8",
    "kind": "hadith",
    "ref": "Waraqah mengenali An-Namus",
    "t": 1028,
-   "arabic": null,
+   "arabic": "هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى صلى الله عليه وسلم يَا لَيْتَنِي فِيهَا جَذَعًا، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ",
    "translation": "Waraqah berkata itulah An-Namus yang datang kepada Nabi Musa dan baginda akan dihalau kaumnya.",
    "context": "Ustaz menceritakan jawapan Waraqah. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Aisyah RA",
+   "source": "Sahih al-Bukhari 3 (Kitab 1, Hadis 3)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3"
   },
   {
    "id": "q68-1",

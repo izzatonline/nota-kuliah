@@ -120,26 +120,28 @@
    "kind": "hadith",
    "ref": "Nabi SAW merayu Abu Talib mengucap kalimah",
    "t": 622,
-   "arabic": null,
+   "arabic": "أَىْ عَمِّ، قُلْ لاَ إِلَهَ إِلاَّ اللَّهُ. كَلِمَةً أُحَاجُّ لَكَ بِهَا عِنْدَ اللَّهِ",
    "translation": "Nabi SAW berkata: Wahai bapa saudaraku, sebutlah satu kalimah, La ilaha illallah, nescaya aku akan berhujah untukmu di hadapan Allah.",
    "context": "Ustaz menceritakan rayuan Nabi SAW pada saat akhir Abu Talib. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Al-Musayyab bin Hazn RA",
+   "source": "Sahih al-Bukhari 3884 (Kitab 63, Hadis 109)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3884"
   },
   {
    "id": "h2",
    "kind": "hadith",
    "ref": "Jibril menyampaikan salam Allah kepada Khadijah",
    "t": 1087,
-   "arabic": null,
+   "arabic": "يَا رَسُولَ اللَّهِ هَذِهِ خَدِيجَةُ قَدْ أَتَتْ مَعَهَا إِنَاءٌ فِيهِ إِدَامٌ أَوْ طَعَامٌ أَوْ شَرَابٌ، فَإِذَا هِيَ أَتَتْكَ فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ",
    "translation": "Jibril memberitahu Nabi SAW bahawa Khadijah akan datang membawa makanan, dan baginda diminta menyampaikan salam daripada Tuhannya dan Jibril, serta khabar rumah di syurga daripada mutiara tanpa kebisingan dan keletihan.",
    "context": "Ustaz menyebut sebahagian ulama meletakkan peristiwa ini beberapa hari sebelum Khadijah wafat. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 3820 (Kitab 63, Hadis 45)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3820"
   },
   {
    "id": "q28-56",
@@ -157,13 +159,14 @@
    "kind": "hadith",
    "ref": "Penjaga anak yatim bersama Nabi SAW di syurga",
    "t": 1502,
-   "arabic": null,
+   "arabic": "أَنَا وَكَافِلُ الْيَتِيمِ، فِي الْجَنَّةِ هَكَذَا. وَقَالَ بِإِصْبَعَيْهِ السَّبَّابَةِ وَالْوُسْطَى",
    "translation": "Nabi SAW bersabda bahawa orang yang berbuat baik dan menjaga anak yatim akan berada di syurga bersama baginda, bersebelahan.",
    "context": "Ustaz menyebut hadis ini ketika menggalakkan murid menyayangi anak yatim. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Sahl bin Sa'd RA",
+   "source": "Sahih al-Bukhari 6005 (Kitab 78, Hadis 36)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:6005"
   },
   {
    "id": "h4",

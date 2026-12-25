@@ -145,13 +145,14 @@
    "kind": "hadith",
    "ref": "Sujud ketika bacaan Surah An-Najm",
    "t": 31,
-   "arabic": null,
-   "translation": "Nabi SAW membaca Surah An-Najm di hadapan Kaabah lalu sujud, dan orang Islam serta kaum musyrikin turut sujud.",
+   "arabic": "قَرَأَ النَّبِيُّ صلى الله عليه وسلم النَّجْمَ بِمَكَّةَ فَسَجَدَ فِيهَا، وَسَجَدَ مَنْ مَعَهُ … وَسَجَدَ مَعَهُ الْمُسْلِمُونَ وَالْمُشْرِكُونَ",
+   "translation": "Nabi SAW membaca Surah An-Najm di Makkah lalu sujud, dan orang Islam serta kaum musyrikin turut sujud bersama baginda.",
    "context": "Ustaz menceritakan peristiwa ini. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Mas'ud RA; Abdullah bin Abbas RA",
+   "source": "Sahih al-Bukhari 1067 (Kitab 17, Hadis 1); orang musyrik turut sujud: Sahih al-Bukhari 1071 (Kitab 17, Hadis 5)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:1067"
   },
   {
    "id": "q80-1",

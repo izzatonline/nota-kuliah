@@ -134,13 +134,14 @@
    "kind": "hadith",
    "ref": "Batu di Mekah memberi salam kepada Nabi SAW",
    "t": 4,
-   "arabic": null,
+   "arabic": "إِنِّي لأَعْرِفُ حَجَرًا بِمَكَّةَ كَانَ يُسَلِّمُ عَلَىَّ قَبْلَ أَنْ أُبْعَثَ إِنِّي لأَعْرِفُهُ الآنَ",
    "translation": "Nabi SAW bersabda bahawa baginda mengenali sebuah batu di Mekah yang memberi salam kepadanya sebelum baginda diutus.",
    "context": "Ustaz menyebut kata-kata Nabi SAW sebagai salah satu tanda persediaan kenabian. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Jabir bin Samurah RA",
+   "source": "Sahih Muslim 2277 (Kitab 43, Hadis 2)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2277"
   },
   {
    "id": "q93-7",
@@ -158,26 +159,28 @@
    "kind": "hadith",
    "ref": "Mimpi satu daripada empat puluh enam bahagian wahyu",
    "t": 945,
-   "arabic": null,
+   "arabic": "الرُّؤْيَا الصَّالِحَةُ جُزْءٌ مِنْ سِتَّةٍ وَأَرْبَعِينَ جُزْءًا مِنَ النُّبُوَّةِ",
    "translation": "Nabi SAW bersabda bahawa mimpi yang baik ialah satu daripada empat puluh enam bahagian kenabian atau wahyu.",
    "context": "Ustaz menyebut sabda Nabi SAW ketika menerangkan enam bulan mimpi. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Sa'id Al-Khudri RA",
+   "source": "Sahih al-Bukhari 6989 (Kitab 91, Hadis 8)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:6989"
   },
   {
    "id": "h8",
    "kind": "hadith",
    "ref": "Permulaan wahyu dan pelukan Jibril",
    "t": 1401,
-   "arabic": null,
+   "arabic": "فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ. قَالَ مَا أَنَا بِقَارِئٍ. قَالَ فَأَخَذَنِي فَغَطَّنِي حَتَّى بَلَغَ مِنِّي الْجَهْدَ … زَمِّلُونِي زَمِّلُونِي. فَزَمَّلُوهُ حَتَّى ذَهَبَ عَنْهُ الرَّوْعُ",
    "translation": "Nabi SAW menceritakan bahawa malaikat memeluknya tiga kali dan menyuruhnya membaca, lalu baginda pulang menggigil meminta diselimutkan.",
    "context": "Ustaz menceritakan kisah penurunan wahyu pertama sebagaimana diriwayatkan. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Aisyah RA",
+   "source": "Sahih al-Bukhari 3 (Kitab 1, Hadis 3)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3"
   },
   {
    "id": "q96-1",

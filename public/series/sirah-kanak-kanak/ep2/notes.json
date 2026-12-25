@@ -150,13 +150,14 @@
    "kind": "hadith",
    "ref": "Solat tidak diterima bagi yang mendatangi bomoh",
    "t": 1176,
-   "arabic": null,
-   "translation": "Ustaz berkata orang yang pergi berjumpa bomoh, solatnya tidak diterima Allah.",
+   "arabic": "مَنْ أَتَى عَرَّافًا فَسَأَلَهُ عَنْ شَىْءٍ لَمْ تُقْبَلْ لَهُ صَلاَةٌ أَرْبَعِينَ لَيْلَةً",
+   "translation": "Nabi SAW bersabda bahawa sesiapa yang pergi kepada tukang ramal lalu bertanya sesuatu kepadanya, solatnya tidak diterima selama empat puluh malam.",
    "context": "Disebut ketika orang Arab mahu bertanya kepada tukang ramal tentang pemilik zam-zam. Ustaz tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Sebahagian isteri Nabi SAW",
+   "source": "Sahih Muslim 2230 (Kitab 39, Hadis 173)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2230"
   }
  ],
  "books": [

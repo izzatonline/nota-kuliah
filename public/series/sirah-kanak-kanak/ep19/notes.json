@@ -118,7 +118,7 @@
    "title": "Syurga yang tidak terbayang",
    "start": 2219,
    "end": 2315,
-   "summary": "Orang terakhir masuk syurga mendapat lima puluh kali ganda bumi, dan yang pertama lebih lagi."
+   "summary": "Menurut ustaz, orang terakhir masuk syurga mendapat lima puluh kali ganda bumi, dan yang pertama lebih lagi."
   },
   {
    "id": "c16",
@@ -158,26 +158,28 @@
    "kind": "hadith",
    "ref": "Orang terakhir masuk syurga",
    "t": 2219,
-   "arabic": null,
-   "translation": "Orang terakhir yang masuk syurga akan diberi lima puluh kali ganda dunia ini.",
-   "context": "Ustaz menyampaikan hadis tentang ganjaran orang terakhir masuk syurga. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "اذْهَبْ فَادْخُلِ الْجَنَّةَ، فَإِنَّ لَكَ مِثْلَ الدُّنْيَا وَعَشَرَةَ أَمْثَالِهَا",
+   "translation": "Orang terakhir yang masuk syurga akan diberi seperti dunia ini dan sepuluh kali gandanya.",
+   "context": "Ustaz menyampaikan hadis tentang ganjaran orang terakhir masuk syurga. Beliau tidak menyebut perawi atau sumber. Ustaz menyebut lima puluh kali ganda; lafaz Bukhari ini menyebut sepuluh.",
+   "narrator": "Abdullah bin Mas'ud RA",
+   "source": "Sahih al-Bukhari 6571 (Kitab 81, Hadis 159)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:6571"
   },
   {
    "id": "h3",
    "kind": "hadith",
    "ref": "Solatlah sebagaimana kamu melihat aku solat",
    "t": 2443,
-   "arabic": null,
+   "arabic": "وَصَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي",
    "translation": "Nabi SAW bersabda supaya mereka solat sebagaimana mereka melihat baginda solat.",
    "context": "Ustaz menyebut sabda Nabi SAW tentang cara solat. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Malik bin Al-Huwairith RA",
+   "source": "Sahih al-Bukhari 631 (Kitab 10, Hadis 28)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:631"
   }
  ],
  "books": [],
