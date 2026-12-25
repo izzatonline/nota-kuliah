@@ -586,11 +586,11 @@
  ],
  "places": [
   {
-   "id": "pl1",
-   "name": "Mekah",
-   "place": "makkah",
-   "t": 1247,
-   "context": "Taif sebagai pusat politik dan ekonomi yang berdikari, kaya dengan anggur dan ros, dan saingan Mekah."
+   "id": "pl4",
+   "name": "Badar",
+   "place": "badar",
+   "t": 1002,
+   "context": "Nabi SAW memujuknya dan menyebut tujuh nama, yang kemudian terkorban di Badar."
   },
   {
    "id": "pl2",
@@ -600,25 +600,25 @@
    "context": "Berjalan kaki sekitar 150 km ke Taif bersama Zaid"
   },
   {
-   "id": "pl3",
-   "name": "Madinah",
-   "place": "madinah",
-   "t": 3879,
-   "context": "Orang Madinah yang miskin menyambut Baginda dengan gembira."
-  },
-  {
-   "id": "pl4",
-   "name": "Badar",
-   "place": "badar",
-   "t": 711,
-   "context": "Nabi SAW memujuknya dan menyebut tujuh nama, yang kemudian terkorban di Badar."
+   "id": "pl1",
+   "name": "Mekah",
+   "place": "makkah",
+   "t": 1247,
+   "context": "Taif sebagai pusat politik dan ekonomi yang berdikari, kaya dengan anggur dan ros, dan saingan Mekah."
   },
   {
    "id": "pl5",
    "name": "Nineveh",
    "place": "nineveh",
-   "t": 2151,
+   "t": 2888,
    "context": "Nabi SAW berdoa, kemudian Addas dari Nineveh mencium tangan dan kaki Baginda lalu memeluk Islam."
+  },
+  {
+   "id": "pl3",
+   "name": "Madinah",
+   "place": "madinah",
+   "t": 3879,
+   "context": "Orang Madinah yang miskin menyambut Baginda dengan gembira."
   }
  ],
  "sirah": {

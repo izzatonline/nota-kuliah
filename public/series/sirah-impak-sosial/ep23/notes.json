@@ -382,20 +382,6 @@
  ],
  "places": [
   {
-   "id": "pl1",
-   "name": "Makkah",
-   "place": "makkah",
-   "t": 1941,
-   "context": "Selama 13 tahun di Makkah tumpuan ialah tauhid, syurga, neraka, akhlak dan keadilan, sebelum hukum di Madinah."
-  },
-  {
-   "id": "pl2",
-   "name": "Madinah",
-   "place": "madinah",
-   "t": 1941,
-   "context": "Selama 13 tahun di Makkah tumpuan ialah tauhid, syurga, neraka, akhlak dan keadilan, sebelum hukum di Madinah."
-  },
-  {
    "id": "pl3",
    "name": "Yaman",
    "place": "yaman",
@@ -415,6 +401,20 @@
    "place": "parsi",
    "t": 1126,
    "context": "Bilal dari Afrika, Suhaib dari Rom, kelak Salman dari Parsi."
+  },
+  {
+   "id": "pl1",
+   "name": "Makkah",
+   "place": "makkah",
+   "t": 1941,
+   "context": "Selama 13 tahun di Makkah tumpuan ialah tauhid, syurga, neraka, akhlak dan keadilan, sebelum hukum di Madinah."
+  },
+  {
+   "id": "pl2",
+   "name": "Madinah",
+   "place": "madinah",
+   "t": 2091,
+   "context": "Selama 13 tahun di Makkah tumpuan ialah tauhid, syurga, neraka, akhlak dan keadilan, sebelum hukum di Madinah."
   }
  ],
  "sirah": {

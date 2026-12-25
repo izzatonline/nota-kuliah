@@ -565,6 +565,20 @@
  ],
  "places": [
   {
+   "id": "pl4",
+   "name": "Madinah",
+   "place": "madinah",
+   "t": 359,
+   "context": "Madinah mempunyai enam pengasas yang muda, dan hadis Aisyah tentang Bu'ath sebagai persiapan sebelum Nabi diterima."
+  },
+  {
+   "id": "pl6",
+   "name": "Khaybar",
+   "place": "khaibar",
+   "t": 599,
+   "context": "Yahudi berhijrah ke Yathrib dan Khaybar menanti nabi terakhir, sehingga Ansar memahami konsep kenabian."
+  },
+  {
    "id": "pl1",
    "name": "Mekah",
    "place": "makkah",
@@ -575,7 +589,7 @@
    "id": "pl2",
    "name": "Mina",
    "place": "mina",
-   "t": 3307,
+   "t": 3248,
    "context": "Perjanjian setia antara Nabi dan penduduk Yathrib di Aqabah, Mina."
   },
   {
@@ -586,25 +600,11 @@
    "context": "Perjanjian Aqabah pertama"
   },
   {
-   "id": "pl4",
-   "name": "Madinah",
-   "place": "madinah",
-   "t": 359,
-   "context": "Madinah mempunyai enam pengasas yang muda, dan hadis Aisyah tentang Bu'ath sebagai persiapan sebelum Nabi diterima."
-  },
-  {
    "id": "pl5",
    "name": "Badar",
    "place": "badar",
    "t": 3396,
    "context": "Perawi hadis perjanjian Aqabah pertama dan menyertai Badar."
-  },
-  {
-   "id": "pl6",
-   "name": "Khaybar",
-   "place": "khaibar",
-   "t": 599,
-   "context": "Yahudi berhijrah ke Yathrib dan Khaybar menanti nabi terakhir, sehingga Ansar memahami konsep kenabian."
   }
  ],
  "sirah": {

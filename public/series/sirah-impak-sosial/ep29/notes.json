@@ -462,13 +462,6 @@
    "context": "An-Nadr dan Uqbah ke Yathrib"
   },
   {
-   "id": "pl3",
-   "name": "Khaybar",
-   "place": "khaibar",
-   "t": 448,
-   "context": "Kelak ke Habsyah pada gelombang kedua dan pulang selepas Khaybar."
-  },
-  {
    "id": "pl4",
    "name": "Habsyah",
    "place": "habsyah",
@@ -479,8 +472,15 @@
    "id": "pl5",
    "name": "Parsi",
    "place": "parsi",
-   "t": 3714,
+   "t": 3851,
    "context": "Bukan golongan lemah; dasar geopolitik di luar kuasa Parsi dan raja yang adil."
+  },
+  {
+   "id": "pl3",
+   "name": "Khaybar",
+   "place": "khaibar",
+   "t": 4110,
+   "context": "Kelak ke Habsyah pada gelombang kedua dan pulang selepas Khaybar."
   }
  ],
  "sirah": {

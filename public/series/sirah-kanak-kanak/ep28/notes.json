@@ -411,13 +411,6 @@
  ],
  "places": [
   {
-   "id": "pl1",
-   "name": "Mekah",
-   "place": "makkah",
-   "t": 562,
-   "context": "Baginda masuk Mekah dengan iringan anak-anak Mut'im."
-  },
-  {
    "id": "pl2",
    "name": "Taif",
    "place": "taif",
@@ -432,6 +425,13 @@
    "context": "Selepas Taif, Nabi SAW solat malam di Nakhlah dan sekumpulan jin diam mendengar bacaannya, lalu pulang berdakwah kepada kaum mereka."
   },
   {
+   "id": "pl1",
+   "name": "Mekah",
+   "place": "makkah",
+   "t": 562,
+   "context": "Baginda masuk Mekah dengan iringan anak-anak Mut'im."
+  },
+  {
    "id": "pl4",
    "name": "Badar",
    "place": "badar",
@@ -442,7 +442,7 @@
    "id": "pl5",
    "name": "Baitul Maqdis",
    "place": "baitul-maqdis",
-   "t": 1001,
+   "t": 1155,
    "context": "Baginda dibawa ke Baitul Maqdis dalam sekejap."
   }
  ],

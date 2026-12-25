@@ -214,6 +214,13 @@
  ],
  "places": [
   {
+   "id": "pl3",
+   "name": "Habsyah",
+   "place": "habsyah",
+   "t": 109,
+   "context": "Kuliah dibuka dengan adegan Mut'im bin Adi bangun menolak perjanjian, lalu ustaz mengimbas Hamzah dan Umar serta kegagalan Amru bin Al-As di Habsyah."
+  },
+  {
    "id": "pl1",
    "name": "Badar",
    "place": "badar",
@@ -224,15 +231,8 @@
    "id": "pl2",
    "name": "Uhud",
    "place": "uhud",
-   "t": 2409,
+   "t": 2451,
    "context": "Ustaz memperkenalkan Khalid anak Al-Walid bin Al-Mughirah, yang muncul di Uhud, memeluk Islam dan digelar Pedang Allah, serta wafat di atas katil."
-  },
-  {
-   "id": "pl3",
-   "name": "Habsyah",
-   "place": "habsyah",
-   "t": 0,
-   "context": "Kuliah dibuka dengan adegan Mut'im bin Adi bangun menolak perjanjian, lalu ustaz mengimbas Hamzah dan Umar serta kegagalan Amru bin Al-As di Habsyah."
   }
  ],
  "sirah": {

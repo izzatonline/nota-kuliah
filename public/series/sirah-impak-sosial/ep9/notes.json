@@ -576,25 +576,25 @@
  ],
  "places": [
   {
-   "id": "pl1",
-   "name": "Makkah",
-   "place": "makkah",
-   "t": 868,
-   "context": "Ummu Aiman membawa Nabi SAW pulang ke Makkah dan baginda disambut serta dijaga oleh atuknya."
-  },
-  {
-   "id": "pl2",
-   "name": "Al-Abwa'",
-   "place": "abwa",
-   "t": 581,
-   "context": "Aminah wafat di Al-Abwa'"
-  },
-  {
    "id": "pl3",
    "name": "Yathrib",
    "place": "madinah",
    "t": 429,
    "context": "Perjalanan ke Yathrib"
+  },
+  {
+   "id": "pl2",
+   "name": "Al-Abwa'",
+   "place": "abwa",
+   "t": 558,
+   "context": "Aminah wafat di Al-Abwa'"
+  },
+  {
+   "id": "pl1",
+   "name": "Makkah",
+   "place": "makkah",
+   "t": 868,
+   "context": "Ummu Aiman membawa Nabi SAW pulang ke Makkah dan baginda disambut serta dijaga oleh atuknya."
   },
   {
    "id": "pl4",

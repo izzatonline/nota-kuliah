@@ -389,27 +389,6 @@
  ],
  "places": [
   {
-   "id": "pl1",
-   "name": "Mekah",
-   "place": "makkah",
-   "t": 892,
-   "context": "Tentera bergajah menuju Mekah"
-  },
-  {
-   "id": "pl2",
-   "name": "Hudaybiyah",
-   "place": "hudaibiyah",
-   "t": 737,
-   "context": "Kajian luar menyebut artifak tentera bergajah; ustaz menyebut gajah utama bernama Mahmud dan mengaitkannya dengan hadis di Hudaybiyah."
-  },
-  {
-   "id": "pl3",
-   "name": "Taif",
-   "place": "taif",
-   "t": 892,
-   "context": "Kabilah Arab yang melawan dikalahkan, dan Taif menghantar Abu Righal sebagai penunjuk jalan."
-  },
-  {
    "id": "pl4",
    "name": "Yaman",
    "place": "yaman",
@@ -424,10 +403,31 @@
    "context": "Antara empat tokoh bisnes yang menjaga zon-zon dagang; Hashim menjaga belah Syam."
   },
   {
+   "id": "pl2",
+   "name": "Hudaybiyah",
+   "place": "hudaibiyah",
+   "t": 820,
+   "context": "Kajian luar menyebut artifak tentera bergajah; ustaz menyebut gajah utama bernama Mahmud dan mengaitkannya dengan hadis di Hudaybiyah."
+  },
+  {
+   "id": "pl1",
+   "name": "Mekah",
+   "place": "makkah",
+   "t": 892,
+   "context": "Tentera bergajah menuju Mekah"
+  },
+  {
+   "id": "pl3",
+   "name": "Taif",
+   "place": "taif",
+   "t": 892,
+   "context": "Kabilah Arab yang melawan dikalahkan, dan Taif menghantar Abu Righal sebagai penunjuk jalan."
+  },
+  {
    "id": "pl6",
    "name": "Parsi",
    "place": "parsi",
-   "t": 1576,
+   "t": 1620,
    "context": "Abraha mati dalam perjalanan pulang, Yaman jatuh lalu ditakluk Parsi, dan kerugian demi kerugian menimpa projeknya."
   }
  ],

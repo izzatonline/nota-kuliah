@@ -293,13 +293,6 @@
  ],
  "places": [
   {
-   "id": "pl1",
-   "name": "Mekah",
-   "place": "makkah",
-   "t": 2188,
-   "context": "Hidup baru di Mekah"
-  },
-  {
    "id": "pl2",
    "name": "Tabuk",
    "place": "tabuk",
@@ -310,8 +303,15 @@
    "id": "pl3",
    "name": "Syam",
    "place": "syam",
-   "t": 2045,
+   "t": 2099,
    "context": "Menenangkan Halimah dengan menyebut cahaya yang keluar daripada rahimnya sehingga ke Syam."
+  },
+  {
+   "id": "pl1",
+   "name": "Mekah",
+   "place": "makkah",
+   "t": 2188,
+   "context": "Hidup baru di Mekah"
   }
  ],
  "sirah": {

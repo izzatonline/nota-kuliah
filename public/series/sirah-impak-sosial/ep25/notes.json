@@ -491,18 +491,18 @@
    "context": "Mus'ab melarikan diri ke Habsyah dan kemudian dihalau tanpa pakaian."
   },
   {
+   "id": "pl4",
+   "name": "Parsi",
+   "place": "parsi",
+   "t": 3911,
+   "context": "Al-Walid menafikan sihir, bomoh dan syair; An-Nadr membawa cerita Parsi dan hiburan."
+  },
+  {
    "id": "pl3",
    "name": "Yaman",
    "place": "yaman",
    "t": 4737,
    "context": "Huzaifah bin Al-Yaman"
-  },
-  {
-   "id": "pl4",
-   "name": "Parsi",
-   "place": "parsi",
-   "t": 3863,
-   "context": "Al-Walid menafikan sihir, bomoh dan syair; An-Nadr membawa cerita Parsi dan hiburan."
   }
  ],
  "sirah": {
