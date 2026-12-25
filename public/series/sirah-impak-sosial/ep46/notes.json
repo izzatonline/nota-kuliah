@@ -136,13 +136,14 @@
    "kind": "hadith",
    "ref": "Al-Bara: Mus'ab dan Ibn Ummi Maktum tiba di Madinah",
    "t": 442,
-   "arabic": null,
-   "translation": "Al-Bara RA berkata orang pertama yang datang kepada kami di Madinah ialah Mus'ab bin Umair, kemudian Abdullah bin Ummi Maktum, dan mereka mengajar orang ramai membaca Quran.",
+   "arabic": "أَوَّلُ مَنْ قَدِمَ عَلَيْنَا مُصْعَبُ بْنُ عُمَيْرٍ وَابْنُ أُمِّ مَكْتُومٍ، وَكَانَا يُقْرِئَانِ النَّاسَ",
+   "translation": "Al-Bara RA berkata orang pertama yang datang kepada kami di Madinah ialah Mus'ab bin Umair dan Ibn Ummi Maktum, dan mereka mengajar orang ramai membaca Quran.",
    "context": "Ustaz menyebut hadis sahih ini dalam Imam Bukhari, dan menjadikannya asas pemilihan dua guru.",
    "narrator": "Al-Bara bin Azib RA",
-   "source": "Sahih Bukhari",
-   "grade": "sahih",
-   "verified": false
+   "source": "Sahih al-Bukhari 3925 (Kitab 63, Hadis 150)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3925"
   },
   {
    "id": "h1",
@@ -162,13 +163,14 @@
    "kind": "hadith",
    "ref": "Khabbab dan hijrah mengharapkan wajah Allah",
    "t": 1012,
-   "arabic": null,
+   "arabic": "هَاجَرْنَا مَعَ النَّبِيِّ صلى الله عليه وسلم نُرِيدُ وَجْهَ اللَّهِ، فَوَقَعَ أَجْرُنَا عَلَى اللَّهِ، فَمِنَّا مَنْ مَضَى، لَمْ يَأْخُذْ مِنْ أَجْرِهِ شَيْئًا، مِنْهُمْ مُصْعَبُ بْنُ عُمَيْرٍ قُتِلَ يَوْمَ أُحُدٍ، وَتَرَكَ نَمِرَةً، فَكُنَّا إِذَا غَطَّيْنَا بِهَا رَأْسَهُ بَدَتْ رِجْلاَهُ، وَإِذَا غَطَّيْنَا رِجْلَيْهِ بَدَا رَأْسُهُ، فَأَمَرَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم أَنْ نُغَطِّيَ رَأْسَهُ، وَنَجْعَلَ عَلَى رِجْلَيْهِ شَيْئًا مِنْ إِذْخِرٍ",
    "translation": "Khabbab berkata kami berhijrah bersama Nabi SAW mengharapkan wajah Allah; ada yang meninggal tanpa menikmati ganjaran dunia seperti Mus'ab bin Umair yang terbunuh di Uhud dan tiada kain kafan melainkan sehelai burdah yang menutup kepala tetapi mendedahkan kaki, lalu Nabi menyuruh kepalanya ditutup kain dan kakinya dengan daun idkhir.",
    "context": "Ustaz menyebut hadis dalam Bukhari dan Muslim ini untuk menunjukkan pengorbanan yang hasilnya tidak sempat dinikmati.",
    "narrator": "Khabbab RA",
-   "source": "Bukhari dan Muslim",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 3897 (Kitab 63, Hadis 122)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3897"
   },
   {
    "id": "h3",

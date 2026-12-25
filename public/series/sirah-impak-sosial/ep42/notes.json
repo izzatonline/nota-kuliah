@@ -309,13 +309,14 @@
    "kind": "hadith",
    "ref": "Hadis Ibn Abbas: dua cahaya",
    "t": 3366,
-   "arabic": null,
-   "translation": "Jibril mendengar bunyi dari atas, lalu berkata ini pintu langit yang tidak pernah dibuka. Seorang malaikat turun dan memberi salam: bergembiralah dengan dua cahaya yang tidak pernah diberikan kepada nabi sebelummu, Al-Fatihah dan dua ayat akhir Al-Baqarah. Tidaklah engkau membaca satu huruf melainkan engkau diberi apa yang terkandung.",
+   "arabic": "هَذَا بَابٌ مِنَ السَّمَاءِ فُتِحَ الْيَوْمَ لَمْ يُفْتَحْ قَطُّ إِلاَّ الْيَوْمَ … أَبْشِرْ بِنُورَيْنِ أُوتِيتَهُمَا لَمْ يُؤْتَهُمَا نَبِيٌّ قَبْلَكَ فَاتِحَةُ الْكِتَابِ وَخَوَاتِيمُ سُورَةِ الْبَقَرَةِ لَنْ تَقْرَأَ بِحَرْفٍ مِنْهُمَا إِلاَّ أُعْطِيتَهُ",
+   "translation": "Jibril mendengar bunyi dari atas, lalu berkata ini pintu langit yang dibuka hari ini dan tidak pernah dibuka sebelum ini. Seorang malaikat turun dan memberi salam: bergembiralah dengan dua cahaya yang tidak pernah diberikan kepada nabi sebelummu, Al-Fatihah dan ayat-ayat akhir Al-Baqarah. Tidaklah engkau membaca satu huruf daripadanya melainkan engkau diberi.",
    "context": "Ustaz membaca terjemahannya kerana kesuntukan masa.",
    "narrator": "Abdullah bin Abbas RA",
-   "source": "Sahih Muslim",
-   "grade": null,
-   "verified": false
+   "source": "Sahih Muslim 806 (Kitab 6, Hadis 305)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:806"
   },
   {
    "id": "h18",
@@ -335,13 +336,14 @@
    "kind": "hadith",
    "ref": "Hadis sahabat berat dengan ayat 284",
    "t": 3651,
-   "arabic": null,
+   "arabic": "أَتُرِيدُونَ أَنْ تَقُولُوا كَمَا قَالَ أَهْلُ الْكِتَابَيْنِ مِنْ قَبْلِكُمْ سَمِعْنَا وَعَصَيْنَا بَلْ قُولُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ",
    "translation": "Para sahabat berasa berat dengan ayat 284. Nabi SAW menyuruh mereka berkata 'kami dengar dan kami taat', bukan seperti ahli kitab 'kami dengar dan kami derhaka'. Selepas itu Allah menurunkan dua ayat akhir dan menjawab setiap permohonan.",
    "context": "Dalam Sahih Muslim, Kitab al-Iman. Ustaz menyebut dua riwayat: satu dijawab 'na'am', satu lagi 'qad fa'alt' (Aku telah melakukannya). Nombor hadis disebut 125 dan 126.",
    "narrator": "Abu Hurairah RA",
-   "source": "Sahih Muslim (Kitab al-Iman)",
-   "grade": null,
-   "verified": false
+   "source": "Sahih Muslim 125 (Kitab 1, Hadis 236)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:125"
   },
   {
    "id": "q2-284",

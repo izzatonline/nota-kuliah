@@ -179,13 +179,14 @@
    "kind": "hadith",
    "ref": "Atap rumah dibuka dan dada dibelah",
    "t": 742,
-   "arabic": null,
+   "arabic": "فُرِجَ عَنْ سَقْفِ بَيْتِي وَأَنَا بِمَكَّةَ، فَنَزَلَ جِبْرِيلُ فَفَرَجَ صَدْرِي، ثُمَّ غَسَلَهُ بِمَاءِ زَمْزَمَ، ثُمَّ جَاءَ بِطَسْتٍ مِنْ ذَهَبٍ مُمْتَلِئٍ حِكْمَةً وَإِيمَانًا، فَأَفْرَغَهُ فِي صَدْرِي ثُمَّ أَطْبَقَهُ",
    "translation": "Nabi SAW bersabda bahawa atap rumahnya terbuka ketika di Mekah, Jibril turun, membelah dadanya, membasuhnya dengan zamzam dan mengisinya dengan iman dan hikmah daripada bekas emas.",
    "context": "Ustaz menyebut hadis panjang ini dan berkata antara lain disebut oleh Bukhari. Perawi tidak disebut.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Dhar al-Ghifari RA",
+   "source": "Sahih al-Bukhari 349 (Kitab 8, Hadis 1)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:349"
   },
   {
    "id": "q17-1",
