@@ -107,13 +107,14 @@
    "kind": "hadith",
    "ref": "Hadis Jabir tentang terputusnya wahyu",
    "t": 559,
-   "arabic": null,
+   "arabic": "بَيْنَا أَنَا أَمْشِي، إِذْ سَمِعْتُ صَوْتًا، مِنَ السَّمَاءِ، فَرَفَعْتُ بَصَرِي فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ",
    "translation": "Kemudian wahyu terhenti seketika. Ketika aku sedang berjalan, aku mendengar suara dari langit, lalu aku mengangkat pandangan dan melihat malaikat yang pernah datang kepadaku di Hira, duduk di atas kursi antara langit dan bumi.",
    "context": "Nabi SAW sendiri menceritakan; baginda gerun lalu pulang dan meminta diselimuti.",
-   "narrator": "Jabir bin Abdullah",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Jabir bin Abdullah RA",
+   "source": "Sahih al-Bukhari 4 (Kitab 1, Hadis 4)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:4"
   },
   {
    "id": "q68-2",

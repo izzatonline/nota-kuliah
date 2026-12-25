@@ -162,13 +162,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW dibelah dadanya ketika bermain",
    "t": 1489,
-   "arabic": null,
+   "arabic": "أَتَاهُ جِبْرِيلُ صلى الله عليه وسلم وَهُوَ يَلْعَبُ مَعَ الْغِلْمَانِ فَأَخَذَهُ فَصَرَعَهُ فَشَقَّ عَنْ قَلْبِهِ فَاسْتَخْرَجَ الْقَلْبَ فَاسْتَخْرَجَ مِنْهُ عَلَقَةً فَقَالَ هَذَا حَظُّ الشَّيْطَانِ مِنْكَ. ثُمَّ غَسَلَهُ فِي طَسْتٍ مِنْ ذَهَبٍ بِمَاءِ زَمْزَمَ ثُمَّ لأَمَهُ ثُمَّ أَعَادَهُ فِي مَكَانِهِ … قَالَ أَنَسٌ وَقَدْ كُنْتُ أَرَى أَثَرَ ذَلِكَ الْمِخْيَطِ فِي صَدْرِهِ",
    "translation": "Anas bin Malik meriwayatkan bahawa Jibril datang kepada Nabi SAW ketika baginda bermain dengan kawan-kawannya, menggulingkannya, membelah dadanya, mengeluarkan jantung dan satu bahagian lalu berkata ini bahagian syaitan daripada engkau, kemudian membasuhnya dengan air zamzam di dalam bekas emas dan mengembalikannya. Anas berkata dia melihat kesan jahitan di dada baginda.",
    "context": "Ustaz menyebut hadis ini diriwayatkan oleh Imam Muslim daripada Anas bin Malik, dan menekankan baginda sedang bermain ketika kejadian itu.",
-   "narrator": "Anas bin Malik",
-   "source": "Sahih Muslim",
-   "grade": null,
-   "verified": false
+   "narrator": "Anas bin Malik RA",
+   "source": "Sahih Muslim 162c (Kitab 1, Hadis 318)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:162c"
   },
   {
    "id": "q21-107",

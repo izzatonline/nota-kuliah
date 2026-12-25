@@ -127,13 +127,14 @@
    "kind": "hadith",
    "ref": "Athar Ibn Abbas tentang kerosakan jahiliah",
    "t": 719,
-   "arabic": null,
-   "translation": "Jika engkau ingin mengetahui keruntuhan akhlak Arab jahiliah, bacalah daripada ayat 130 surah Al-An'am dan seterusnya.",
+   "arabic": "إِذَا سَرَّكَ أَنْ تَعْلَمَ جَهْلَ الْعَرَبِ فَاقْرَأْ مَا فَوْقَ الثَّلاَثِينَ وَمِائَةٍ فِي سُورَةِ الأَنْعَامِ",
+   "translation": "Jika engkau ingin mengetahui kejahilan orang Arab, bacalah ayat selepas ayat 130 dalam surah Al-An'am.",
    "context": "Disebut sebagai riwayat Ibn Abbas dalam Sahih Bukhari.",
-   "narrator": "Ibn Abbas",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Sahih al-Bukhari 3524 (Kitab 61, Hadis 34)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3524"
   },
   {
    "id": "q6-130",

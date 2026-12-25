@@ -156,13 +156,14 @@
    "kind": "hadith",
    "ref": "Permulaan wahyu: mimpi yang benar",
    "t": 1288,
-   "arabic": null,
+   "arabic": "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ، فَكَانَ لاَ يَرَى رُؤْيَا إِلاَّ جَاءَتْ مِثْلَ فَلَقِ الصُّبْحِ، ثُمَّ حُبِّبَ إِلَيْهِ الْخَلاَءُ، وَكَانَ يَخْلُو بِغَارِ حِرَاءٍ",
    "translation": "Wahyu bermula kepada Nabi SAW dengan mimpi yang benar; apa yang dilihat dalam tidur akan berlaku seperti terbitnya subuh. Kemudian baginda suka menyendiri di Gua Hira.",
    "context": "Hadis Aisyah RA dalam Sahih Bukhari, bab permulaan wahyu.",
    "narrator": "Aisyah RA",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 3 (Kitab 1, Hadis 3)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3"
   },
   {
    "id": "h1",

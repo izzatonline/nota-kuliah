@@ -148,13 +148,14 @@
    "kind": "hadith",
    "ref": "Nabi menangis di kubur ibunya",
    "t": 701,
-   "arabic": null,
-   "translation": "Nabi SAW berhenti di sebuah kubur dan menangis sangat kuat sehingga para sahabat menangis bersama baginda. Baginda menjelaskan itu kubur ibunya Aminah, dan baginda meminta izin Allah untuk menziarahinya lalu diizinkan.",
+   "arabic": "زَارَ النَّبِيُّ صلى الله عليه وسلم قَبْرَ أُمِّهِ فَبَكَى وَأَبْكَى مَنْ حَوْلَهُ فَقَالَ اسْتَأْذَنْتُ رَبِّي فِي أَنْ أَسْتَغْفِرَ لَهَا فَلَمْ يُؤْذَنْ لِي وَاسْتَأْذَنْتُهُ فِي أَنْ أَزُورَ قَبْرَهَا فَأُذِنَ لِي فَزُورُوا الْقُبُورَ فَإِنَّهَا تُذَكِّرُ الْمَوْتَ",
+   "translation": "Nabi SAW menziarahi kubur ibunya lalu menangis, dan orang di sekeliling baginda turut menangis. Baginda bersabda bahawa baginda meminta izin Tuhannya untuk memohon ampun bagi ibunya tetapi tidak diizinkan, dan meminta izin untuk menziarahi kuburnya lalu diizinkan. Maka ziarahilah kubur, kerana ia mengingatkan kepada kematian.",
    "context": "Satu-satunya riwayat yang banyak disebut tentang ibu Nabi SAW, berlaku kira-kira lapan tahun selepas hijrah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Imam Muslim",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 976b (Kitab 11, Hadis 135)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:976b"
   },
   {
    "id": "h2",
@@ -185,13 +186,14 @@
    "kind": "hadith",
    "ref": "Aku dan penjaga anak yatim di syurga seperti dua jari",
    "t": 2472,
-   "arabic": null,
+   "arabic": "أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَا. وَأَشَارَ بِالسَّبَّابَةِ وَالْوُسْطَى، وَفَرَّجَ بَيْنَهُمَا شَيْئًا",
    "translation": "Aku dan orang yang menjaga anak yatim di syurga seperti ini, lalu Nabi SAW menunjukkan dua jari baginda.",
    "context": "Nabi SAW menunjukkan betapa dekatnya penjaga anak yatim dengan baginda di syurga.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Sahl bin Sa'd RA",
+   "source": "Sahih al-Bukhari 5304 (Kitab 68, Hadis 53)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5304"
   },
   {
    "id": "h5",
@@ -211,13 +213,14 @@
    "kind": "hadith",
    "ref": "Penjaga janda dan orang miskin umpama pejuang di jalan Allah",
    "t": 2668,
-   "arabic": null,
-   "translation": "Orang yang berusaha membantu para janda dan orang miskin seperti orang yang berjuang di jalan Allah, seperti orang yang berpuasa siang tanpa berbuka dan bersolat malam tanpa tidur.",
+   "arabic": "السَّاعِي عَلَى الأَرْمَلَةِ وَالْمِسْكِينِ كَالْمُجَاهِدِ فِي سَبِيلِ اللَّهِ وَأَحْسِبُهُ قَالَ، يَشُكُّ الْقَعْنَبِيُّ كَالْقَائِمِ لاَ يَفْتُرُ، وَكَالصَّائِمِ لاَ يُفْطِرُ",
+   "translation": "Orang yang berusaha membantu janda dan orang miskin seperti orang yang berjuang di jalan Allah. Perawi berasa baginda juga bersabda: seperti orang yang bersolat malam tanpa jemu dan orang yang berpuasa tanpa berbuka.",
    "context": "Janda yang menjaga anak yatim dan orang miskin termasuk golongan yang paling lemah.",
    "narrator": "Abu Hurairah RA",
-   "source": "Bukhari",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 6007 (Kitab 78, Hadis 38)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:6007"
   },
   {
    "id": "h7",
