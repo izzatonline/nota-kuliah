@@ -148,15 +148,16 @@
   {
    "id": "h17",
    "kind": "hadith",
-   "ref": "Sahabat rindu keluarga dan kelas ditangguhkan",
+   "ref": "Sahabat rindu keluarga dan disuruh pulang",
    "t": 398,
-   "arabic": null,
-   "translation": "Nabi SAW perasan wajah sahabat yang bosan lalu bertanya; mereka berkata rindu pulang kepada keluarga, maka baginda menangguhkan kelas.",
-   "context": "Menunjukkan Nabi SAW mengambil kira sisi kemanusiaan.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "أَتَيْنَا إِلَى النَّبِيِّ صلى الله عليه وسلم وَنَحْنُ شَبَبَةٌ مُتَقَارِبُونَ، فَأَقَمْنَا عِنْدَهُ عِشْرِينَ يَوْمًا وَلَيْلَةً، وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم رَحِيمًا رَفِيقًا، فَلَمَّا ظَنَّ أَنَّا قَدِ اشْتَهَيْنَا أَهْلَنَا أَوْ قَدِ اشْتَقْنَا سَأَلَنَا عَمَّنْ تَرَكْنَا بَعْدَنَا فَأَخْبَرْنَاهُ قَالَ ارْجِعُوا إِلَى أَهْلِيكُمْ فَأَقِيمُوا فِيهِمْ وَعَلِّمُوهُمْ وَمُرُوهُمْ",
+   "translation": "Malik bin Al-Huwairith berkata: kami, pemuda yang hampir sebaya, tinggal bersama Nabi SAW dua puluh hari. Baginda penyayang dan lemah lembut. Apabila baginda merasakan kami merindui keluarga, baginda bertanya tentang mereka, lalu bersabda: pulanglah kepada keluarga kamu, tinggallah bersama mereka dan ajarlah mereka.",
+   "context": "Menunjukkan Nabi SAW mengambil kira sisi kemanusiaan. Ustaz menyampaikannya sebagai kelas yang ditangguhkan.",
+   "narrator": "Malik bin Al-Huwairith RA",
+   "source": "Sahih al-Bukhari 631 (Kitab 10, Hadis 28)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:631"
   },
   {
    "id": "h14",

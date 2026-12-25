@@ -279,13 +279,14 @@
    "kind": "hadith",
    "ref": "Persinggahan solat di Taibah",
    "t": 2011,
-   "arabic": null,
+   "arabic": "انْزِلْ فَصَلِّ. فَفَعَلْتُ فَقَالَ أَتَدْرِي أَيْنَ صَلَّيْتَ صَلَّيْتَ بِطَيْبَةَ وَإِلَيْهَا الْمُهَاجَرُ",
    "translation": "Jibril menyuruh Nabi SAW turun dan bersolat, lalu bertanya adakah baginda tahu di mana baginda bersolat. Jibril menjawab: kamu bersolat di Taibah, tempat hijrahmu.",
    "context": "Ustaz menyatakan hadis ini diperselisihkan ulama tentang kesahihannya.",
    "narrator": "Anas bin Malik RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": "Diperselisihkan ulama (menurut ustaz)",
-   "verified": false
+   "source": "Sunan an-Nasa'i 450 (Kitab 5, Hadis 3)",
+   "grade": "Hasan (Darussalam); ustaz: diperselisihkan ulama",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/nasai:450"
   },
   {
    "id": "h13",
@@ -347,13 +348,14 @@
    "kind": "hadith",
    "ref": "Tiga masjid yang dianjurkan dikunjungi",
    "t": 2475,
-   "arabic": null,
+   "arabic": "لاَ تُشَدُّ الرِّحَالُ إِلاَّ إِلَى ثَلاَثَةِ مَسَاجِدَ الْمَسْجِدِ الْحَرَامِ، وَمَسْجِدِ الرَّسُولِ صلى الله عليه وسلم وَمَسْجِدِ الأَقْصَى",
    "translation": "Janganlah bersungguh-sungguh bermusafir ke sesebuah masjid melainkan tiga: Masjid Al-Haram, Masjid Nabawi dan Masjid Al-Aqsa.",
    "context": "Dalam perjalanan ini Nabi SAW bersolat di ketiga-tiga masjid pada satu malam.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 1189 (Kitab 20, Hadis 2)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:1189"
   },
   {
    "id": "h18",
@@ -388,13 +390,14 @@
    "kind": "hadith",
    "ref": "Pintu langit dan penjaganya",
    "t": 2766,
-   "arabic": null,
+   "arabic": "فَاسْتَفْتَحَ، فَقِيلَ مَنْ هَذَا قَالَ جِبْرِيلُ. قِيلَ وَمَنْ مَعَكَ قَالَ مُحَمَّدٌ. قِيلَ وَقَدْ أُرْسِلَ إِلَيْهِ قَالَ نَعَمْ. قِيلَ مَرْحَبًا بِهِ، فَنِعْمَ الْمَجِيءُ جَاءَ",
    "translation": "Setiap pintu langit dijaga malaikat yang bertanya siapa yang datang dan siapa bersamanya, dan sama ada dia telah diutus. Apabila dijawab ya, pintu dibuka dengan ucapan selamat.",
    "context": "Prosedur yang sama berulang di setiap langit.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Malik bin Sa'sa'ah RA",
+   "source": "Sahih al-Bukhari 3887 (Kitab 63, Hadis 112)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3887"
   },
   {
    "id": "q67-5",
@@ -454,13 +457,14 @@
    "kind": "hadith",
    "ref": "Nabi Yusuf dikurniakan separuh kecantikan",
    "t": 3369,
-   "arabic": null,
-   "translation": "Nabi Yusuf AS dikurniakan separuh daripada kecantikan makhluk ciptaan Allah.",
+   "arabic": "فَإِذَا أَنَا بِيُوسُفَ صلى الله عليه وسلم إِذَا هُوَ قَدْ أُعْطِيَ شَطْرَ الْحُسْنِ",
+   "translation": "Nabi Yusuf AS dikurniakan separuh daripada kecantikan.",
    "context": "Nabi SAW bertemu Nabi Yusuf di langit ketiga, dan Surah Yusuf turun ketika baginda bersedih.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Anas bin Malik RA",
+   "source": "Sahih Muslim 162a (Kitab 1, Hadis 316)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:162a"
   },
   {
    "id": "q19-57",
@@ -506,26 +510,28 @@
    "kind": "hadith",
    "ref": "Bait al-Ma'mur dan 70 ribu malaikat",
    "t": 3976,
-   "arabic": null,
-   "translation": "Setiap hari 70 ribu malaikat bertawaf di Bait al-Ma'mur dan tidak kembali lagi ke situ.",
+   "arabic": "هَذَا الْبَيْتُ الْمَعْمُورُ يُصَلِّي فِيهِ كُلَّ يَوْمٍ سَبْعُونَ أَلْفَ مَلَكٍ، إِذَا خَرَجُوا لَمْ يَعُودُوا إِلَيْهِ آخِرَ مَا عَلَيْهِمْ",
+   "translation": "Setiap hari 70 ribu malaikat bersolat di Bait al-Ma'mur. Apabila keluar, mereka tidak kembali lagi ke situ.",
    "context": "Bait al-Ma'mur berada sejajar dengan Kaabah di bumi.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Malik bin Sa'sa'ah RA",
+   "source": "Sahih al-Bukhari 3207 (Kitab 59, Hadis 18)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3207"
   },
   {
    "id": "h30",
    "kind": "hadith",
-   "ref": "Gemersik sayap malaikat di langit",
+   "ref": "Langit berbunyi kerana penuh dengan malaikat",
    "t": 3995,
-   "arabic": null,
-   "translation": "Aku mendengar bunyi gemersik di langit seperti loceng kerana sayap malaikat yang bertasbih, dan tiada jarak empat jari melainkan ada malaikat yang sedang sujud.",
-   "context": "Ustaz mengaitkan dengan malaikat turun pada Lailatul Qadar.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "إِنِّي أَرَى مَا لاَ تَرَوْنَ وَأَسْمَعُ مَا لاَ تَسْمَعُونَ إِنَّ السَّمَاءَ أَطَّتْ وَحُقَّ لَهَا أَنْ تَئِطَّ مَا فِيهَا مَوْضِعُ أَرْبَعِ أَصَابِعَ إِلاَّ وَمَلَكٌ وَاضِعٌ جَبْهَتَهُ سَاجِدًا لِلَّهِ",
+   "translation": "Aku melihat apa yang kamu tidak lihat dan mendengar apa yang kamu tidak dengar. Langit berbunyi dan memang patut ia berbunyi; tiada ruang selebar empat jari di dalamnya melainkan ada malaikat yang meletakkan dahinya bersujud kepada Allah.",
+   "context": "Ustaz mengaitkan dengan malaikat turun pada Lailatul Qadar. Ustaz menggambarkannya sebagai bunyi seperti loceng daripada sayap malaikat; butiran itu tiada dalam lafaz ini.",
+   "narrator": "Abu Dzar RA",
+   "source": "Sunan Ibn Majah 4190 (Kitab 37, Hadis 91)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/ibnmajah:4190"
   },
   {
    "id": "q2-260",
@@ -554,13 +560,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW menghalang manusia daripada api",
    "t": 4466,
-   "arabic": null,
+   "arabic": "إِنَّمَا مَثَلِي وَمَثَلُ النَّاسِ كَمَثَلِ رَجُلٍ اسْتَوْقَدَ نَارًا، فَلَمَّا أَضَاءَتْ مَا حَوْلَهُ جَعَلَ الْفَرَاشُ وَهَذِهِ الدَّوَابُّ الَّتِي تَقَعُ فِي النَّارِ يَقَعْنَ فِيهَا، فَجَعَلَ يَنْزِعُهُنَّ وَيَغْلِبْنَهُ فَيَقْتَحِمْنَ فِيهَا، فَأَنَا آخُذُ بِحُجَزِكُمْ عَنِ النَّارِ، وَأَنْتُمْ تَقْتَحِمُونَ فِيهَا",
    "translation": "Nabi SAW digambarkan seperti orang yang berdiri di hadapan api sambil menghalang kelkatu terbang masuk ke dalamnya, tetapi mereka melepaskan diri juga.",
    "context": "Menunjukkan kasih sayang Nabi SAW terhadap umat yang degil.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 6483 (Kitab 81, Hadis 72)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:6483"
   }
  ],
  "books": [
@@ -766,7 +773,7 @@
    "person": "yusuf",
    "role": "Nabi",
    "t": 3369,
-   "context": "Dikurniakan separuh kecantikan makhluk, dijumpai Nabi SAW di langit ketiga."
+   "context": "Dikurniakan separuh kecantikan, dijumpai Nabi SAW di langit ketiga."
   },
   {
    "id": "p18",
@@ -1083,7 +1090,7 @@
    "id": "g8",
    "term": "Bait al-Ma'mur",
    "arabic": "البيت المعمور",
-   "meaning": "Rumah di langit ketujuh sejajar dengan Kaabah, tempat 70 ribu malaikat bertawaf setiap hari.",
+   "meaning": "Rumah di langit ketujuh sejajar dengan Kaabah, tempat 70 ribu malaikat bersolat setiap hari.",
    "t": 3951
   }
  ],

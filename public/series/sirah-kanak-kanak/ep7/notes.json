@@ -138,13 +138,14 @@
    "kind": "hadith",
    "ref": "Kisah rahib Bahira",
    "t": 1142,
-   "arabic": null,
-   "translation": "Seorang rahib bernama Bahira mengenali Nabi SAW daripada tanda-tanda dalam kitabnya dan menyembunyikan baginda daripada tujuh orang yang mencarinya.",
-   "context": "Ustaz berkata ada hadis yang menceritakan tujuh orang tentera datang mencari baginda. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "فَأَخَذَ بِيَدِ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ هَذَا سَيِّدُ الْعَالَمِينَ هَذَا رَسُولُ رَبِّ الْعَالَمِينَ يَبْعَثُهُ اللَّهُ رَحْمَةً لِلْعَالَمِينَ … فَإِذَا بِسَبْعَةٍ قَدْ أَقْبَلُوا مِنَ الرُّومِ",
+   "translation": "Dalam perjalanan ke Syam bersama Abu Talib, seorang rahib mengenali Nabi SAW daripada tanda-tandanya dan meminta supaya baginda tidak dibawa ke Rom. Tujuh orang dari Rom datang mencari baginda, lalu rahib itu meyakinkan mereka supaya tidak meneruskannya.",
+   "context": "Ustaz berkata ada hadis yang menceritakan tujuh orang tentera datang mencari baginda. Beliau tidak menyebut perawi atau sumber. Nama Bahira tidak disebut dalam lafaz Tirmidhi.",
+   "narrator": "Abu Musa Al-Asy'ari RA",
+   "source": "Jami' at-Tirmidhi 3620 (Kitab 49, Hadis 16)",
+   "grade": "Daif (Darussalam); Tirmidhi: Hasan gharib",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3620"
   }
  ],
  "books": [
@@ -561,7 +562,7 @@
       "id": "m4b",
       "label": "Tujuh orang pencari",
       "t": 1146,
-      "detail": "Bahira menyembunyikan baginda."
+      "detail": "Menurut ustaz, Bahira menyembunyikan baginda."
      },
      {
       "id": "m4c",

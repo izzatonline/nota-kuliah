@@ -128,13 +128,14 @@
    "kind": "hadith",
    "ref": "Puasa hari Isnin kerana hari kelahiran Nabi",
    "t": 671,
-   "arabic": null,
+   "arabic": "سُئِلَ عَنْ صَوْمِ الاِثْنَيْنِ فَقَالَ فِيهِ وُلِدْتُ وَفِيهِ أُنْزِلَ عَلَىَّ",
    "translation": "Apabila ditanya mengapa baginda berpuasa pada hari Isnin, Nabi SAW menjawab bahawa pada hari itu baginda dilahirkan.",
    "context": "Ustaz menyebut hadis ini untuk membuktikan Nabi SAW lahir pada hari Isnin dan menjadikan puasa Isnin cara meraikannya. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Qatadah Al-Ansari RA",
+   "source": "Sahih Muslim 1162e (Kitab 13, Hadis 256)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:1162e"
   },
   {
    "id": "h0",

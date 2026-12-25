@@ -135,26 +135,28 @@
    "kind": "hadith",
    "ref": "Dada Nabi SAW dibelah dan bekas jahitan",
    "t": 726,
-   "arabic": null,
-   "translation": "Nabi SAW menceritakan bahawa dadanya dibelah dan hatinya dibasuh, dan Anas bin Malik RA berkata dia pernah melihat bekas jahitan pada dada baginda.",
+   "arabic": "أَتَاهُ جِبْرِيلُ صلى الله عليه وسلم وَهُوَ يَلْعَبُ مَعَ الْغِلْمَانِ فَأَخَذَهُ فَصَرَعَهُ فَشَقَّ عَنْ قَلْبِهِ فَاسْتَخْرَجَ الْقَلْبَ فَاسْتَخْرَجَ مِنْهُ عَلَقَةً فَقَالَ هَذَا حَظُّ الشَّيْطَانِ مِنْكَ. ثُمَّ غَسَلَهُ فِي طَسْتٍ مِنْ ذَهَبٍ بِمَاءِ زَمْزَمَ … وَقَدْ كُنْتُ أَرَى أَثَرَ ذَلِكَ الْمِخْيَطِ فِي صَدْرِهِ",
+   "translation": "Anas bin Malik RA menceritakan bahawa Jibril datang ketika Nabi SAW bermain bersama kanak-kanak lain, membelah dadanya dan membasuh hatinya dengan air zam-zam. Anas berkata dia pernah melihat bekas jahitan pada dada baginda.",
    "context": "Ustaz menyebut ini sebagai kata-kata Nabi SAW dan menamakan Anas bin Malik sebagai pembantu baginda. Beliau tidak menyebut sumber kitab.",
    "narrator": "Anas bin Malik RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Sahih Muslim 162c (Kitab 1, Hadis 318)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:162c"
   },
   {
    "id": "h1",
    "kind": "hadith",
    "ref": "Nabi SAW menziarahi dan menangis di kubur ibunya",
    "t": 1515,
-   "arabic": null,
+   "arabic": "زَارَ النَّبِيُّ صلى الله عليه وسلم قَبْرَ أُمِّهِ فَبَكَى وَأَبْكَى مَنْ حَوْلَهُ … وَاسْتَأْذَنْتُهُ فِي أَنْ أَزُورَ قَبْرَهَا فَأُذِنَ لِي",
    "translation": "Nabi SAW berkata bahawa baginda meminta izin Allah untuk menziarahi kubur ibunya dan Allah memberi izin, lalu baginda menangis hingga para sahabat turut menangis.",
    "context": "Ustaz menceritakan kisah ini ketika Nabi SAW bersama Umar RA dan para sahabat di Al-Abwa'. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 976b (Kitab 11, Hadis 135)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:976b"
   }
  ],
  "books": [

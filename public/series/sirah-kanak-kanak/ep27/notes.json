@@ -90,7 +90,7 @@
    "title": "Malaikat gunung",
    "start": 1467,
    "end": 1617,
-   "summary": "Jibril datang dengan dua malaikat gunung menawarkan menghancurkan Taif, tetapi baginda menolak kerana berharap generasi akan datang."
+   "summary": "Jibril datang bersama malaikat gunung yang menawarkan menghancurkan Taif, tetapi baginda menolak kerana berharap generasi akan datang."
   },
   {
    "id": "c12",
@@ -141,13 +141,14 @@
    "kind": "hadith",
    "ref": "Jibril dan malaikat gunung",
    "t": 1482,
-   "arabic": null,
-   "translation": "Jibril bersama dua malaikat gunung menawarkan menghimpit penduduk Taif dengan dua gunung, tetapi Nabi SAW berharap daripada zuriat mereka lahir orang yang menyembah Allah.",
+   "arabic": "فَنَادَانِي مَلَكُ الْجِبَالِ، فَسَلَّمَ عَلَىَّ ثُمَّ قَالَ يَا مُحَمَّدُ، فَقَالَ ذَلِكَ فِيمَا شِئْتَ، إِنْ شِئْتَ أَنْ أُطْبِقَ عَلَيْهِمِ الأَخْشَبَيْنِ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلاَبِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ لاَ يُشْرِكُ بِهِ شَيْئًا",
+   "translation": "Malaikat penjaga gunung menawarkan untuk menghimpit mereka dengan dua gunung, tetapi Nabi SAW berharap Allah mengeluarkan daripada zuriat mereka orang yang menyembah Allah sahaja.",
    "context": "Ustaz menceritakan peristiwa ini sebagai kemuncak kesabaran baginda. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Aisyah RA",
+   "source": "Sahih al-Bukhari 3231 (Kitab 59, Hadis 42)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3231"
   },
   {
    "id": "q21-107",
@@ -165,14 +166,15 @@
    "kind": "hadith",
    "ref": "Nabi SAW berdoa agar Ibn Abbas alim dalam Quran",
    "t": 1644,
-   "arabic": null,
-   "translation": "Nabi SAW mendoakan Ibn Abbas menjadi orang yang paling faham tafsir Quran dan fiqh.",
+   "arabic": "اللَّهُمَّ فَقِّهْهُ فِي الدِّينِ … اللَّهُمَّ عَلِّمْهُ الْكِتَابَ",
+   "translation": "Nabi SAW mendoakan Ibn Abbas: Ya Allah, berilah dia kefahaman dalam agama. Dalam hadis lain: Ya Allah, ajarkanlah dia Al-Kitab.",
    "context": "Ustaz menyebut doa ini ketika menerangkan Ibn Abbas mengajar di Taif. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false,
-   "dua": "ibn-abbas"
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Sahih al-Bukhari 143 (Kitab 4, Hadis 9); ilmu Al-Kitab: Sahih al-Bukhari 75 (Kitab 3, Hadis 17)",
+   "grade": "Sahih",
+   "verified": true,
+   "dua": "ibn-abbas",
+   "sourceUrl": "https://sunnah.com/bukhari:143"
   },
   {
    "id": "q46-29",
@@ -258,7 +260,7 @@
    "person": "jibril",
    "role": "Malaikat penyampai wahyu",
    "t": 1423,
-   "context": "Datang dengan dua malaikat gunung selepas doa baginda di Taif."
+   "context": "Datang bersama malaikat gunung selepas doa baginda di Taif."
   },
   {
    "id": "p9",

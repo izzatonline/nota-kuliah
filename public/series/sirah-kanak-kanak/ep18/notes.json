@@ -153,13 +153,14 @@
    "kind": "hadith",
    "ref": "Aku rindu kepada saudara-saudaraku",
    "t": 1175,
-   "arabic": null,
-   "translation": "Nabi SAW bersabda bahawa baginda rindu kepada saudara-saudaranya iaitu orang yang beriman dengannya tanpa pernah melihatnya, sementara para sahabat ialah sahabat baginda.",
+   "arabic": "وَدِدْتُ أَنَّا قَدْ رَأَيْنَا إِخْوَانَنَا. قَالُوا أَوَلَسْنَا إِخْوَانَكَ يَا رَسُولَ اللَّهِ قَالَ أَنْتُمْ أَصْحَابِي وَإِخْوَانُنَا الَّذِينَ لَمْ يَأْتُوا بَعْدُ",
+   "translation": "Nabi SAW berkata: alangkah baiknya jika kita dapat melihat saudara-saudara kita. Para sahabat bertanya: bukankah kami saudaramu, wahai Rasulullah? Baginda menjawab: kamu sahabat-sahabatku, dan saudara-saudara kita ialah mereka yang belum datang.",
    "context": "Ustaz menyebut sabda Nabi SAW ketika menerangkan telaga Al-Kawthar. Beliau tidak menyebut perawi atau sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 249a (Kitab 2, Hadis 51)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:249a"
   },
   {
    "id": "q108-3",

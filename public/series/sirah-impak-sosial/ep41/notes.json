@@ -305,13 +305,14 @@
    "kind": "hadith",
    "ref": "Hadis Muaz bin Jabal RA: tiang agama",
    "t": 2308,
-   "arabic": "رَأْسُ الْأَمْرِ الْإِسْلَامُ، وَعَمُودُهُ الصَّلَاةُ، وَذِرْوَةُ سَنَامِهِ الْجِهَادُ فِي سَبِيلِ اللَّهِ",
+   "arabic": "رَأْسُ الأَمْرِ الإِسْلاَمُ وَعَمُودُهُ الصَّلاَةُ وَذِرْوَةُ سَنَامِهِ الْجِهَادُ",
    "translation": "Kepala segala urusan ialah Islam, tiangnya solat, dan puncaknya jihad di jalan Allah.",
    "context": "Ustaz menerangkan dengan analogi khemah Arab badui: tanpa tiang, khemah hanya menjadi kain.",
    "narrator": "Muaz bin Jabal RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Jami' at-Tirmidhi 2616 (Kitab 40, Hadis 11)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2616"
   },
   {
    "id": "h-jabir",
@@ -346,27 +347,29 @@
    "kind": "hadith",
    "ref": "Hadis berdusta atas nama Nabi SAW",
    "t": 1269,
-   "arabic": null,
-   "translation": "Sesiapa yang berdusta atas namaku, hendaklah dia menyediakan tempat duduknya di neraka.",
+   "arabic": "وَمَنْ كَذَبَ عَلَىَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+   "translation": "Sesiapa yang sengaja berdusta atas namaku, hendaklah dia menyediakan tempat duduknya di neraka.",
    "context": "Disebut dalam konteks hati-hati menyandarkan sesuatu kepada Allah dan Rasul-Nya.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 110 (Kitab 3, Hadis 52)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:110"
   },
   {
    "id": "h-doa",
    "kind": "hadith",
    "ref": "Doa selepas solat",
    "t": 4623,
-   "arabic": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+   "arabic": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
    "translation": "Ya Allah, bantulah aku untuk mengingati-Mu, bersyukur kepada-Mu dan memperelokkan ibadahku kepada-Mu.",
    "context": "Dibaca sebelum salam pada tahiyat akhir, atau selepas salam.",
-   "narrator": "Diajarkan Nabi SAW kepada para sahabat",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false,
-   "dua": "selepas-solat"
+   "narrator": "Muaz bin Jabal RA",
+   "source": "Sunan Abi Dawud 1522 (Kitab 8, Hadis 107)",
+   "grade": "Sahih (Al-Albani)",
+   "verified": true,
+   "dua": "selepas-solat",
+   "sourceUrl": "https://sunnah.com/abudawud:1522"
   }
  ],
  "books": [

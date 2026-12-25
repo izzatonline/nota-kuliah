@@ -141,13 +141,14 @@
    "kind": "hadith",
    "ref": "Bisikan Nabi SAW kepada Fatimah",
    "t": 1355,
-   "arabic": null,
+   "arabic": "سَارَّنِي فَأَخْبَرَنِي بِمَوْتِهِ فَبَكَيْتُ ثُمَّ سَارَّنِي فَأَخْبَرَنِي أَنِّي أَوَّلُ مَنْ يَتْبَعُهُ مِنْ أَهْلِهِ فَضَحِكْتُ",
    "translation": "Nabi SAW membisikkan kepada Fatimah bahawa baginda akan wafat, dan bahawa dialah orang pertama dalam keluarga yang akan menyusul baginda.",
    "context": "Ustaz menceritakan apa yang Fatimah beritahu Aisyah selepas Nabi SAW wafat. Beliau tidak menyebut sumber.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Aisyah RA",
+   "source": "Sahih Muslim 2450a (Kitab 44, Hadis 142)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2450a"
   },
   {
    "id": "q33-5",

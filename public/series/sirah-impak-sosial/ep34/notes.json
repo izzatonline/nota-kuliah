@@ -146,13 +146,14 @@
    "kind": "hadith",
    "ref": "Syahid yang dihumban ke neraka kerana riak",
    "t": 638,
-   "arabic": null,
-   "translation": "Seorang yang syahid akan dipanggil lalu ditanya apa yang telah dilakukannya. Dia menjawab dia berjuang mempertahankan agama Allah sehingga syahid. Allah berfirman kamu berbohong, kamu berbuat demikian supaya orang memanggilmu syahid, dan itu telah pun kamu dapat. Lalu dia diheret dan dicampakkan ke dalam neraka.",
+   "arabic": "رَجُلٌ اسْتُشْهِدَ فَأُتِيَ بِهِ فَعَرَّفَهُ نِعَمَهُ فَعَرَفَهَا قَالَ فَمَا عَمِلْتَ فِيهَا قَالَ قَاتَلْتُ فِيكَ حَتَّى اسْتُشْهِدْتُ. قَالَ كَذَبْتَ وَلَكِنَّكَ قَاتَلْتَ لأَنْ يُقَالَ جَرِيءٌ. فَقَدْ قِيلَ. ثُمَّ أُمِرَ بِهِ فَسُحِبَ عَلَى وَجْهِهِ حَتَّى أُلْقِيَ فِي النَّارِ",
+   "translation": "Orang pertama yang diadili pada hari kiamat termasuk seorang lelaki yang mati syahid. Dia ditanya apa yang telah dilakukannya. Dia menjawab dia berperang kerana Allah sehingga syahid. Allah berfirman: kamu berdusta, kamu berperang supaya dikatakan berani, dan itu telah pun dikatakan. Lalu dia diheret atas mukanya sehingga dicampakkan ke dalam neraka.",
    "context": "Ustaz menyebut tiga golongan yang pertama dicampakkan ke neraka, iaitu yang berilmu dan membaca Al-Quran, yang syahid dan yang dermawan, supaya kita tidak terlalu yakin tentang nasib akhirat dan sentiasa mengharap rahmat Allah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 1905a (Kitab 33, Hadis 218)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:1905a"
   },
   {
    "id": "h4",
@@ -186,13 +187,14 @@
    "kind": "hadith",
    "ref": "Kematian pemutus kelazatan dunia",
    "t": 2064,
-   "arabic": null,
-   "translation": "Kematian ialah perkara yang memutuskan segala kelazatan dunia.",
+   "arabic": "أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ",
+   "translation": "Perbanyakkanlah mengingati pemutus segala kelazatan, iaitu kematian.",
    "context": "Ustaz mengingatkan bahawa majlis jenazah ialah peringatan yang paling penting, tetapi kita terganggu oleh telefon dan swafoto.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Jami' at-Tirmidhi 2307 (Kitab 36, Hadis 4)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2307"
   },
   {
    "id": "h8",
@@ -212,13 +214,14 @@
    "kind": "hadith",
    "ref": "Sapu tangan Sa'ad bin Mu'adh di syurga",
    "t": 3129,
-   "arabic": null,
-   "translation": "Sapu tangan Sa'ad bin Mu'adh di syurga jauh lebih hebat daripada pakaian ini.",
+   "arabic": "أُهْدِيَتْ لِلنَّبِيِّ صلى الله عليه وسلم حُلَّةُ حَرِيرٍ، فَجَعَلَ أَصْحَابُهُ يَمَسُّونَهَا وَيَعْجَبُونَ مِنْ لِينِهَا فَقَالَ أَتَعْجَبُونَ مِنْ لِينِ هَذِهِ لَمَنَادِيلُ سَعْدِ بْنِ مُعَاذٍ خَيْرٌ مِنْهَا",
+   "translation": "Nabi SAW dihadiahkan sehelai pakaian sutera, lalu para sahabat menyentuhnya dan kagum dengan kelembutannya. Baginda bersabda: adakah kamu kagum dengan kelembutan ini? Sapu tangan Sa'ad bin Mu'adh lebih baik daripadanya.",
    "context": "Nabi SAW memakai pakaian indah dari Yaman lalu para sahabat memuji, dan baginda mengenang Sa'ad bin Mu'adh yang matinya menggegarkan Arasy dan jenazahnya diiringi 70,000 malaikat.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Al-Bara' bin Azib RA",
+   "source": "Sahih al-Bukhari 3802 (Kitab 63, Hadis 27)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3802"
   },
   {
    "id": "h9",
@@ -238,13 +241,14 @@
    "kind": "hadith",
    "ref": "Hantarkan kepada sahabat Khadijah",
    "t": 3465,
-   "arabic": null,
-   "translation": "Aisyah berkata, aku tidak cemburu kepada mana-mana isteri Nabi seperti kepada Khadijah, kerana aku tidak sempat bertemunya. Apabila Rasulullah menyembelih kambing, baginda berkata, hantarkan ini kepada sahabat-sahabat Khadijah. Suatu hari aku marah dan berkata, Khadijah sudah hancur dimakan masa. Nabi SAW menjawab, aku telah direzekikan cintanya.",
+   "arabic": "مَا غِرْتُ عَلَى نِسَاءِ النَّبِيِّ صلى الله عليه وسلم إِلاَّ عَلَى خَدِيجَةَ وَإِنِّي لَمْ أُدْرِكْهَا. قَالَتْ وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا ذَبَحَ الشَّاةَ فَيَقُولُ أَرْسِلُوا بِهَا إِلَى أَصْدِقَاءِ خَدِيجَةَ. قَالَتْ فَأَغْضَبْتُهُ يَوْمًا فَقُلْتُ خَدِيجَةَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِنِّي قَدْ رُزِقْتُ حُبَّهَا",
+   "translation": "Aisyah berkata, aku tidak cemburu kepada mana-mana isteri Nabi seperti kepada Khadijah, walaupun aku tidak sempat bertemunya. Apabila Rasulullah menyembelih kambing, baginda berkata, hantarkan ini kepada sahabat-sahabat Khadijah. Suatu hari aku membuat baginda marah dan berkata, Khadijah! Baginda menjawab, sesungguhnya aku telah direzekikan cintanya.",
    "context": "Ustaz menyorot jawapan Nabi SAW yang meletakkan dirinya sebagai penerima rezeki cinta Khadijah, padahal Khadijah yang bersyukur berkahwin dengan Nabi SAW.",
    "narrator": "Aisyah RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Sahih Muslim 2435b (Kitab 44, Hadis 108)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2435b"
   },
   {
    "id": "q2-187",

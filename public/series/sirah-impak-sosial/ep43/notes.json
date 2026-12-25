@@ -214,13 +214,14 @@
    "kind": "hadith",
    "ref": "Tinggalkan sahabatku untuk aku",
    "t": 2581,
-   "arabic": null,
-   "translation": "Nabi SAW bersabda supaya sahabatnya dibiarkan untuk baginda, dan tiada seorang pun yang lebih memberi manfaat kepada baginda daripada Abu Bakar, dengan hartanya dan persahabatannya.",
+   "arabic": "إِنَّ اللَّهَ بَعَثَنِي إِلَيْكُمْ فَقُلْتُمْ كَذَبْتَ. وَقَالَ أَبُو بَكْرٍ صَدَقَ. وَوَاسَانِي بِنَفْسِهِ وَمَالِهِ، فَهَلْ أَنْتُمْ تَارِكُو لِي صَاحِبِي … إِنَّ مِنْ أَمَنِّ النَّاسِ عَلَىَّ فِي صُحْبَتِهِ وَمَالِهِ أَبَا بَكْرٍ",
+   "translation": "Allah mengutusku kepada kamu, lalu kamu berkata aku berdusta, sedangkan Abu Bakar berkata aku benar. Dia membantuku dengan diri dan hartanya. Mahukah kamu membiarkan sahabatku untukku? Dalam hadis lain: orang yang paling banyak berjasa kepadaku dengan persahabatan dan hartanya ialah Abu Bakar.",
    "context": "Diceritakan ustaz ketika perselisihan antara Abu Bakar dan Umar RA, untuk menunjukkan kedudukan istimewa Abu Bakar.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Ad-Darda' RA; Abu Sa'id Al-Khudri RA",
+   "source": "Sahih al-Bukhari 3661 (Kitab 62, Hadis 13); harta dan persahabatan: Sahih al-Bukhari 3654 (Kitab 62, Hadis 6)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3661"
   },
   {
    "id": "q9-40",
@@ -249,13 +250,14 @@
    "kind": "hadith",
    "ref": "Jibril AS menjadi imam bagi mengajarkan lima waktu solat",
    "t": 3689,
-   "arabic": null,
+   "arabic": "نَزَلَ جِبْرِيلُ فَأَمَّنِي، فَصَلَّيْتُ مَعَهُ، ثُمَّ صَلَّيْتُ مَعَهُ، ثُمَّ صَلَّيْتُ مَعَهُ، ثُمَّ صَلَّيْتُ مَعَهُ، ثُمَّ صَلَّيْتُ مَعَهُ. يَحْسُبُ بِأَصَابِعِهِ خَمْسَ صَلَوَاتٍ",
    "translation": "Abu Mas'ud Al-Ansari meriwayatkan bahawa Nabi SAW bersabda Jibril AS turun lalu menjadi imam, dan baginda bersolat bersamanya lima kali. Urwah menyebutnya kepada Umar bin Abdul Aziz yang melewatkan solat asar.",
    "context": "Ustaz menyatakan riwayat ini sahih, dan menekankan sikap salaf yang memastikan sumber sesuatu hadis.",
    "narrator": "Abu Mas'ud Al-Ansari RA",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": "Sahih (disebut ustaz)",
-   "verified": false
+   "source": "Sahih al-Bukhari 3221 (Kitab 59, Hadis 32)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3221"
   },
   {
    "id": "h11",
@@ -289,13 +291,14 @@
    "kind": "hadith",
    "ref": "Meninggalkan apa yang tiada kaitan",
    "t": 4722,
-   "arabic": null,
+   "arabic": "مِنْ حُسْنِ إِسْلاَمِ الْمَرْءِ تَرْكُهُ مَا لاَ يَعْنِيهِ",
    "translation": "Nabi SAW bersabda bahawa antara kesempurnaan Islam seseorang ialah dia meninggalkan apa yang tiada kaitan dengannya.",
    "context": "Ustaz menggunakannya untuk menasihati supaya fokus pada perkara dalam lingkungan pengaruh kita.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Jami' at-Tirmidhi 2317 (Kitab 36, Hadis 14)",
+   "grade": "Daif (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2317"
   },
   {
    "id": "h15",
@@ -327,26 +330,28 @@
    "kind": "hadith",
    "ref": "Islam bermula asing",
    "t": 5240,
-   "arabic": null,
+   "arabic": "بَدَأَ الإِسْلاَمُ غَرِيبًا وَسَيَعُودُ كَمَا بَدَأَ غَرِيبًا فَطُوبَى لِلْغُرَبَاءِ",
    "translation": "Nabi SAW bersabda bahawa Islam bermula dalam keadaan asing dan akan kembali asing, maka beruntunglah orang yang asing.",
    "context": "Ustaz mengaitkannya dengan keberanian untuk tidak disukai.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 145 (Kitab 1, Hadis 279)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:145"
   },
   {
    "id": "h16",
    "kind": "hadith",
    "ref": "Sebaik-baik kamu ialah yang terbaik kepada keluarganya",
    "t": 5327,
-   "arabic": null,
+   "arabic": "خَيْرُكُمْ خَيْرُكُمْ لأَهْلِهِ وَأَنَا خَيْرُكُمْ لأَهْلِي",
    "translation": "Nabi SAW bersabda bahawa sebaik-baik kamu ialah yang paling baik kepada keluarganya, dan baginda yang paling baik kepada keluarganya.",
    "context": "Ustaz menyebut ini dalam kesimpulan bahawa keluarga ialah keutamaan pertama.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Aisyah RA",
+   "source": "Jami' at-Tirmidhi 3895 (Kitab 49, Hadis 295)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3895"
   }
  ],
  "books": [
