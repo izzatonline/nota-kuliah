@@ -300,17 +300,10 @@
  ],
  "places": [
   {
-   "id": "pl1",
-   "name": "Mekah",
-   "place": "makkah",
-   "t": 962,
-   "context": "Batu, kayu dan arkitek Bakum dibeli dan dibawa ke Mekah."
-  },
-  {
    "id": "pl2",
    "name": "Yaman",
    "place": "yaman",
-   "t": 1002,
+   "t": 935,
    "context": "Dihantar membina gereja di Yaman tetapi diupah untuk membina semula Kaabah."
   },
   {
@@ -319,6 +312,13 @@
    "place": "rom",
    "t": 962,
    "context": "Kapal Rom terkandas di Jeddah"
+  },
+  {
+   "id": "pl1",
+   "name": "Mekah",
+   "place": "makkah",
+   "t": 1023,
+   "context": "Batu, kayu dan arkitek Bakum dibeli dan dibawa ke Mekah."
   }
  ],
  "sirah": {

@@ -272,18 +272,18 @@
  ],
  "places": [
   {
+   "id": "pl4",
+   "name": "Mesir",
+   "place": "mesir",
+   "t": 301,
+   "context": "Seorang sahabat memakan kulit binatang kering, dan ustaz membandingkan dengan seorang lelaki Mesir yang dibunuh kerana mahu menggembirakan kanak-kanak Gaza."
+  },
+  {
    "id": "pl1",
    "name": "Mekah",
    "place": "makkah",
    "t": 720,
    "context": "Ustaz menerangkan nama sebenarnya Abdul Manaf bin Abdul Muttalib dan bahawa orang besar Mekah datang menziarahinya."
-  },
-  {
-   "id": "pl2",
-   "name": "Madinah",
-   "place": "madinah",
-   "t": 1819,
-   "context": "Ustaz berdoa agar dapat menziarahi Mekah dan Madinah, dan memberitahu Nabi SAW akan keluar mencari tempat baharu."
   },
   {
    "id": "pl3",
@@ -293,11 +293,11 @@
    "context": "Berada di Habsyah."
   },
   {
-   "id": "pl4",
-   "name": "Mesir",
-   "place": "mesir",
-   "t": 248,
-   "context": "Seorang sahabat memakan kulit binatang kering, dan ustaz membandingkan dengan seorang lelaki Mesir yang dibunuh kerana mahu menggembirakan kanak-kanak Gaza."
+   "id": "pl2",
+   "name": "Madinah",
+   "place": "madinah",
+   "t": 1765,
+   "context": "Ustaz berdoa agar dapat menziarahi Mekah dan Madinah, dan memberitahu Nabi SAW akan keluar mencari tempat baharu."
   }
  ],
  "sirah": {

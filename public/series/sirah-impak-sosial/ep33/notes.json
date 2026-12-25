@@ -421,6 +421,13 @@
  ],
  "places": [
   {
+   "id": "pl2",
+   "name": "Taif",
+   "place": "taif",
+   "t": 832,
+   "context": "Tahun yang merangkumi kematian Abu Talib, kematian Khadijah dan peristiwa Taif."
+  },
+  {
    "id": "pl1",
    "name": "Makkah",
    "place": "makkah",
@@ -428,17 +435,10 @@
    "context": "Masyarakat Makkah bersimpati dan mula mengkaji kepercayaan orang yang bertahan."
   },
   {
-   "id": "pl2",
-   "name": "Taif",
-   "place": "taif",
-   "t": 530,
-   "context": "Tahun yang merangkumi kematian Abu Talib, kematian Khadijah dan peristiwa Taif."
-  },
-  {
    "id": "pl3",
    "name": "Madinah",
    "place": "madinah",
-   "t": 2093,
+   "t": 3141,
    "context": "Masuk Islam dan berhijrah bersama Nabi SAW; dikuburkan oleh baginda di Madinah."
   }
  ],

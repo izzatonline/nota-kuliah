@@ -404,14 +404,14 @@
    "id": "pl1",
    "name": "Yaman",
    "place": "yaman",
-   "t": 0,
+   "t": 156,
    "context": "Ustaz bersyukur dan mengimbas Perang Fijar dan perjanjian membela peniaga Yaman."
   },
   {
    "id": "pl2",
    "name": "Syam",
    "place": "syam",
-   "t": 420,
+   "t": 270,
    "context": "Ke Syam dengan Maisarah"
   }
  ],

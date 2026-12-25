@@ -240,18 +240,18 @@
  ],
  "places": [
   {
+   "id": "pl4",
+   "name": "Syam",
+   "place": "syam",
+   "t": 332,
+   "context": "Dia melihat orang Syam menyembah berhala dan mahu membawa pulang satu."
+  },
+  {
    "id": "pl1",
    "name": "Mekah",
    "place": "makkah",
    "t": 419,
    "context": "Orang Mekah terkejut mendapati berhala di hadapan Kaabah."
-  },
-  {
-   "id": "pl2",
-   "name": "Gua Hira",
-   "place": "gua-hira",
-   "t": 1645,
-   "context": "Dalam kegelapan itu baginda bertafakur di Jabal Nur."
   },
   {
    "id": "pl3",
@@ -261,25 +261,25 @@
    "context": "Berhala yang dibawa ke kawasan Yaman."
   },
   {
-   "id": "pl4",
-   "name": "Syam",
-   "place": "syam",
-   "t": 332,
-   "context": "Dia melihat orang Syam menyembah berhala dan mahu membawa pulang satu."
-  },
-  {
    "id": "pl5",
    "name": "Rom",
    "place": "rom",
-   "t": 1166,
+   "t": 1225,
    "context": "Ustaz menerangkan kekejaman di Rom, Parsi, India, China dan Afrika, dan penanaman bayi perempuan di Mekah."
   },
   {
    "id": "pl6",
    "name": "Parsi",
    "place": "parsi",
-   "t": 1166,
+   "t": 1301,
    "context": "Ustaz menerangkan kekejaman di Rom, Parsi, India, China dan Afrika, dan penanaman bayi perempuan di Mekah."
+  },
+  {
+   "id": "pl2",
+   "name": "Gua Hira",
+   "place": "gua-hira",
+   "t": 1645,
+   "context": "Dalam kegelapan itu baginda bertafakur di Jabal Nur."
   }
  ],
  "sirah": {

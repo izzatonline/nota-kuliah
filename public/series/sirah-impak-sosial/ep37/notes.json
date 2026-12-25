@@ -509,6 +509,20 @@
  ],
  "places": [
   {
+   "id": "pl6",
+   "name": "Nineveh",
+   "place": "nineveh",
+   "t": 623,
+   "context": "Seorang lelaki dari Nineveh memeluk Islam walaupun baginda tidak mengajaknya."
+  },
+  {
+   "id": "pl3",
+   "name": "Nakhlah",
+   "place": "nakhlah",
+   "t": 681,
+   "context": "Lembah Nakhlah"
+  },
+  {
    "id": "pl1",
    "name": "Makkah",
    "place": "makkah",
@@ -523,13 +537,6 @@
    "context": "Nabi SAW berhenti di lembah subur antara Taif dan Makkah."
   },
   {
-   "id": "pl3",
-   "name": "Nakhlah",
-   "place": "nakhlah",
-   "t": 681,
-   "context": "Lembah Nakhlah"
-  },
-  {
    "id": "pl4",
    "name": "Ukaz",
    "place": "ukaz",
@@ -540,15 +547,8 @@
    "id": "pl5",
    "name": "Badar",
    "place": "badar",
-   "t": 4073,
+   "t": 4272,
    "context": "Mut'im dan anak-anaknya mengiringi Nabi SAW masuk Makkah dan baginda mengenangnya selepas Badar."
-  },
-  {
-   "id": "pl6",
-   "name": "Nineveh",
-   "place": "nineveh",
-   "t": 623,
-   "context": "Seorang lelaki dari Nineveh memeluk Islam walaupun baginda tidak mengajaknya."
   }
  ],
  "sirah": {

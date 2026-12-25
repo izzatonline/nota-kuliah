@@ -271,18 +271,18 @@
  ],
  "places": [
   {
+   "id": "pl4",
+   "name": "Syam",
+   "place": "syam",
+   "t": 358,
+   "context": "Dalam perjalanan dagang ke Syam, Hashim berkahwin dengan Salma di Yathrib dan wafat di Gaza."
+  },
+  {
    "id": "pl1",
    "name": "Mekah",
    "place": "makkah",
    "t": 656,
    "context": "Al-Muttalib membawa Syaibah dari Yathrib ke Mekah dan orang memanggilnya Abdul Muttalib."
-  },
-  {
-   "id": "pl2",
-   "name": "Yathrib",
-   "place": "madinah",
-   "t": 1603,
-   "context": "Abdullah wafat di Yathrib"
   },
   {
    "id": "pl3",
@@ -292,11 +292,11 @@
    "context": "Selepas Al-Muttalib wafat di Yaman, Abdul Muttalib menggantikannya sebagai ketua."
   },
   {
-   "id": "pl4",
-   "name": "Syam",
-   "place": "syam",
-   "t": 486,
-   "context": "Dalam perjalanan dagang ke Syam, Hashim berkahwin dengan Salma di Yathrib dan wafat di Gaza."
+   "id": "pl2",
+   "name": "Yathrib",
+   "place": "madinah",
+   "t": 1603,
+   "context": "Abdullah wafat di Yathrib"
   }
  ],
  "sirah": {

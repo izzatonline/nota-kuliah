@@ -395,25 +395,11 @@
  ],
  "places": [
   {
-   "id": "pl1",
-   "name": "Mekah",
-   "place": "makkah",
-   "t": 1241,
-   "context": "Rumah pangkalan dakwah di Mekah, dan Mus'ab mewujudkan yang serupa di rumah As'ad di Madinah."
-  },
-  {
    "id": "pl2",
    "name": "Aqabah",
    "place": "aqabah",
-   "t": 0,
+   "t": 163,
    "context": "Selepas Aqabah pertama, dua belas pemuda meminta seorang guru yang mengajar Quran dan mengimamkan solat; hadis Bukhari menyebut Mus'ab dan kemudian Abdullah bin Ummi Maktum yang tiba."
-  },
-  {
-   "id": "pl3",
-   "name": "Yathrib",
-   "place": "madinah",
-   "t": 1247,
-   "context": "Rumah As'ad bin Zurarah menjadi pangkalan pertama Islam di Yathrib."
   },
   {
    "id": "pl4",
@@ -421,6 +407,20 @@
    "place": "uhud",
    "t": 1080,
    "context": "Hadis Khabbab bahawa Mus'ab syahid di Uhud tanpa kain kafan mencukupi dan tidak sempat menikmati hasil usahanya."
+  },
+  {
+   "id": "pl1",
+   "name": "Mekah",
+   "place": "makkah",
+   "t": 1241,
+   "context": "Rumah pangkalan dakwah di Mekah, dan Mus'ab mewujudkan yang serupa di rumah As'ad di Madinah."
+  },
+  {
+   "id": "pl3",
+   "name": "Yathrib",
+   "place": "madinah",
+   "t": 1247,
+   "context": "Rumah As'ad bin Zurarah menjadi pangkalan pertama Islam di Yathrib."
   }
  ],
  "sirah": {
