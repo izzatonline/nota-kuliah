@@ -26,6 +26,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import urllib.request
 from datetime import datetime
 from pathlib import Path
@@ -417,8 +418,23 @@ class Locator:
         return None
 
 
+def strip_bismillah(ref, arabic):
+    """The Quran API puts the Bismillah in front of verse 1 of each surah. It is only a verse of its own in Al-Fatihah."""
+    surah, ayah = ref.split(":")
+    if ayah != "1" or surah == "1":
+        return arabic
+    words = arabic.lstrip("\ufeff").split(" ")
+    # compare the letters only: the API spells the Bismillah with different marks before some surahs
+    letters = "".join(c for c in unicodedata.normalize("NFD", " ".join(words[:4])) if not unicodedata.combining(c))
+    if len(words) > 4 and letters.replace("\u0671", "\u0627") == "بسم الله الرحمن الرحيم":
+        return " ".join(words[4:])
+    return arabic
+
+
 def fetch_quran(refs):
     cache = json.loads(QURAN_CACHE.read_text()) if QURAN_CACHE.exists() else {}
+    for ref, verse in cache.items():  # entries cached before the Bismillah was stripped
+        verse["arabic"] = strip_bismillah(ref, verse["arabic"])
     missing = [r for r in refs if r not in cache]
     for ref in missing:
         try:
@@ -427,7 +443,7 @@ def fetch_quran(refs):
                 data = {e["edition"]["identifier"]: e for e in json.load(r)["data"]}
             a, m = data["quran-uthmani"], data["ms.basmeih"]
             cache[ref] = {"surah": a["surah"]["englishName"], "surahArabic": a["surah"]["name"], "ayah": a["numberInSurah"],
-                          "arabic": a["text"], "translation": m["text"]}
+                          "arabic": strip_bismillah(ref, a["text"]), "translation": m["text"]}
         except Exception as e:  # offline or bad reference: keep going, flagged later
             print(f"  could not fetch Quran {ref}: {e}")
     if missing:
