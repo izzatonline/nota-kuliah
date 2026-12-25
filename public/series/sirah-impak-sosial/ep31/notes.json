@@ -159,13 +159,14 @@
    "kind": "hadith",
    "ref": "Abu Jahal mengancam Nabi SAW ketika solat",
    "t": 1537,
-   "arabic": null,
-   "translation": "Abu Jahal bertanya sama ada Muhammad bersolat di hadapan Kaabah, lalu bersumpah akan memijak lehernya. Apabila dia menghampiri baginda yang sedang sujud, dia berundur dan berkata dia melihat parit penuh api dan sayap. Nabi SAW bersabda jika dia melangkah lagi, malaikat akan mencarik-carik tubuhnya.",
+   "arabic": "قَالَ أَبُو جَهْلٍ هَلْ يُعَفِّرُ مُحَمَّدٌ وَجْهَهُ بَيْنَ أَظْهُرِكُمْ قَالَ فَقِيلَ نَعَمْ. فَقَالَ وَاللاَّتِ وَالْعُزَّى لَئِنْ رَأَيْتُهُ يَفْعَلُ ذَلِكَ لأَطَأَنَّ عَلَى رَقَبَتِهِ … فَمَا فَجِئَهُمْ مِنْهُ إِلاَّ وَهُوَ يَنْكِصُ عَلَى عَقِبَيْهِ وَيَتَّقِي بِيَدَيْهِ - قَالَ - فَقِيلَ لَهُ مَا لَكَ فَقَالَ إِنَّ بَيْنِي وَبَيْنَهُ لَخَنْدَقًا مِنْ نَارٍ وَهَوْلاً وَأَجْنِحَةً. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَوْ دَنَا مِنِّي لاَخْتَطَفَتْهُ الْمَلاَئِكَةُ عُضْوًا عُضْوًا",
+   "translation": "Abu Jahal bertanya sama ada Muhammad meletakkan wajahnya ke tanah di hadapan mereka, lalu bersumpah akan memijak lehernya jika melihatnya. Apabila dia menghampiri baginda yang sedang solat, dia berundur dan berkata bahawa antara dia dengan baginda ada parit api, kedahsyatan dan sayap. Nabi SAW bersabda jika dia mendekatiku, malaikat akan merenggut tubuhnya satu demi satu.",
    "context": "Hadis sahih yang menunjukkan perlindungan Allah ke atas Nabi SAW ketika tekanan Quraish meningkat.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Muslim",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih Muslim 2797 (Kitab 52, Hadis 21)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:2797"
   },
   {
    "id": "q69-41",
@@ -376,13 +377,14 @@
    "kind": "hadith",
    "ref": "Kami sentiasa kuat dan mulia sejak Umar memeluk Islam",
    "t": 4826,
-   "arabic": null,
-   "translation": "Sejak hari Umar memeluk Islam, kami sentiasa berasa kuat dan mulia. Kami juga tidak pernah bersolat secara terbuka di hadapan Kaabah sehingga Umar masuk Islam.",
-   "context": "Menunjukkan kesan besar pengislaman Umar terhadap kedudukan umat Islam di Mekah.",
-   "narrator": "Ibn Mas'ud",
-   "source": "Musnad Ahmad dan Sahih Bukhari (menurut ustaz)",
-   "grade": null,
-   "verified": false
+   "arabic": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
+   "translation": "Kami sentiasa kuat dan mulia sejak Umar memeluk Islam.",
+   "context": "Menunjukkan kesan besar pengislaman Umar terhadap kedudukan umat Islam di Mekah. Ustaz turut menyebut bahawa mereka tidak bersolat secara terbuka di hadapan Kaabah sehingga Umar memeluk Islam; itu tiada dalam hadis Bukhari ini.",
+   "narrator": "Abdullah bin Mas'ud RA",
+   "source": "Sahih al-Bukhari 3863 (Kitab 63, Hadis 88)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3863"
   },
   {
    "id": "h4",

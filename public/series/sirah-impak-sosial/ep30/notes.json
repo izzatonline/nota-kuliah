@@ -122,13 +122,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW mengumumkan kematian Najasyi",
    "t": 0,
-   "arabic": null,
+   "arabic": "مَاتَ الْيَوْمَ رَجُلٌ صَالِحٌ، فَقُومُوا فَصَلُّوا عَلَى أَخِيكُمْ أَصْحَمَةَ",
    "translation": "Hari ini telah meninggal seorang lelaki yang soleh; bangunlah dan solatlah untuk saudara kamu Ashamah.",
-   "context": "Riwayat Muslim daripada Abu Hurairah; para sahabat solat empat takbir.",
-   "narrator": "Abu Hurairah",
-   "source": "Muslim",
-   "grade": null,
-   "verified": false
+   "context": "Sabda Nabi SAW ketika Najasyi meninggal. Solat dengan empat takbir disebut dalam Sahih Muslim 951, daripada Abu Hurairah.",
+   "narrator": "Jabir bin Abdullah RA",
+   "source": "Sahih al-Bukhari 3877 (Kitab 63, Hadis 102)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3877"
   },
   {
    "id": "q53-1",

@@ -136,13 +136,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW menjarangkan hari kuliah",
    "t": 290,
-   "arabic": null,
+   "arabic": "كَانَ النَّبِيُّ صلى الله عليه وسلم يَتَخَوَّلُنَا بِالْمَوْعِظَةِ فِي الأَيَّامِ، كَرَاهَةَ السَّآمَةِ عَلَيْنَا",
    "translation": "Nabi SAW menentukan hari-hari tertentu untuk memberi peringatan kerana bimbang sahabat bosan.",
    "context": "Ustaz menggunakannya untuk menjelaskan jadual kuliah yang tidak setiap hari.",
-   "narrator": "Abdullah bin Mas'ud",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Mas'ud RA",
+   "source": "Sahih al-Bukhari 68 (Kitab 3, Hadis 10)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:68"
   },
   {
    "id": "h17",
@@ -162,13 +163,14 @@
    "kind": "hadith",
    "ref": "Syaitan dihalang berita langit dan jin mendengar Nabi SAW di Nakhlah",
    "t": 794,
-   "arabic": null,
+   "arabic": "انْطَلَقَ النَّبِيُّ صلى الله عليه وسلم فِي طَائِفَةٍ مِنْ أَصْحَابِهِ عَامِدِينَ إِلَى سُوقِ عُكَاظٍ، وَقَدْ حِيلَ بَيْنَ الشَّيَاطِينِ وَبَيْنَ خَبَرِ السَّمَاءِ، وَأُرْسِلَتْ عَلَيْهِمُ الشُّهُبُ … فَانْصَرَفَ أُولَئِكَ الَّذِينَ تَوَجَّهُوا نَحْوَ تِهَامَةَ إِلَى النَّبِيِّ صلى الله عليه وسلم وَهْوَ بِنَخْلَةَ، عَامِدِينَ إِلَى سُوقِ عُكَاظٍ وَهْوَ يُصَلِّي بِأَصْحَابِهِ صَلاَةَ الْفَجْرِ، فَلَمَّا سَمِعُوا الْقُرْآنَ اسْتَمَعُوا لَهُ فَقَالُوا هَذَا وَاللَّهِ الَّذِي حَالَ بَيْنَكُمْ وَبَيْنَ خَبَرِ السَّمَاءِ",
    "translation": "Nabi SAW keluar bersama sahabat ke Pasar Ukaz; syaitan dihalang daripada berita langit dan dihujani panahan api, lalu mereka bertebaran mencari sebabnya. Sekumpulan yang menuju Tihamah bertembung Nabi SAW di Nakhlah sedang mengimamkan solat Subuh, mendengar Quran dan berkata: inilah yang menghalang kita.",
    "context": "Ustaz membacakannya dengan perincian sebagai latar peristiwa.",
-   "narrator": "Ibn Abbas",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Sahih al-Bukhari 773 (Kitab 10, Hadis 167)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:773"
   },
   {
    "id": "q46-29",
@@ -329,13 +331,14 @@
    "kind": "hadith",
    "ref": "Malam Nabi SAW hilang dan bertemu jin",
    "t": 2921,
-   "arabic": null,
+   "arabic": "كُنَّا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم ذَاتَ لَيْلَةٍ فَفَقَدْنَاهُ فَالْتَمَسْنَاهُ فِي الأَوْدِيَةِ وَالشِّعَابِ … فَلَمَّا أَصْبَحْنَا إِذَا هُوَ جَاءٍ مِنْ قِبَلِ حِرَاءٍ … أَتَانِي دَاعِي الْجِنِّ فَذَهَبْتُ مَعَهُ فَقَرَأْتُ عَلَيْهِمُ الْقُرْآنَ. قَالَ فَانْطَلَقَ بِنَا فَأَرَانَا آثَارَهُمْ وَآثَارَ نِيرَانِهِمْ … فَلاَ تَسْتَنْجُوا بِهِمَا فَإِنَّهُمَا طَعَامُ إِخْوَانِكُمْ",
    "translation": "Para sahabat kehilangan Nabi SAW pada satu malam dan mencarinya; pagi harinya baginda datang dari arah Hira dan bersabda bahawa seorang penyeru daripada jin datang kepadanya lalu baginda membacakan Quran kepada mereka. Mereka diperlihatkan kesan perkumpulan jin, dan Nabi SAW melarang beristinjak dengan tulang dan najis haiwan kerana ia makanan saudara mereka daripada jin.",
    "context": "Berbeza daripada hadis Bukhari tadi, ia menceritakan baginda pergi mengajar jin.",
-   "narrator": "Abdullah bin Mas'ud",
-   "source": "Sahih Muslim",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Mas'ud RA",
+   "source": "Sahih Muslim 450a (Kitab 4, Hadis 169)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:450a"
   },
   {
    "id": "h18",
@@ -355,13 +358,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW mengenang Mut'im bin Adi selepas Badar",
    "t": 4333,
-   "arabic": null,
+   "arabic": "لَوْ كَانَ الْمُطْعِمُ بْنُ عَدِيٍّ حَيًّا، ثُمَّ كَلَّمَنِي فِي هَؤُلاَءِ النَّتْنَى، لَتَرَكْتُهُمْ لَهُ",
    "translation": "Nabi SAW bersabda bahawa jika Mut'im bin Adi masih hidup dan berbicara tentang tawanan itu, baginda akan melepaskan mereka kerananya.",
    "context": "Dikatakan sebagai hadis Bukhari; baginda mengenang jasa Mut'im walaupun beliau bukan Islam.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Jubair bin Mut'im RA",
+   "source": "Sahih al-Bukhari 3139 (Kitab 57, Hadis 47)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3139"
   }
  ],
  "books": [

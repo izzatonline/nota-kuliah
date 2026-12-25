@@ -135,13 +135,14 @@
    "kind": "hadith",
    "ref": "Hadis Ibn Mas'ud: najis di bahu Nabi SAW ketika sujud",
    "t": 493,
-   "arabic": null,
-   "translation": "Abu Jahal mencabar siapa yang mahu meletakkan kotoran sembelihan unta di atas bahu Nabi SAW yang sedang sujud. Uqbah bin Abi Mu'ayt melakukannya dan mereka ketawa terbahak-bahak. Nabi SAW terus sujud tanpa mengangkat kepala sehingga Fatimah datang membersihkannya.",
-   "context": "Ustaz menyebut Abdullah bin Mas'ud menyaksikan dan berkata beliau tidak mampu berbuat apa-apa. Ustaz juga menggunakannya untuk menunjukkan sistem yang dipegang elit boleh mengekang orang yang berkuasa sekalipun.",
+   "arabic": "فَقَالَ أَبُو جَهْلٍ أَيُّكُمْ يَقُومُ إِلَى سَلاَ جَزُورِ بَنِي فُلاَنٍ فَيَأْخُذُهُ فَيَضَعُهُ فِي كَتِفَىْ مُحَمَّدٍ إِذَا سَجَدَ فَانْبَعَثَ أَشْقَى الْقَوْمِ فَأَخَذَهُ فَلَمَّا سَجَدَ النَّبِيُّ صلى الله عليه وسلم وَضَعَهُ بَيْنَ كَتِفَيْهِ قَالَ فَاسْتَضْحَكُوا وَجَعَلَ بَعْضُهُمْ يَمِيلُ عَلَى بَعْضٍ وَأَنَا قَائِمٌ أَنْظُرُ … سَاجِدٌ مَا يَرْفَعُ رَأْسَهُ حَتَّى انْطَلَقَ إِنْسَانٌ فَأَخْبَرَ فَاطِمَةَ فَجَاءَتْ وَهِيَ جُوَيْرِيَةُ فَطَرَحَتْهُ عَنْهُ",
+   "translation": "Abu Jahal mencabar siapa yang mahu meletakkan kotoran sembelihan unta di atas bahu Nabi SAW apabila baginda sujud. Orang yang paling celaka antara mereka melakukannya dan mereka ketawa. Nabi SAW terus sujud tanpa mengangkat kepala sehingga Fatimah datang membuangnya.",
+   "context": "Ustaz menyebut Abdullah bin Mas'ud menyaksikan dan berkata beliau tidak mampu berbuat apa-apa. Ustaz juga menggunakannya untuk menunjukkan sistem yang dipegang elit boleh mengekang orang yang berkuasa sekalipun. Sahih Muslim 1794b menamakan orang itu: Uqbah bin Abi Mu'ayt.",
    "narrator": "Abdullah bin Mas'ud RA",
-   "source": "Sahih Bukhari dan Sahih Muslim",
+   "source": "Sahih Muslim 1794a (Kitab 32, Hadis 131); juga Sahih al-Bukhari 240",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:1794a"
   },
   {
    "id": "h12",
@@ -161,13 +162,14 @@
    "kind": "hadith",
    "ref": "Doa Nabi SAW atas tujuh orang Quraisy",
    "t": 981,
-   "arabic": null,
-   "translation": "Ya Allah, binasakanlah Abu Jahal, Utbah, Syaibah, Al-Walid, Umayyah dan Uqbah.",
+   "arabic": "اللَّهُمَّ عَلَيْكَ بِأَبِي جَهْلٍ، وَعَلَيْكَ بِعُتْبَةَ بْنِ رَبِيعَةَ، وَشَيْبَةَ بْنِ رَبِيعَةَ، وَالْوَلِيدِ بْنِ عُتْبَةَ، وَأُمَيَّةَ بْنِ خَلَفٍ، وَعُقْبَةَ بْنِ أَبِي مُعَيْطٍ. وَعَدَّ السَّابِعَ فَلَمْ يَحْفَظْهُ",
+   "translation": "Ya Allah, hukumlah Abu Jahal, Utbah bin Rabi'ah, Syaibah bin Rabi'ah, Al-Walid bin Utbah, Umayyah bin Khalaf dan Uqbah bin Abi Mu'ayt. Baginda menyebut yang ketujuh, tetapi perawi tidak mengingatinya.",
    "context": "Abdullah bin Mas'ud bersumpah dia melihat mereka dicampakkan ke dalam perigi buta selepas Perang Badar. Ustaz menyebut dua daripada mereka muncul semula dalam kisah Taif.",
    "narrator": "Abdullah bin Mas'ud RA",
-   "source": "Sahih Bukhari dan Sahih Muslim (hadis yang sama)",
+   "source": "Sahih al-Bukhari 240 (Kitab 4, Hadis 106); juga Sahih Muslim 1794a",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:240"
   },
   {
    "id": "h7",
@@ -273,13 +275,14 @@
    "kind": "hadith",
    "ref": "Hadis Aisyah: hari di Taif dan malaikat gunung",
    "t": 3494,
-   "arabic": null,
-   "translation": "Nabi SAW bercerita kepada Aisyah tentang hari yang paling berat. Setelah Baginda dilontar hingga tidak sedarkan diri, Jibril dan malaikat gunung menawarkan menghimpit dua gunung ke atas penduduk Taif. Nabi SAW menjawab, bahkan aku berharap Allah mengeluarkan daripada keturunan mereka orang yang menyembah Allah semata-mata tanpa menyekutukan-Nya.",
-   "context": "Ustaz menegaskan, jika Nabi SAW hanya berkata 'teruskan', Taif sudah tiada hari ini.",
+   "arabic": "لَقَدْ لَقِيتُ مِنْ قَوْمِكِ مَا لَقِيتُ، وَكَانَ أَشَدُّ مَا لَقِيتُ مِنْهُمْ يَوْمَ الْعَقَبَةِ … فَانْطَلَقْتُ وَأَنَا مَهْمُومٌ عَلَى وَجْهِي، فَلَمْ أَسْتَفِقْ إِلاَّ وَأَنَا بِقَرْنِ الثَّعَالِبِ … إِنْ شِئْتَ أَنْ أُطْبِقَ عَلَيْهِمِ الأَخْشَبَيْنِ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلاَبِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ لاَ يُشْرِكُ بِهِ شَيْئًا",
+   "translation": "Aisyah bertanya kepada Nabi SAW tentang hari yang lebih berat daripada Uhud. Baginda menceritakan hari Aqabah, apabila tawaran baginda ditolak lalu baginda pergi dalam kesedihan. Jibril dan malaikat gunung datang, dan malaikat gunung menawarkan menghimpit dua gunung ke atas mereka. Nabi SAW menjawab, bahkan aku berharap Allah mengeluarkan daripada keturunan mereka orang yang menyembah Allah semata-mata tanpa menyekutukan-Nya.",
+   "context": "Ustaz menegaskan, jika Nabi SAW hanya berkata 'teruskan', Taif sudah tiada hari ini. Ustaz turut menceritakan baginda dilontar hingga tidak sedarkan diri; itu tiada dalam hadis ini.",
    "narrator": "Aisyah RA",
-   "source": "Sahih Bukhari",
+   "source": "Sahih al-Bukhari 3231 (Kitab 59, Hadis 42)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3231"
   },
   {
    "id": "q43-31",

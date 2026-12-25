@@ -147,13 +147,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW merayu Abu Talib mengucap kalimah",
    "t": 1694,
-   "arabic": null,
+   "arabic": "أَىْ عَمِّ، قُلْ لاَ إِلَهَ إِلاَّ اللَّهُ. كَلِمَةً أُحَاجُّ لَكَ بِهَا عِنْدَ اللَّهِ",
    "translation": "Nabi SAW berkata: Wahai pakcikku, ucapkanlah satu kalimah La ilaha illallah, aku akan berhujah untukmu di sisi Allah dengannya.",
    "context": "Dalam Sahih Bukhari ada bab tentang kematian Abu Talib; Abu Jahal mengingatkannya tentang agama Abdul Muttalib.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Al-Musayyib RA",
+   "source": "Sahih al-Bukhari 3884 (Kitab 63, Hadis 109)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3884"
   },
   {
    "id": "h7",
@@ -173,13 +174,14 @@
    "kind": "hadith",
    "ref": "Sumpah Nabi SAW memohon ampun untuk Abu Talib",
    "t": 2037,
-   "arabic": null,
+   "arabic": "لأَسْتَغْفِرَنَّ لَكَ مَا لَمْ أُنْهَ عَنْهُ",
    "translation": "Nabi SAW berkata: Aku akan terus memohon ampun untukmu selagi aku tidak dilarang.",
    "context": "Diucapkan ketika Abu Talib wafat tanpa mengucap syahadah, sebelum turun At-Taubah 113.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Al-Musayyib RA",
+   "source": "Sahih al-Bukhari 3884 (Kitab 63, Hadis 109)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3884"
   },
   {
    "id": "q9-113",
@@ -221,13 +223,14 @@
    "kind": "hadith",
    "ref": "Soalan Al-Abbas tentang manfaat kepada Abu Talib",
    "t": 2496,
-   "arabic": null,
-   "translation": "Al-Abbas bertanya sama ada Nabi SAW memberi manfaat kepada Abu Talib yang dahulu mempertahankannya; baginda menjawab ya, dia berada di tingkat azab paling rendah, memakai kasut daripada api yang mendidihkan otaknya.",
-   "context": "Ustaz menyebut ia syafaat Nabi SAW dan sebuah hadis Muslim lain menggambarkan azab paling ringan.",
-   "narrator": "Al-Abbas bin Abdul Muttalib",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "arabic": "يَا رَسُولَ اللَّهِ هَلْ نَفَعْتَ أَبَا طَالِبٍ بِشَىْءٍ فَإِنَّهُ كَانَ يَحُوطُكَ وَيَغْضَبُ لَكَ قَالَ نَعَمْ هُوَ فِي ضَحْضَاحٍ مِنْ نَارٍ وَلَوْلاَ أَنَا لَكَانَ فِي الدَّرْكِ الأَسْفَلِ مِنَ النَّارِ",
+   "translation": "Al-Abbas bertanya sama ada Nabi SAW memberi manfaat kepada Abu Talib yang dahulu mempertahankannya. Baginda menjawab ya, dia berada di bahagian api yang cetek, dan kalau bukan kerana aku, dia berada di tingkat neraka yang paling bawah.",
+   "context": "Ustaz menyebut ia syafaat Nabi SAW. Dalam hadis lain, Sahih Muslim 212 daripada Ibn Abbas, Abu Talib ialah penghuni neraka yang paling ringan azabnya: dia memakai sepasang kasut yang mendidihkan otaknya.",
+   "narrator": "Al-Abbas bin Abdul Muttalib RA",
+   "source": "Sahih Muslim 209a (Kitab 1, Hadis 416)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:209a"
   },
   {
    "id": "h8",

@@ -177,15 +177,16 @@
   {
    "id": "h5",
    "kind": "hadith",
-   "ref": "Ummu Jamil mencari Nabi SAW dengan batu",
+   "ref": "Quraish mencaci Mudzammam, sedang baginda Muhammad",
    "t": 3219,
-   "arabic": null,
-   "translation": "Ummu Jamil datang membawa batu mencari 'Mudzammam', lalu Allah menghalang pandangannya daripada melihat Nabi SAW yang duduk di sisi Abu Bakar.",
-   "context": "Dalam hadis Sahih Bukhari; Nabi SAW berkata Quraish mencaci Mudzammam sedang baginda Muhammad.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "arabic": "أَلاَ تَعْجَبُونَ كَيْفَ يَصْرِفُ اللَّهُ عَنِّي شَتْمَ قُرَيْشٍ وَلَعْنَهُمْ يَشْتِمُونَ مُذَمَّمًا وَيَلْعَنُونَ مُذَمَّمًا وَأَنَا مُحَمَّدٌ",
+   "translation": "Tidakkah kamu hairan bagaimana Allah memalingkan daripadaku cacian dan laknat Quraish? Mereka mencaci Mudzammam dan melaknat Mudzammam, sedangkan aku Muhammad.",
+   "context": "Ustaz menceritakannya bersama kisah Ummu Jamil datang membawa batu mencari Nabi SAW, lalu Allah menghalang pandangannya daripada melihat baginda di sisi Abu Bakar. Kisah batu itu tiada dalam hadis Bukhari ini.",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 3533 (Kitab 61, Hadis 42)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3533"
   },
   {
    "id": "h6",
