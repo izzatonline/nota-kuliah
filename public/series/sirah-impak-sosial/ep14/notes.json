@@ -174,13 +174,14 @@
    "kind": "hadith",
    "ref": "Keutamaan membaca Surah Al-Kahf pada Jumaat",
    "t": 923,
-   "arabic": null,
-   "translation": "Sesiapa yang membaca Surah Al-Kahf, ia menjadi cahaya baginya antara dua Jumaat; dan menghafal sepuluh ayat pertamanya melindungi daripada fitnah.",
+   "arabic": "من قَرَأَ سُورَة الْكَهْف فِي يَوْم الْجُمُعَة أَضَاء لَهُ النُّور مَا بَيْنَ الْجُمْعَتَيْنِ … مَنْ حَفِظَ عَشْرَ آيَاتٍ مِنْ أَوَّلِ سُورَةِ الْكَهْفِ عُصِمَ مِنَ الدَّجَّالِ",
+   "translation": "Sesiapa yang membaca Surah Al-Kahf pada hari Jumaat, ia menjadi cahaya baginya antara dua Jumaat. Sesiapa yang menghafal sepuluh ayat pertamanya dilindungi daripada Dajjal.",
    "context": "Surah Al-Kahf disebut sebagai penawar kepada kebendaan.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Sa'id Al-Khudri RA; Abu Ad-Darda' RA",
+   "source": "Mishkat al-Masabih 2175 (Kitab 8, Hadis 65), daripada Al-Baihaqi; sepuluh ayat: Sahih Muslim 809a (Kitab 6, Hadis 311)",
+   "grade": "Hasan (Al-Albani). Sepuluh ayat: Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/mishkat:2175"
   },
   {
    "id": "q2-219",

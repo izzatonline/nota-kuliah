@@ -145,13 +145,14 @@
    "kind": "hadith",
    "ref": "Hajar Aswad turun dari syurga",
    "t": 1685,
-   "arabic": null,
+   "arabic": "نَزَلَ الْحَجَرُ الأَسْوَدُ مِنَ الْجَنَّةِ وَهُوَ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ فَسَوَّدَتْهُ خَطَايَا بَنِي آدَمَ",
    "translation": "Hajar Aswad turun dari syurga, lebih putih daripada susu, lalu menjadi hitam kerana dosa anak Adam.",
    "context": "Menerangkan asal dan warna Hajar Aswad.",
-   "narrator": "Ibn Abbas",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Abbas RA",
+   "source": "Jami' at-Tirmidhi 877 (Kitab 9, Hadis 70)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:877"
   },
   {
    "id": "h3",
@@ -186,13 +187,14 @@
    "kind": "hadith",
    "ref": "Kata Umar ketika mencium Hajar Aswad",
    "t": 1879,
-   "arabic": null,
+   "arabic": "إِنِّي أَعْلَمُ أَنَّكَ حَجَرٌ لاَ تَضُرُّ وَلاَ تَنْفَعُ، وَلَوْلاَ أَنِّي رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يُقَبِّلُكَ مَا قَبَّلْتُكَ",
    "translation": "Aku tahu engkau hanyalah batu yang tidak memberi mudarat dan manfaat; kalaulah tidak kerana aku melihat Nabi SAW menciummu, aku tidak akan menciummu.",
    "context": "Menunjukkan batu itu hanyalah batu dan mencium adalah mengikut sunnah.",
    "narrator": "Umar bin Al-Khattab",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 1597 (Kitab 25, Hadis 83)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:1597"
   },
   {
    "id": "h6",

@@ -142,13 +142,14 @@
    "kind": "hadith",
    "ref": "Memutuskan silaturahim",
    "t": 2896,
-   "arabic": null,
-   "translation": "Sesiapa yang memutuskan silaturahim, Allah akan memutuskannya daripada rahmat-Nya.",
+   "arabic": "إِنَّ الرَّحِمَ سُجْنَةٌ مِنَ الرَّحْمَنِ، فَقَالَ اللَّهُ مَنْ وَصَلَكِ وَصَلْتُهُ، وَمَنْ قَطَعَكِ قَطَعْتُهُ",
+   "translation": "Rahim (hubungan kekeluargaan) berasal daripada nama Ar-Rahman. Allah berfirman kepadanya: sesiapa yang menyambungmu, Aku menyambungnya, dan sesiapa yang memutuskanmu, Aku memutuskannya.",
    "context": "Disebut untuk menekankan agungnya menjaga silaturahim keluarga.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 5988 (Kitab 78, Hadis 19)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5988"
   },
   {
    "id": "q19-1",
@@ -177,26 +178,28 @@
    "kind": "hadith",
    "ref": "Ibu saudara sebelah ibu setaraf ibu",
    "t": 4668,
-   "arabic": null,
+   "arabic": "الْخَالَةُ بِمَنْزِلَةِ الأُمِّ",
    "translation": "Ibu saudara sebelah ibu kedudukannya setaraf dengan ibu.",
    "context": "Nabi SAW memilih Ja'far menjaga anak Hamzah kerana isterinya Asma' ialah adik-beradik ibu anak itu.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Al-Bara' bin Azib RA",
+   "source": "Sahih al-Bukhari 2699 (Kitab 53, Hadis 9)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:2699"
   },
   {
    "id": "h5",
    "kind": "hadith",
    "ref": "Ja'far dalam syurga dengan dua sayap",
    "t": 4998,
-   "arabic": null,
-   "translation": "Aku melihat Ja'far di dalam syurga, diberi dua sayap dan terbang bersama para malaikat.",
-   "context": "Nabi SAW memujuk Asma' selepas mengkhabarkan kesyahidan Ja'far.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "arabic": "رَأَيْتُ جَعْفَرًا يَطِيرُ فِي الْجَنَّةِ مَعَ الْمَلاَئِكَةِ",
+   "translation": "Aku melihat Ja'far terbang di dalam syurga bersama para malaikat.",
+   "context": "Nabi SAW memujuk Asma' selepas mengkhabarkan kesyahidan Ja'far. Ustaz turut menyebut Ja'far diberi dua sayap; butiran itu tiada dalam lafaz Tirmidhi ini.",
+   "narrator": "Abu Hurairah RA",
+   "source": "Jami' at-Tirmidhi 3763 (Kitab 49, Hadis 162)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:3763"
   }
  ],
  "books": [

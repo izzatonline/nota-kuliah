@@ -163,13 +163,14 @@
    "kind": "hadith",
    "ref": "Memakan harta anak yatim, antara dosa besar",
    "t": 2226,
-   "arabic": null,
+   "arabic": "اجْتَنِبُوا السَّبْعَ الْمُوبِقَاتِ. قَالُوا يَا رَسُولَ اللَّهِ، وَمَا هُنَّ قَالَ الشِّرْكُ بِاللَّهِ، وَالسِّحْرُ، وَقَتْلُ النَّفْسِ الَّتِي حَرَّمَ اللَّهُ إِلاَّ بِالْحَقِّ، وَأَكْلُ الرِّبَا، وَأَكْلُ مَالِ الْيَتِيمِ، وَالتَّوَلِّي يَوْمَ الزَّحْفِ، وَقَذْفُ الْمُحْصَنَاتِ الْمُؤْمِنَاتِ الْغَافِلاَتِ",
    "translation": "Nabi SAW menyebut tujuh dosa besar, salah satunya memakan harta anak yatim.",
    "context": "Ustaz menekankan keseriusan memakan harta anak yatim.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 2766 (Kitab 55, Hadis 29)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:2766"
   },
   {
    "id": "q4-10",
@@ -228,13 +229,14 @@
    "kind": "hadith",
    "ref": "Hak anak yatim dan wanita",
    "t": 2708,
-   "arabic": null,
-   "translation": "Aku telah sampaikan kepada kalian tentang hak anak-anak yatim dan wanita-wanita.",
+   "arabic": "اللَّهُمَّ إِنِّي أُحَرِّجُ حَقَّ الضَّعِيفَيْنِ الْيَتِيمِ وَالْمَرْأَةِ",
+   "translation": "Ya Allah, sesungguhnya aku memberi amaran keras tentang hak dua golongan yang lemah: anak yatim dan wanita.",
    "context": "Nabi SAW menegaskan hak golongan lemah, dan para sahabat berlumba menjaga anak yatim.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Hurairah RA",
+   "source": "Sunan Ibn Majah 3678 (Kitab 33, Hadis 22)",
+   "grade": "Hasan (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/ibnmajah:3678"
   },
   {
    "id": "q107-1",
