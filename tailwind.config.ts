@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import plugin from "tailwindcss/plugin";
 import animate from "tailwindcss-animate";
 import containerQueries from "@tailwindcss/container-queries";
 
@@ -86,5 +87,13 @@ export default {
   		}
   	}
   },
-  plugins: [animate, containerQueries],
+  plugins: [
+    // Tailwind leaves out its own `max-*` variants once a screen is written as `raw`, as `short` is above.
+    plugin(({ addVariant }) => {
+      addVariant("max-sm", "@media not all and (min-width: 640px)");
+      addVariant("max-lg", "@media not all and (min-width: 1024px)");
+    }),
+    animate,
+    containerQueries,
+  ],
 } satisfies Config;

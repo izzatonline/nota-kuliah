@@ -179,8 +179,8 @@ export function DoaPage() {
   return (
     <div className="min-h-dvh overflow-y-auto bg-background">
       <header className="sticky top-0 z-30 border-b bg-background/80 backdrop-blur">
-        <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4 sm:px-6">
-          <BrandLink />
+        <div className="mx-auto flex h-14 max-w-6xl items-center gap-1 px-4 sm:gap-2 sm:px-6">
+          <BrandLink className="shrink-0" />
           <div className="flex-1" />
           <SearchButton onClick={open} label={t('search.button')} />
           <SavedLink />
