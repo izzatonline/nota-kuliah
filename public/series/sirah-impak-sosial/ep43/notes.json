@@ -160,26 +160,28 @@
    "kind": "hadith",
    "ref": "Quraish mendustakan, Nabi berdiri di Hijr",
    "t": 1289,
-   "arabic": null,
+   "arabic": "لَمَّا كَذَّبَنِي قُرَيْشٌ قُمْتُ فِي الْحِجْرِ، فَجَلاَ اللَّهُ لِي بَيْتَ الْمَقْدِسِ، فَطَفِقْتُ أُخْبِرُهُمْ عَنْ آيَاتِهِ وَأَنَا أَنْظُرُ إِلَيْهِ",
    "translation": "Nabi SAW bersabda bahawa ketika Quraish mendustakannya, baginda berdiri di Hijr, lalu Allah memperlihatkan Baitul Maqdis dan baginda menerangkan ciri-cirinya sambil melihatnya.",
    "context": "Ustaz menyatakan hadis ini panjang dan beliau hanya mengambil bahagian ini.",
    "narrator": "Jabir bin Abdullah RA",
-   "source": "Sahih Bukhari dan Sahih Muslim",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 3886 (Kitab 63, Hadis 111)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3886"
   },
   {
    "id": "h6",
    "kind": "hadith",
    "ref": "Quraish bertanya tentang perjalanan malam di Hijr",
    "t": 1339,
-   "arabic": null,
+   "arabic": "رَأَيْتُنِي فِي الْحِجْرِ وَقُرَيْشٌ تَسْأَلُنِي عَنْ مَسْرَاىَ فَسَأَلَتْنِي عَنْ أَشْيَاءَ مِنْ بَيْتِ الْمَقْدِسِ لَمْ أُثْبِتْهَا. فَكُرِبْتُ كُرْبَةً مَا كُرِبْتُ مِثْلَهُ قَطُّ قَالَ فَرَفَعَهُ اللَّهُ لِي أَنْظُرُ إِلَيْهِ مَا يَسْأَلُونِي عَنْ شَىْءٍ إِلاَّ أَنْبَأْتُهُمْ بِهِ",
    "translation": "Nabi SAW menceritakan bahawa baginda berada di Hijr sementara Quraish bertanya tentang perjalanan malamnya, lalu mereka bertanya perkara yang baginda tidak ingat dengan tepat; baginda mengalami tekanan yang belum pernah dialami, kemudian Allah mengangkat dan memperlihatkan Baitul Maqdis kepadanya sehingga baginda dapat menjawab setiap soalan.",
    "context": "Ustaz mengaitkan tekanan ini dengan ketakutan baginda untuk menyampaikan kebenaran.",
    "narrator": "Abu Hurairah RA",
-   "source": "Sahih Muslim",
-   "grade": null,
-   "verified": false
+   "source": "Sahih Muslim 172 (Kitab 1, Hadis 335)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:172"
   },
   {
    "id": "h7",

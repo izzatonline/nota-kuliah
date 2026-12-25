@@ -253,13 +253,14 @@
    "kind": "hadith",
    "ref": "Hadis Al-Kawthar (Bukhari)",
    "t": 2658,
-   "arabic": null,
+   "arabic": "بَيْنَمَا أَنَا أَسِيرُ فِي الْجَنَّةِ إِذَا أَنَا بِنَهَرٍ حَافَتَاهُ قِبَابُ الدُّرِّ الْمُجَوَّفِ قُلْتُ مَا هَذَا يَا جِبْرِيلُ قَالَ هَذَا الْكَوْثَرُ الَّذِي أَعْطَاكَ رَبُّكَ. فَإِذَا طِينُهُ أَوْ طِيبُهُ مِسْكٌ أَذْفَرُ",
    "translation": "Ketika berjalan di syurga, Nabi SAW terserempak sebatang sungai yang kedua tebingnya berkubah mutiara berongga. Baginda bertanya Jibril dan dijawab, 'ini Al-Kawthar yang dikurniakan Tuhanmu kepadamu', dan tanahnya berbau kasturi.",
    "context": "Ada riwayat lain dalam Bukhari yang menyebut Baginda dinaikkan ke langit lalu sampai ke sungai itu.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Bukhari",
+   "narrator": "Anas bin Malik RA",
+   "source": "Sahih al-Bukhari 6581 (Kitab 81, Hadis 169)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:6581"
   },
   {
    "id": "q108-1",
@@ -301,13 +302,14 @@
    "kind": "hadith",
    "ref": "Hadis qudsi: apa yang disediakan untuk hamba yang salih",
    "t": 3050,
-   "arabic": "أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ وَلَا خَطَرَ عَلَى قَلْبِ بَشَرٍ",
+   "arabic": "أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لاَ عَيْنَ رَأَتْ، وَلاَ أُذُنَ سَمِعَتْ، وَلاَ خَطَرَ عَلَى قَلْبِ بَشَرٍ",
    "translation": "Aku telah sediakan untuk hamba-hamba-Ku yang salih apa yang tidak pernah dilihat mata, tidak pernah didengar telinga dan tidak pernah terlintas di hati manusia.",
    "context": "Ustaz menyebutnya gambaran holistik tentang syurga. Gambaran dalam Quran, seperti buah dan sungai, hanyalah yang kita boleh bayangkan.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sahih Bukhari dan Sahih Muslim",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 3244 (Kitab 59, Hadis 55)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3244"
   },
   {
    "id": "h15",

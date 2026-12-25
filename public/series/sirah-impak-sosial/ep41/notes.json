@@ -249,26 +249,28 @@
    "kind": "hadith",
    "ref": "Hadis pensyariatan solat (Mi'raj)",
    "t": 1812,
-   "arabic": null,
+   "arabic": "هِيَ خَمْسٌ وَهْىَ خَمْسُونَ، لاَ يُبَدَّلُ الْقَوْلُ لَدَىَّ",
    "translation": "Allah mewajibkan lima puluh solat sehari semalam, dikurangkan sehingga lima, tetapi pahalanya tetap lima puluh. 'Tidak berubah keputusan di sisi-Ku.'",
    "context": "Dibaca penuh oleh ustaz. Ada dua wording: satu menyebut dikurangkan separuh, satu lagi menyebut 50, 40, 30, 20, 10, kemudian 5.",
-   "narrator": "Disepakati Bukhari dan Muslim (muttafaq 'alaih)",
-   "source": "Sahih Bukhari dan Sahih Muslim",
+   "narrator": "Anas bin Malik RA",
+   "source": "Sahih al-Bukhari 349 (Kitab 8, Hadis 1)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:349"
   },
   {
    "id": "h-aisyah",
    "kind": "hadith",
    "ref": "Aisyah RA tentang melihat Allah",
    "t": 781,
-   "arabic": null,
+   "arabic": "مَنْ حَدَّثَكَ أَنَّ مُحَمَّدًا صلى الله عليه وسلم رَأَى رَبَّهُ فَقَدْ كَذَبَ",
    "translation": "Sesiapa yang memberitahumu bahawa Muhammad SAW telah melihat Tuhannya, sesungguhnya dia telah berdusta.",
    "context": "Ustaz menerangkan 'berdusta' di sini bermaksud tersalah dalam pemberitaan, bukan sengaja menipu.",
    "narrator": "Aisyah RA",
-   "source": "Sahih Bukhari dan Sahih Muslim",
+   "source": "Sahih al-Bukhari 4855 (Kitab 65, Hadis 376)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:4855"
   },
   {
    "id": "h-ibnabbas",
@@ -288,13 +290,14 @@
    "kind": "hadith",
    "ref": "Abu Dzar RA bertanya kepada Nabi SAW",
    "t": 1493,
-   "arabic": "نُورٌ أَنَّى أَرَاهُ",
+   "arabic": "نُورٌ أَنَّى أَرَاهُ",
    "translation": "Nabi menjawab: 'Dia cahaya, bagaimana mungkin aku melihat-Nya?' Dalam riwayat lain: 'Aku melihat cahaya.'",
    "context": "Satu-satunya riwayat yang ditanya terus kepada Nabi, tetapi maksudnya perlu dibincangkan ulama.",
    "narrator": "Abu Dzar al-Ghifari RA",
-   "source": "Sahih Muslim",
+   "source": "Sahih Muslim 178a (Kitab 1, Hadis 348); riwayat kedua 178b",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:178a"
   },
   {
    "id": "h-muaz",
@@ -314,13 +317,14 @@
    "kind": "hadith",
    "ref": "Hadis Jabir bin Abdillah RA",
    "t": 2430,
-   "arabic": "بَيْنَ الرَّجُلِ وَبَيْنَ الشِّرْكِ وَالْكُفْرِ تَرْكُ الصَّلَاةِ",
+   "arabic": "إِنَّ بَيْنَ الرَّجُلِ وَبَيْنَ الشِّرْكِ وَالْكُفْرِ تَرْكَ الصَّلاَةِ",
    "translation": "Yang memisahkan seseorang daripada syirik dan kufur ialah meninggalkan solat.",
    "context": "Ustaz menyebut pandangan Imam Ash-Shafi'i: meninggalkan kerana malas tanpa menafikan kefarduan tidak mengeluarkan seseorang daripada Islam.",
    "narrator": "Jabir bin Abdillah RA",
-   "source": "Sahih Muslim",
+   "source": "Sahih Muslim 82a (Kitab 1, Hadis 153)",
    "grade": "Sahih",
-   "verified": false
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:82a"
   },
   {
    "id": "h-ahd",
