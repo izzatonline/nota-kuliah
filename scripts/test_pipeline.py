@@ -100,6 +100,15 @@ class HelperTests(unittest.TestCase):
         self.assertEqual(pipeline.clean_title(raw), "Prolog: Kehidupan Nabi Muhammad SAW")
         self.assertEqual(pipeline.clean_title("Prolog"), "Prolog")
 
+    def test_strip_bismillah_only_from_the_first_verse_of_other_surahs(self):
+        bismillah = "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+        self.assertEqual(pipeline.strip_bismillah("112:1", bismillah + " قُلْ هُوَ ٱللَّهُ أَحَدٌ"), "قُلْ هُوَ ٱللَّهُ أَحَدٌ")
+        # the API spells it with a shadda before some surahs
+        self.assertEqual(pipeline.strip_bismillah("97:1", "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَنزَلْنَٰهُ"), "إِنَّآ أَنزَلْنَٰهُ")
+        self.assertEqual(pipeline.strip_bismillah("1:1", bismillah), bismillah)
+        self.assertEqual(pipeline.strip_bismillah("9:1", "بَرَآءَةٌ مِّنَ ٱللَّهِ"), "بَرَآءَةٌ مِّنَ ٱللَّهِ")
+        self.assertEqual(pipeline.strip_bismillah("27:30", "إِنَّهُۥ مِن سُلَيْمَٰنَ"), "إِنَّهُۥ مِن سُلَيْمَٰنَ")
+
     def test_extract_json_handles_fences_and_chatter(self):
         self.assertEqual(pipeline.extract_json('```json\n{"a": 1}\n```'), {"a": 1})
         self.assertEqual(pipeline.extract_json('Berikut notanya: {"a": 2} selesai'), {"a": 2})

@@ -158,7 +158,7 @@
    "kind": "quran",
    "ref": "Al-Ikhlaas 112:1",
    "t": 2743,
-   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+   "arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
    "translation": "Katakanlah (wahai Muhammad): \"(Tuhanku) ialah Allah Yang Maha Esa;",
    "context": "Allah itu Esa.",
    "source": "api.alquran.cloud: quran-uthmani + ms.basmeih (Abdullah Basmeih)",
