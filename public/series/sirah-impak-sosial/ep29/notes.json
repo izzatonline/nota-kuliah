@@ -122,13 +122,14 @@
    "kind": "hadith",
    "ref": "Uqbah mencekik Nabi SAW",
    "t": 1069,
-   "arabic": null,
+   "arabic": "بَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم يُصَلِّي بِفِنَاءِ الْكَعْبَةِ، إِذْ أَقْبَلَ عُقْبَةُ بْنُ أَبِي مُعَيْطٍ، فَأَخَذَ بِمَنْكِبِ رَسُولِ اللَّهِ صلى الله عليه وسلم وَلَوَى ثَوْبَهُ فِي عُنُقِهِ فَخَنَقَهُ خَنْقًا شَدِيدًا، فَأَقْبَلَ أَبُو بَكْرٍ فَأَخَذَ بِمَنْكِبِهِ، وَدَفَعَ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم وَقَالَ أَتَقْتُلُونَ رَجُلاً أَنْ يَقُولَ رَبِّيَ اللَّهُ وَقَدْ جَاءَكُمْ بِالْبَيِّنَاتِ مِنْ رَبِّكُمْ",
    "translation": "Nabi SAW sedang solat di sisi Kaabah apabila Uqbah bin Abi Mu'ait meletakkan kain di leher baginda dan mencekik; Abu Bakar datang menolak Uqbah dan berkata, adakah kamu membunuh seorang lelaki kerana dia berkata Tuhanku ialah Allah sedangkan telah datang bukti nyata daripada Tuhanmu.",
    "context": "Hadis dalam Sahih Bukhari daripada Urwah, ketika bertanya Abdullah bin Amr tentang perbuatan paling keras terhadap Nabi SAW.",
-   "narrator": "Abdullah bin Amr bin Al-As",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Amr bin Al-As RA",
+   "source": "Sahih al-Bukhari 4815 (Kitab 65, Hadis 337)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:4815"
   },
   {
    "id": "q40-28",
@@ -193,13 +194,14 @@
    "kind": "hadith",
    "ref": "Ibn Daghinah memuji Abu Bakar",
    "t": 3319,
-   "arabic": null,
+   "arabic": "إِنَّ مِثْلَكَ لاَ يَخْرُجُ وَلاَ يُخْرَجُ، فَإِنَّكَ تَكْسِبُ الْمَعْدُومَ، وَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
    "translation": "Engkau menyambung silaturahim, memuliakan tetamu, menolong orang miskin dan memikul beban mereka yang ditimpa musibah; orang seperti engkau tidak patut keluar.",
    "context": "Hadis Aisyah dalam Sahih Bukhari; ayat yang sama dengan yang disebut Khadijah kepada Nabi SAW.",
    "narrator": "Aisyah RA",
-   "source": "Sahih Bukhari",
-   "grade": null,
-   "verified": false
+   "source": "Sahih al-Bukhari 2297 (Kitab 39, Hadis 8)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:2297"
   },
   {
    "id": "h7",

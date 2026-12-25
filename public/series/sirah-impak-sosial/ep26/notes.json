@@ -346,15 +346,16 @@
   {
    "id": "h20",
    "kind": "hadith",
-   "ref": "Larangan merawat atau membunuh dengan api",
+   "ref": "Hanya Allah yang mengazab dengan api",
    "t": 4098,
-   "arabic": null,
-   "translation": "Dalam agama kita tidak dibenarkan merawat atau membunuh dengan api; ia hanya hak Allah.",
-   "context": "Dikaitkan dengan seksaan api terhadap Khabbab.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Bukhari",
-   "grade": null,
-   "verified": false
+   "arabic": "وَإِنَّ النَّارَ لاَ يُعَذِّبُ بِهَا إِلاَّ اللَّهُ",
+   "translation": "Sesungguhnya api, tiada yang mengazab dengannya melainkan Allah.",
+   "context": "Dikaitkan dengan seksaan api terhadap Khabbab. Ustaz turut menyebut larangan merawat dengan api; itu tiada dalam hadis ini. Dalam Sahih al-Bukhari 5681, Nabi SAW melarang umatnya daripada rawatan besi panas (kay).",
+   "narrator": "Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 3016 (Kitab 56, Hadis 225)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:3016"
   }
  ],
  "books": [

@@ -115,13 +115,14 @@
    "kind": "hadith",
    "ref": "Hadis Amr bin Abasah As-Sulami",
    "t": 325,
-   "arabic": null,
-   "translation": "Amr bin Abasah datang dari Yaman mencari Nabi SAW yang menyampaikan kenabian; Nabi SAW menyebut baginda diutus menyambung silaturahim, memecahkan berhala dan mentauhidkan Allah, dengan bersama orang merdeka dan hamba, lalu menyuruhnya pulang dan datang apabila baginda sudah berkuasa.",
+   "arabic": "مَا أَنْتَ قَالَ أَنَا نَبِيٌّ. فَقُلْتُ وَمَا نَبِيٌّ قَالَ أَرْسَلَنِي اللَّهُ. فَقُلْتُ وَبِأَىِّ شَىْءٍ أَرْسَلَكَ قَالَ أَرْسَلَنِي بِصِلَةِ الأَرْحَامِ وَكَسْرِ الأَوْثَانِ وَأَنْ يُوَحَّدَ اللَّهُ لاَ يُشْرَكُ بِهِ شَىْءٌ … فَمَنْ مَعَكَ عَلَى هَذَا قَالَ حُرٌّ وَعَبْدٌ … ارْجِعْ إِلَى أَهْلِكَ فَإِذَا سَمِعْتَ بِي قَدْ ظَهَرْتُ فَأْتِنِي",
+   "translation": "Amr bin Abasah datang ke Mekah mencari Nabi SAW. Baginda berkata bahawa baginda seorang nabi, diutus untuk menyambung silaturahim, memecahkan berhala dan mentauhidkan Allah, dan yang bersama baginda ialah seorang merdeka dan seorang hamba. Baginda menyuruhnya pulang kepada keluarganya dan datang apabila mendengar baginda sudah menang.",
    "context": "Menunjukkan dakwah tertutup berstrategi, bukan rahsia.",
-   "narrator": "Amr bin Abasah",
-   "source": "Sahih Muslim",
-   "grade": null,
-   "verified": false
+   "narrator": "Amr bin Abasah As-Sulami RA",
+   "source": "Sahih Muslim 832 (Kitab 6, Hadis 358)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:832"
   },
   {
    "id": "h1",
