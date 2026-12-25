@@ -154,13 +154,14 @@
    "kind": "hadith",
    "ref": "Seruan Nabi SAW di Bukit Safa",
    "t": 1345,
-   "arabic": null,
-   "translation": "Jika aku beritahu bahawa di belakang bukit ini ada tentera yang bersedia menyerang, adakah kamu bertindak? Mereka menjawab ya; lalu Nabi SAW berkata, aku pemberi peringatan tentang azab yang dahsyat dan menyeru agar menyelamatkan diri daripada api neraka.",
+   "arabic": "أَرَأَيْتُمْ إِنْ أَخْبَرْتُكُمْ أَنَّ خَيْلاً تَخْرُجُ مِنْ سَفْحِ هَذَا الْجَبَلِ أَكُنْتُمْ مُصَدِّقِيَّ. قَالُوا مَا جَرَّبْنَا عَلَيْكَ كَذِبًا. قَالَ فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَىْ عَذَابٍ شَدِيدٍ … يَا بَنِي هَاشِمٍ أَنْقِذُوا أَنْفُسَكُمْ مِنَ النَّارِ",
+   "translation": "Jika aku beritahu bahawa ada pasukan berkuda keluar dari kaki bukit ini, adakah kamu mempercayaiku? Mereka menjawab, kami tidak pernah mendapati engkau berdusta. Baginda bersabda: aku pemberi peringatan kepada kamu sebelum datang azab yang dahsyat. Dalam riwayat lain: selamatkanlah diri kamu daripada api neraka.",
    "context": "Ucapan Nabi SAW di Safa yang dipanggil 'Ya Sabahah'.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdullah bin Abbas RA; Abu Hurairah RA",
+   "source": "Sahih al-Bukhari 4971 (Kitab 65, Hadis 493); seruan menyelamatkan diri: Sahih Muslim 204a (Kitab 1, Hadis 407)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:4971"
   },
   {
    "id": "q78-2",

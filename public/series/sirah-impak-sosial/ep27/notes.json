@@ -194,13 +194,14 @@
    "kind": "hadith",
    "ref": "Nabi SAW menangis atas kematian Ibrahim",
    "t": 3091,
-   "arabic": null,
+   "arabic": "يَا ابْنَ عَوْفٍ إِنَّهَا رَحْمَةٌ … إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، وَلاَ نَقُولُ إِلاَّ مَا يَرْضَى رَبُّنَا",
    "translation": "Ini rahmat; mata menangis dan hati bersedih, tetapi kami tidak mengucapkan sesuatu kecuali yang diredai Tuhan kami.",
    "context": "Contoh meredai musibah dengan ucapan yang diredai Allah.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Anas bin Malik RA",
+   "source": "Sahih al-Bukhari 1303 (Kitab 23, Hadis 61)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:1303"
   },
   {
    "id": "h7",

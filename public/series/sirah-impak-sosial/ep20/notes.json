@@ -220,13 +220,14 @@
    "kind": "hadith",
    "ref": "Larangan menjadikan kubur sebagai tempat pujaan",
    "t": 1565,
-   "arabic": null,
-   "translation": "Jangan jadikan kuburku seperti kaum terdahulu menjadikan kubur nabi mereka tempat sembahan.",
+   "arabic": "أَلاَ وَإِنَّ مَنْ كَانَ قَبْلَكُمْ كَانُوا يَتَّخِذُونَ قُبُورَ أَنْبِيَائِهِمْ وَصَالِحِيهِمْ مَسَاجِدَ أَلاَ فَلاَ تَتَّخِذُوا الْقُبُورَ مَسَاجِدَ إِنِّي أَنْهَاكُمْ عَنْ ذَلِكَ",
+   "translation": "Ketahuilah, kaum sebelum kamu menjadikan kubur nabi-nabi dan orang soleh mereka sebagai tempat ibadah. Maka janganlah kamu menjadikan kubur sebagai tempat ibadah; aku melarang kamu daripada perbuatan itu.",
    "context": "Pesan Nabi SAW sebelum wafat sebagai amaran terhadap pengagungan individu.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Jundub bin Abdullah RA",
+   "source": "Sahih Muslim 532 (Kitab 5, Hadis 28)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/muslim:532"
   },
   {
    "id": "q74-5",

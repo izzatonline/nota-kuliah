@@ -154,13 +154,14 @@
    "kind": "hadith",
    "ref": "Bergaul dengan orang ramai lebih baik daripada menyendiri",
    "t": 751,
-   "arabic": null,
+   "arabic": "الْمُسْلِمَ إِذَا كَانَ يُخَالِطَ النَّاسَ وَيَصْبِرُ عَلَى أَذَاهُمْ خَيْرٌ مِنَ الْمُسْلِمِ الَّذِي لاَ يُخَالِطُ النَّاسَ وَلاَ يَصْبِرُ عَلَى أَذَاهُمْ",
    "translation": "Orang yang bergaul dengan masyarakat dan bersabar dengan gangguan mereka lebih baik daripada orang yang tidak bergaul.",
    "context": "Dalam Islam tiada konsep meninggalkan masyarakat dan hidup terputus.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Seorang sahabat Nabi SAW (nama tidak disebut)",
+   "source": "Jami' at-Tirmidhi 2507 (Kitab 37, Hadis 93)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:2507"
   },
   {
    "id": "q17-81",
@@ -269,26 +270,28 @@
    "kind": "hadith",
    "ref": "Hadis Qudsi tentang rahim",
    "t": 3366,
-   "arabic": null,
+   "arabic": "أَنَا اللَّهُ وَأَنَا الرَّحْمَنُ خَلَقْتُ الرَّحِمَ وَشَقَقْتُ لَهَا مِنَ اسْمِي فَمَنْ وَصَلَهَا وَصَلْتُهُ وَمَنْ قَطَعَهَا بَتَتُّهُ",
    "translation": "Allah berfirman bahawa Dia menciptakan rahim dan memberinya nama daripada nama-Nya; sesiapa yang menyambungnya, Allah akan menyambungnya, dan sesiapa yang memutuskannya, Allah akan memutuskannya.",
    "context": "Dikaitkan dengan kualiti Nabi SAW menyambung silaturahim.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abdurrahman bin Auf RA",
+   "source": "Jami' at-Tirmidhi 1907 (Kitab 27, Hadis 13)",
+   "grade": "Sahih (Darussalam)",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/tirmidhi:1907"
   },
   {
    "id": "h5",
    "kind": "hadith",
    "ref": "Menyambung silaturahim memanjangkan umur",
    "t": 3394,
-   "arabic": null,
+   "arabic": "مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ، وَيُنْسَأَ لَهُ فِي أَثَرِهِ، فَلْيَصِلْ رَحِمَهُ",
    "translation": "Sesiapa yang ingin dipanjangkan umur dan diluaskan rezekinya hendaklah menyambung silaturahim.",
    "context": "Ustaz mengaitkan dengan kajian 85 tahun tentang kebahagiaan dan buku Ikigai.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Anas bin Malik RA",
+   "source": "Sahih al-Bukhari 5986 (Kitab 78, Hadis 17)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5986"
   },
   {
    "id": "h2",
@@ -309,13 +312,14 @@
    "kind": "hadith",
    "ref": "Golongan Khawarij membaca tidak melepasi kerongkong",
    "t": 5038,
-   "arabic": null,
-   "translation": "Kamu akan merasa rendah solat dan bacaan Quran kamu berbanding mereka, tetapi bacaan mereka tidak melepasi kerongkong.",
+   "arabic": "يَخْرُجُ فِيكُمْ قَوْمٌ تَحْقِرُونَ صَلاَتَكُمْ مَعَ صَلاَتِهِمْ، وَصِيَامَكُمْ مَعَ صِيَامِهِمْ، وَعَمَلَكُمْ مَعَ عَمَلِهِمْ، وَيَقْرَءُونَ الْقُرْآنَ لاَ يُجَاوِزُ حَنَاجِرَهُمْ",
+   "translation": "Akan muncul dalam kalangan kamu satu kaum yang membuatkan kamu merasa rendah solat, puasa dan amal kamu berbanding mereka. Mereka membaca Quran, tetapi bacaan itu tidak melepasi kerongkong mereka.",
    "context": "Peringatan agar Quran sampai ke hati dan bukan sekadar bacaan.",
-   "narrator": "Tidak disebut dalam kuliah",
-   "source": "Sumber tidak disebut dalam kuliah",
-   "grade": null,
-   "verified": false
+   "narrator": "Abu Sa'id Al-Khudri RA",
+   "source": "Sahih al-Bukhari 5058 (Kitab 66, Hadis 83)",
+   "grade": "Sahih",
+   "verified": true,
+   "sourceUrl": "https://sunnah.com/bukhari:5058"
   }
  ],
  "books": [
