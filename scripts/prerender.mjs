@@ -241,7 +241,7 @@ for (const g of tokoh.groups)
 for (const s of all) {
   const { slug, series, episodes } = s
   const withNotes = episodes.filter((e) => e.hasNotes)
-  const label = (e) => (e.number ? `Ep ${e.number}` : 'Prolog')
+  const label = (e) => (e.number ? `Ep ${e.number}` : e.id.startsWith('prolog') ? 'Prolog' : 'Kuliah')
 
   page({
     path: `/${slug}`,

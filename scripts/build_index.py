@@ -3,8 +3,8 @@
 Usage: python3 scripts/build_index.py <slug> <playlist-url> [--title T] [--speaker S]
 
 Existing values are kept when re-run: the series description, and each episode's `notesAddedAt`.
-An episode is marked `hasQuiz` when its quiz.json exists, and `hasNotes` when public/series/<slug>/<id>/notes.json exists, where <id> is ep<number> or
-prolog-<video id> for episodes without a number.
+An episode is marked `hasQuiz` when its quiz.json exists, and `hasNotes` when public/series/<slug>/<id>/notes.json exists, where <id> is ep<number>,
+the surah name for a standalone surah lecture, or prolog-<video id> for other episodes without a number.
 """
 import argparse
 import json
@@ -12,9 +12,11 @@ import re
 import subprocess
 from pathlib import Path
 
+from pipeline import episode_id
+
 ROOT = Path(__file__).resolve().parent.parent
 DROP = re.compile(
-    r"^(Sirah Impak Sosial|Sirah Nabi Muhammad SAW|Sirah Nabi Muhammad SAW \(Kanak-kanak\)|Siri Sirah Kanak-kanak|"
+    r"^(Sirah Impak Sosial|Tadabbur Impak Sosial|Sirah Nabi Muhammad SAW|Sirah Nabi Muhammad SAW \(Kanak-kanak\)|Siri Sirah Kanak-kanak|"
     r"Sirah Kanak-kanak|\(?Kanak-kanak\)?|Ustaz Azlan Shah( NK)?|Azlan Shah NK|"
     r"Kisah Kehidupan Nabi Muhammad SAW|Season 2 Finale.*)$",
     re.I,
@@ -47,8 +49,8 @@ for line in out:
     number = int(m.group(1)) if m else None
     body = re.sub(r"\s*\(Kanak-kanak\)\s*$", "", m.group(2)) if m else title
     parts = [p.strip() for p in body.split("|") if p.strip() and not DROP.match(p.strip())]
-    clean = ": ".join(parts) if number is None or (len(parts) > 1 and number == 22) else parts[0] if parts else title
-    ep_id = f"ep{number}" if number else "prolog-" + vid
+    clean = ": ".join(parts) if number is None or (len(parts) > 1 and (number == 22 or parts[0].lower().startswith("surah "))) else parts[0] if parts else title
+    ep_id = episode_id(title, vid)
     has_notes = (base / ep_id / "notes.json").exists()
     has_quiz = (base / ep_id / "quiz.json").exists()
     entry = {

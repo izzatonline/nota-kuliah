@@ -100,6 +100,15 @@ class HelperTests(unittest.TestCase):
         self.assertEqual(pipeline.clean_title(raw), "Prolog: Kehidupan Nabi Muhammad SAW")
         self.assertEqual(pipeline.clean_title("Prolog"), "Prolog")
 
+    def test_surah_lectures_keep_their_subtitle_and_get_an_id_from_the_surah(self):
+        self.assertEqual(pipeline.clean_title("Ep 2: Surah Al-Hujurat | Sempadan Privasi & Maruah | Ustaz Azlan Shah NK"), "Surah Al-Hujurat: Sempadan Privasi & Maruah")
+        raw = "Surah Al-Balad: Pedoman Al-Quran Hadapi Krisis | Tadabbur Impak Sosial | Ustaz Azlan Shah NK"
+        self.assertEqual(pipeline.clean_title(raw), "Surah Al-Balad: Pedoman Al-Quran Hadapi Krisis")
+        self.assertEqual(pipeline.episode_id(raw, "MXICObpYdhg"), "al-balad")
+        self.assertEqual(pipeline.episode_id("Surah Al-Ma’un: Krisis Ibadah", "x"), "al-maun")
+        self.assertEqual(pipeline.episode_id("Ep 2: Surah Al-Hujurat | X", "x"), "ep2")
+        self.assertEqual(pipeline.episode_id("Prolog | Sirah", "abc"), "prolog-abc")
+
     def test_strip_bismillah_only_from_the_first_verse_of_other_surahs(self):
         bismillah = "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
         self.assertEqual(pipeline.strip_bismillah("112:1", bismillah + " قُلْ هُوَ ٱللَّهُ أَحَدٌ"), "قُلْ هُوَ ٱللَّهُ أَحَدٌ")
