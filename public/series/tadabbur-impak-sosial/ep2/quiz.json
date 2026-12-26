@@ -1,0 +1,205 @@
+{
+ "id": "ep2",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "q": "Siapakah yang ditegur dalam ayat keempat Surah Al-Hujurat?",
+   "options": [
+    "Orang yang lewat ke masjid",
+    "Orang yang memanggil Nabi SAW dari luar bilik",
+    "Orang yang enggan berhijrah",
+    "Orang yang mengurangkan timbangan"
+   ],
+   "answer": 1,
+   "explain": "Kebanyakan mereka disebut tidak menggunakan akal.",
+   "t": 459,
+   "source": "dalil:q49-4",
+   "level": 1
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "q": "Apakah tiga sempadan yang diterangkan oleh ustaz?",
+   "options": [
+    "Harta, kuasa dan pangkat",
+    "Makan, minum dan tidur",
+    "Ruang, masa dan maruah",
+    "Bangsa, bahasa dan negeri"
+   ],
+   "answer": 2,
+   "explain": "Ketiga-tiganya dikaitkan dengan ayat 4 dan 5.",
+   "t": 1461,
+   "source": "chapters:c9",
+   "level": 1
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "q": "Berapa kali seseorang meminta izin sebelum pulang jika tidak diberi izin?",
+   "options": [
+    "Sekali",
+    "Lima kali",
+    "Tujuh kali",
+    "Tiga kali"
+   ],
+   "answer": 3,
+   "explain": "Tuan rumah berhak untuk tidak menerima tetamu.",
+   "t": 2571,
+   "source": "dalil:h16",
+   "level": 1
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "q": "Apakah maksud qailulah?",
+   "options": [
+    "Rehat sebentar pada tengah hari",
+    "Solat pada waktu malam",
+    "Berjalan selepas Subuh",
+    "Puasa sunat"
+   ],
+   "answer": 0,
+   "explain": "Ia sebahagian daripada jadual harian Nabi SAW.",
+   "t": 682,
+   "source": "glossary:g4",
+   "level": 1
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "q": "Siapakah penyair yang membela maruah Nabi SAW?",
+   "options": [
+    "Al-Bara' bin Azib RA",
+    "Abu Ayyub Al-Ansari RA",
+    "Hassan bin Thabit RA",
+    "Hasan Al-Basri"
+   ],
+   "answer": 2,
+   "explain": "Beliau dipanggil ketika Bani Tamim mengajak bertanding syair.",
+   "t": 1304,
+   "source": "people:p4",
+   "level": 1
+  },
+  {
+   "id": "q6",
+   "type": "mcq",
+   "q": "Rakan meminta anda menghantar tangkap layar perbualan peribadi anda dengan orang lain. Apa yang patut dilakukan?",
+   "options": [
+    "Hantar kerana ia tentang anda juga",
+    "Minta izin orang itu dahulu",
+    "Hantar dan minta rakan padam kemudian",
+    "Muat naik supaya semua orang tahu"
+   ],
+   "answer": 1,
+   "explain": "Perbualan peribadi kekal peribadi melainkan ada izin atau keperluan mendesak.",
+   "t": 3172,
+   "source": "lessons:l10",
+   "level": 2
+  },
+  {
+   "id": "q7",
+   "type": "tf",
+   "q": "Menutup aib bermaksud kita perlu berdiam diri tentang jenayah.",
+   "answer": false,
+   "explain": "Salah. Kezaliman mesti dilaporkan melalui saluran undang-undang.",
+   "t": 3410,
+   "source": "lessons:l12",
+   "level": 1
+  },
+  {
+   "id": "q8",
+   "type": "tf",
+   "q": "Ayat keempat menyatakan bahawa semua ahli rombongan itu tidak berakal.",
+   "answer": false,
+   "explain": "Salah. Al-Quran menyebut \"kebanyakan mereka\".",
+   "t": 1842,
+   "source": "glossary:g3",
+   "level": 1
+  },
+  {
+   "id": "q9",
+   "type": "match",
+   "q": "Padankan situasi dengan sempadannya.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Masuk tanpa meminta izin"
+    },
+    {
+     "id": "b",
+     "text": "Mendesak jawapan tengah malam"
+    },
+    {
+     "id": "c",
+     "text": "Menyebarkan aib orang"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Masa"
+    },
+    {
+     "id": "2",
+     "text": "Maruah"
+    },
+    {
+     "id": "3",
+     "text": "Ruang"
+    }
+   ],
+   "answer": [
+    [
+     "a",
+     "3"
+    ],
+    [
+     "b",
+     "1"
+    ],
+    [
+     "c",
+     "2"
+    ]
+   ],
+   "explain": "Setiap sempadan perlu dihormati, di rumah dan di dunia digital.",
+   "t": 1461,
+   "source": "chapters:c9",
+   "level": 1
+  },
+  {
+   "id": "q10",
+   "type": "order",
+   "q": "Susun jadual harian Nabi SAW seperti yang diterangkan.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Bangun sebelum Subuh"
+    },
+    {
+     "id": "b",
+     "text": "Rehat tengah hari"
+    },
+    {
+     "id": "c",
+     "text": "Masa bersama keluarga selepas Asar"
+    },
+    {
+     "id": "d",
+     "text": "Urusan dari waktu duha"
+    }
+   ],
+   "answer": [
+    "a",
+    "d",
+    "b",
+    "c"
+   ],
+   "explain": "Harinya bermula awal dan tidurnya juga awal.",
+   "t": 634,
+   "source": "chapters:c5",
+   "level": 2
+  }
+ ]
+}

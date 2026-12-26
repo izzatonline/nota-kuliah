@@ -1,0 +1,137 @@
+{
+ "id": "ep2",
+ "questions": [
+  {
+   "id": "q1",
+   "q": "Who is corrected in the fourth verse of Surah Al-Hujurat?",
+   "options": [
+    "Those who were late to the mosque",
+    "Those who called the Prophet SAW from outside the rooms",
+    "Those who refused to migrate",
+    "Those who gave short measure"
+   ],
+   "explain": "Most of them are said not to use reason."
+  },
+  {
+   "id": "q2",
+   "q": "Which three boundaries does the ustaz explain?",
+   "options": [
+    "Wealth, power and rank",
+    "Eating, drinking and sleeping",
+    "Space, time and dignity",
+    "Race, language and state"
+   ],
+   "explain": "All three are linked to verses 4 and 5."
+  },
+  {
+   "id": "q3",
+   "q": "How many times does a person ask permission before leaving if it is not given?",
+   "options": [
+    "Once",
+    "Five times",
+    "Seven times",
+    "Three times"
+   ],
+   "explain": "The host has the right not to receive a guest."
+  },
+  {
+   "id": "q4",
+   "q": "What does qailulah mean?",
+   "options": [
+    "A short rest at midday",
+    "Prayer at night",
+    "Walking after Fajr",
+    "Voluntary fasting"
+   ],
+   "explain": "It was part of the Prophet's SAW daily schedule."
+  },
+  {
+   "id": "q5",
+   "q": "Which poet defended the Prophet's SAW honour?",
+   "options": [
+    "Al-Bara ibn Azib RA",
+    "Abu Ayyub al-Ansari RA",
+    "Hassan ibn Thabit RA",
+    "Hasan al-Basri"
+   ],
+   "explain": "He was called when Banu Tamim challenged them in poetry."
+  },
+  {
+   "id": "q6",
+   "q": "A friend asks you to send a screenshot of your private chat with someone else. What should you do?",
+   "options": [
+    "Send it because it is about you too",
+    "Ask that person's permission first",
+    "Send it and ask the friend to delete it later",
+    "Post it so everyone knows"
+   ],
+   "explain": "A private conversation stays private unless there is permission or a pressing need."
+  },
+  {
+   "id": "q7",
+   "q": "Covering faults means we should stay silent about crime.",
+   "explain": "False. Injustice must be reported through legal channels."
+  },
+  {
+   "id": "q8",
+   "q": "The fourth verse says that all of the delegation lacked reason.",
+   "explain": "False. The Quran says \"most of them\"."
+  },
+  {
+   "id": "q9",
+   "q": "Match each situation with its boundary.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Entering without permission"
+    },
+    {
+     "id": "b",
+     "text": "Pressing for a reply at midnight"
+    },
+    {
+     "id": "c",
+     "text": "Spreading someone's faults"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Time"
+    },
+    {
+     "id": "2",
+     "text": "Dignity"
+    },
+    {
+     "id": "3",
+     "text": "Space"
+    }
+   ],
+   "explain": "Each boundary must be respected, at home and in the digital world."
+  },
+  {
+   "id": "q10",
+   "q": "Put the Prophet's SAW daily schedule in order, as explained.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Waking before Fajr"
+    },
+    {
+     "id": "b",
+     "text": "Midday rest"
+    },
+    {
+     "id": "c",
+     "text": "Family time after Asr"
+    },
+    {
+     "id": "d",
+     "text": "Affairs from mid-morning"
+    }
+   ],
+   "explain": "His day began early and he slept early too."
+  }
+ ]
+}
