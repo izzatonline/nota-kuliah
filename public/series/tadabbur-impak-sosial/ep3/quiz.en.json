@@ -1,0 +1,145 @@
+{
+ "id": "ep3",
+ "questions": [
+  {
+   "id": "q1",
+   "q": "What does tabayyun mean?",
+   "options": [
+    "Spreading news at once",
+    "Seeking clarity about news",
+    "Forgetting old news",
+    "Writing news beautifully"
+   ],
+   "explain": "The word comes from the sixth verse of Surah Al-Hujurat."
+  },
+  {
+   "id": "q2",
+   "q": "Whom did the Prophet SAW send to verify the news about Banu al-Mustaliq?",
+   "options": [
+    "Safwan ibn al-Mu'attal RA",
+    "Ashajj Abd al-Qays RA",
+    "Khalid ibn al-Walid RA",
+    "Imam al-Bukhari"
+   ],
+   "explain": "He found that the people were still believers."
+  },
+  {
+   "id": "q3",
+   "q": "What sets naba' apart from khabar?",
+   "options": [
+    "Naba' is always false",
+    "Khabar is only written",
+    "Naba' is only about the weather",
+    "Naba' has an effect and calls for action"
+   ],
+   "explain": "Naba' is important news; khabar may have no effect."
+  },
+  {
+   "id": "q4",
+   "q": "Which of these is not one of the three emotions mentioned?",
+   "options": [
+    "Boredom",
+    "Anger",
+    "Anxiety and fear",
+    "Extreme awe or disgust"
+   ],
+   "explain": "Those three emotions push people to share before thinking."
+  },
+  {
+   "id": "q5",
+   "q": "Which companion was praised for hilm and anah?",
+   "options": [
+    "Al-Walid ibn Uqbah",
+    "Al-Harith",
+    "Ashajj Abd al-Qays RA",
+    "Khalid ibn al-Walid RA"
+   ],
+   "explain": "He got ready first and came calmly."
+  },
+  {
+   "id": "q6",
+   "q": "You receive bad news, without a source, about a group you dislike. What should you do?",
+   "options": [
+    "Share it with a question mark at the end",
+    "Check first and do not share if unsure",
+    "Share it with family only",
+    "Believe it because it fits what you assumed"
+   ],
+   "explain": "Bias makes us stop checking news we like."
+  },
+  {
+   "id": "q7",
+   "q": "True news must always be shared.",
+   "explain": "False. Ask first about its benefit and effect."
+  },
+  {
+   "id": "q8",
+   "q": "Jahalah can happen to a knowledgeable person when emotion rules the mind.",
+   "explain": "True. Abu Jahal is given as an example."
+  },
+  {
+   "id": "q9",
+   "q": "Match each term with its meaning.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Hilm"
+    },
+    {
+     "id": "b",
+     "text": "Anah"
+    },
+    {
+     "id": "c",
+     "text": "Fasiq"
+    },
+    {
+     "id": "d",
+     "text": "Haul"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "A full year"
+    },
+    {
+     "id": "2",
+     "text": "Leaves obedience"
+    },
+    {
+     "id": "3",
+     "text": "Forbearance"
+    },
+    {
+     "id": "4",
+     "text": "Calm, not rushing"
+    }
+   ],
+   "explain": "These terms are explained through the lecture."
+  },
+  {
+   "id": "q10",
+   "q": "Put the events of Banu al-Mustaliq in order.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Al-Walid returns with a wrong assumption"
+    },
+    {
+     "id": "b",
+     "text": "The news is found untrue"
+    },
+    {
+     "id": "c",
+     "text": "Khalid is sent to verify"
+    },
+    {
+     "id": "d",
+     "text": "They agree to pay zakat"
+    }
+   ],
+   "explain": "The sixth verse teaches that such news be checked first."
+  }
+ ]
+}
