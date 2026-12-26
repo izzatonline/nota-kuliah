@@ -1,0 +1,137 @@
+{
+ "id": "ad-dhuha",
+ "questions": [
+  {
+   "id": "q1",
+   "q": "What does fatrah mean?",
+   "options": [
+    "The bright morning",
+    "The period when revelation paused",
+    "The wage for tending sheep",
+    "Sufficiency in the soul"
+   ],
+   "explain": "Surah Ad-Dhuha came down after a period when revelation had paused."
+  },
+  {
+   "id": "q2",
+   "q": "What does Allah assure in the third verse of Surah Ad-Dhuha?",
+   "options": [
+    "The Prophet SAW will become a king",
+    "No more revelation will come",
+    "He has not left the Prophet SAW nor hated him",
+    "All trials will stop at once"
+   ],
+   "explain": "This assurance comforted the Prophet SAW when revelation paused."
+  },
+  {
+   "id": "q3",
+   "q": "According to the ustaz, what is the truest meaning of \"aghna\"?",
+   "options": [
+    "Overflowing wealth",
+    "High rank",
+    "Noble lineage",
+    "Sufficiency in the soul"
+   ],
+   "explain": "True wealth is richness of the soul."
+  },
+  {
+   "id": "q4",
+   "q": "What does this surah teach us to do when the heart is low?",
+   "options": [
+    "Remember Allah's past help",
+    "Compare ourselves with others",
+    "Withdraw from everyone",
+    "Wait for others to change"
+   ],
+   "explain": "Allah invited the Prophet SAW to look back at three past favours."
+  },
+  {
+   "id": "q5",
+   "q": "Which uncle cared for the Prophet SAW and lived in poverty?",
+   "options": [
+    "Abu Lahab",
+    "Abdul Muttalib",
+    "Abu Talib",
+    "Umar al-Khattab"
+   ],
+   "explain": "The Prophet SAW tended sheep to help Abu Talib's household."
+  },
+  {
+   "id": "q6",
+   "q": "Which example best fits \"make your Lord's favour known\" according to the ustaz?",
+   "options": [
+    "Post pictures of a new car",
+    "Bring news of hope to someone who is downcast",
+    "Place a new phone at the front of the row",
+    "Announce how much we gave"
+   ],
+   "explain": "What we make known is guidance and hope, not luxury."
+  },
+  {
+   "id": "q7",
+   "q": "A hard life is a sign that a person is hated by Allah.",
+   "explain": "False. Even the prophets were tested with hardship."
+  },
+  {
+   "id": "q8",
+   "q": "Verse 10 covers those who ask for help and those who ask questions.",
+   "explain": "True. Neither should be scolded."
+  },
+  {
+   "id": "q9",
+   "q": "Match each state of the Prophet SAW with Allah's favour.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Orphaned"
+    },
+    {
+     "id": "b",
+     "text": "Searching"
+    },
+    {
+     "id": "c",
+     "text": "In need"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Given enough"
+    },
+    {
+     "id": "2",
+     "text": "Sheltered"
+    },
+    {
+     "id": "3",
+     "text": "Guided"
+    }
+   ],
+   "explain": "The surah names three past favours."
+  },
+  {
+   "id": "q10",
+   "q": "Put these in the order of the surah.",
+   "items": [
+    {
+     "id": "a",
+     "text": "The assurance that Allah has not left the Prophet SAW"
+    },
+    {
+     "id": "b",
+     "text": "Three duties towards others"
+    },
+    {
+     "id": "c",
+     "text": "The oath by the morning and the night"
+    },
+    {
+     "id": "d",
+     "text": "Three past favours"
+    }
+   ],
+   "explain": "The surah moves from hope, to remembering favours, to action."
+  }
+ ]
+}
