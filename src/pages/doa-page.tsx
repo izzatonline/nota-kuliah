@@ -12,6 +12,7 @@ import { useSearch } from '@/components/search-palette'
 import { SavedLink } from '@/components/saved-link'
 import { SiteFooter } from '@/components/site-footer'
 import { ThemeToggle } from '@/components/theme'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt } from '@/lib/data'
 import { useT, type Lang } from '@/lib/i18n'
 import { cn } from '@/lib/utils'
@@ -48,7 +49,7 @@ function Status({ d }: { d: Dalil }) {
 
 function MentionRow({ m }: { m: DuaMention }) {
   const { t } = useT()
-  const ep = m.epNumber ? t('ep', { n: m.epNumber }) : t('sidebar.prolog')
+  const ep = episodeLabel(t, m.epNumber, m.epId)
   return (
     <li>
       <Link

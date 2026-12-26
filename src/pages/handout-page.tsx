@@ -4,6 +4,7 @@ import { ArrowLeft, Printer } from 'lucide-react'
 import qrcode from 'qrcode-generator'
 import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, loadNotes } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import { loadQuiz } from '@/lib/quiz'
@@ -78,7 +79,7 @@ export function HandoutPage() {
               <div className="min-w-0 space-y-1">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.14em]">Nota Kuliah · {t('handout.title')}</p>
                 <h1 className="text-2xl font-bold leading-tight">{notes.title}</h1>
-                <p>{notes.speaker} · {notes.series} · {notes.episode > 0 ? t('ep', { n: notes.episode }) : t('sidebar.prolog')}</p>
+                <p>{notes.speaker} · {notes.series} · {episodeLabel(t, notes.episode, epId)}</p>
                 <p className="break-all text-[11px]">{url}</p>
               </div>
               <Qr url={url} />

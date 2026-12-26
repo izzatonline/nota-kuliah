@@ -12,6 +12,7 @@ import { LanguageSwitch } from '@/components/language-switch'
 import { ThemeToggle } from '@/components/theme'
 import { QuizRunner } from '@/components/quiz/quiz-runner'
 import { CompactFooter } from '@/components/site-footer'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, loadIndex } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import { CHALLENGE_QUESTIONS, CHALLENGE_SECONDS, loadQuiz, loadSeriesPool, SERIES_QUESTIONS, toItems, type Item, type SeriesMode } from '@/lib/quiz'
@@ -91,7 +92,7 @@ export function QuizPage() {
                 <>
                   <BreadcrumbItem className="hidden min-w-0 gap-2 sm:inline-flex">
                     <Link to={epPath(slug, epId)} className="inline-flex min-w-0 items-center gap-2 hover:text-foreground">
-                      <Badge variant="secondary" className="shrink-0 font-mono">{episode.number ? t('ep', { n: episode.number }) : t('sidebar.prolog')}</Badge>
+                      <Badge variant="secondary" className="shrink-0 font-mono">{episodeLabel(t, episode.number, episode.id)}</Badge>
                     </Link>
                   </BreadcrumbItem>
                   <BreadcrumbSeparator className="hidden sm:block" />
@@ -129,7 +130,7 @@ export function QuizPage() {
                   <ModePicker
                     mode={mode}
                     onMode={setMode}
-                    episodes={quizEps.map((e) => ({ id: e.id, label: e.number ? t('ep', { n: e.number }) : t('sidebar.prolog') }))}
+                    episodes={quizEps.map((e) => ({ id: e.id, label: episodeLabel(t, e.number, e.id) }))}
                     from={from}
                     to={to}
                     onRange={(f, tt) => setRange([f, tt])}

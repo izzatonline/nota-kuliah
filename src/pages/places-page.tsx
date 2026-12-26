@@ -9,6 +9,7 @@ import { Skeleton } from '@/components/ui/skeleton'
 import { PageShell } from '@/components/page-shell'
 import { PlaceWhere } from '@/components/place-where'
 import type { Pin } from '@/components/places-map'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import { hasPin, loadPlaces, matchesPlace } from '@/lib/places'
@@ -21,7 +22,7 @@ const PlacesMap = lazy(() => import('@/components/places-map').then((m) => ({ de
 
 function MentionRow({ m }: { m: PlaceMention }) {
   const { t } = useT()
-  const ep = m.epNumber ? t('ep', { n: m.epNumber }) : t('sidebar.prolog')
+  const ep = episodeLabel(t, m.epNumber, m.epId)
   const at = m.place.t
   return (
     <li>

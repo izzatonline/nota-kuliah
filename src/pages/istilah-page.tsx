@@ -6,6 +6,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Skeleton } from '@/components/ui/skeleton'
 import { PageShell } from '@/components/page-shell'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import { loadIstilah, matchesTerm, otherMeanings, termLetter, termSort } from '@/lib/istilah'
@@ -15,7 +16,7 @@ import type { TermEntry, TermIndex, TermMention } from '@/lib/types'
 
 function Where({ m }: { m: TermMention }) {
   const { t } = useT()
-  const ep = m.epNumber ? t('ep', { n: m.epNumber }) : t('sidebar.prolog')
+  const ep = episodeLabel(t, m.epNumber, m.epId)
   return (
     <Link
       to={`${epPath(m.slug, m.epId)}?t=${m.t}`}

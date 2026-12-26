@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, 
 import * as Dialog from '@radix-ui/react-dialog'
 import { Check, ChevronLeft, ChevronRight, Milestone, X } from 'lucide-react'
 import { PanelLoading } from '@/components/loading'
+import { episodeLabel } from '@/lib/episode-label'
 import { getProgress } from '@/lib/progress'
 import { useT } from '@/lib/i18n'
 import { cn } from '@/lib/utils'
@@ -289,7 +290,7 @@ function Node({ item, up, phase, birth, slug, current, latest, onGo }: { item: I
   const { t } = useT()
   const { ep, x, year } = item
   const played = (getProgress(slug, ep.id)?.t ?? 0) > 5
-  const label = ep.number ? t('ep', { n: ep.number }) : t('sidebar.prolog')
+  const label = episodeLabel(t, ep.number, ep.id)
   const when = year != null ? [t('timeline.year', { y: year }), year > birth ? t('timeline.age', { n: year - birth }) : ''].filter(Boolean).join(' · ') : phase.id === 'latar' ? t('timeline.before') : ''
   return (
     <div style={hueStyle(phase.hue)}>

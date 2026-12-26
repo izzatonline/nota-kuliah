@@ -4,6 +4,7 @@ import { Command } from 'cmdk'
 import * as Dialog from '@radix-ui/react-dialog'
 import { BookOpen, Landmark, Languages, Lightbulb, Library, ListOrdered, ScrollText, Search, Users, type LucideIcon } from 'lucide-react'
 import { RowsSkeleton } from '@/components/loading'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, loadAllSeries } from '@/lib/data'
 import { useT, type Key } from '@/lib/i18n'
 import { KINDS, loadEntries, search, snippet, type Entry, type Kind } from '@/lib/search'
@@ -126,7 +127,7 @@ function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (o:
 function Result({ e, q, series, onSelect }: { e: Entry; q: string; series?: string; onSelect: () => void }) {
   const { t } = useT()
   const Icon = ICONS[e.kind]
-  const where = e.epNumber ? t('ep', { n: e.epNumber }) : t('sidebar.prolog')
+  const where = episodeLabel(t, e.epNumber, e.epId)
   const sub = e.kind === 'episode' ? '' : snippet(e, q)
   return (
     <Command.Item
