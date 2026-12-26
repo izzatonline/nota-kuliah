@@ -1,0 +1,200 @@
+{
+ "id": "at-takathur",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "q": "Apakah maksud at-takathur?",
+   "options": [
+    "Berziarah ke rumah jiran",
+    "Bermegah-megah siapa yang lebih banyak",
+    "Mengumpul ilmu yang yakin",
+    "Berdagang pada musim sejuk"
+   ],
+   "answer": 1,
+   "explain": "Bermegah-megah inilah yang melalaikan manusia.",
+   "t": 856,
+   "source": "glossary:g1",
+   "level": 1
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "q": "Siapakah yang membuka jalan dagang Quraisy ke Syam dan Yaman?",
+   "options": [
+    "Abu Talib",
+    "Abdul Muttalib",
+    "Hashim",
+    "Nabi Ismail AS"
+   ],
+   "answer": 2,
+   "explain": "Mekah berubah daripada miskin kepada kaya melalui perdagangan itu.",
+   "t": 386,
+   "source": "people:p1",
+   "level": 1
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "q": "Mengapakah perkataan \"ziarah\" digunakan untuk kubur?",
+   "options": [
+    "Kerana kubur dekat dengan rumah",
+    "Kerana hanya pelawat akan ditanya",
+    "Kerana Quraisy tinggal di kubur",
+    "Kerana kubur hanya persinggahan sementara"
+   ],
+   "answer": 3,
+   "explain": "Selepas barzakh, manusia akan dibangkitkan.",
+   "t": 1356,
+   "source": "glossary:g4",
+   "level": 1
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "q": "Contoh manakah menggambarkan haqqul yaqin?",
+   "options": [
+    "Tinggal dan mengalami sendiri sesebuah tempat",
+    "Mencari tempat itu di peta",
+    "Melihatnya dari tingkap kapal terbang",
+    "Mendengar ceritanya daripada kawan"
+   ],
+   "answer": 0,
+   "explain": "Haqqul yaqin ialah keyakinan melalui pengalaman.",
+   "t": 1628,
+   "source": "glossary:g8",
+   "level": 1
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "q": "Tentang apakah manusia akan ditanya menurut ayat terakhir?",
+   "options": [
+    "Jumlah kubur nenek moyang",
+    "Jalan dagang ke Yaman",
+    "Nikmat yang Allah berikan",
+    "Nama-nama unta"
+   ],
+   "answer": 2,
+   "explain": "Semua nikmat akan ditanya pada hari kiamat.",
+   "t": 1856,
+   "source": "dalil:q102-8",
+   "level": 1
+  },
+  {
+   "id": "q6",
+   "type": "mcq",
+   "q": "Rakan anda berasa rumahnya terlalu kecil. Nasihat manakah menepati kuliah ini?",
+   "options": [
+    "Bandingkan dengan rumah jutawan",
+    "Ingat orang yang tiada rumah, lalu bersyukur",
+    "Sembunyikan rumah daripada tetamu",
+    "Berhutang untuk rumah lebih besar"
+   ],
+   "answer": 1,
+   "explain": "Dalam urusan dunia, lihat orang yang lebih susah.",
+   "t": 2199,
+   "source": "lessons:l9",
+   "level": 2
+  },
+  {
+   "id": "q7",
+   "type": "tf",
+   "q": "Allah memberi ancaman kerana mahu menyelamatkan kita.",
+   "answer": true,
+   "explain": "Betul. Ia seperti ibu bapa yang melarang anak daripada bahaya.",
+   "t": 1798,
+   "source": "lessons:l7",
+   "level": 1
+  },
+  {
+   "id": "q8",
+   "type": "tf",
+   "q": "Media sosial menunjukkan gambaran penuh kehidupan orang lain.",
+   "answer": false,
+   "explain": "Salah. Kebanyakannya hanya detik yang terbaik.",
+   "t": 1197,
+   "source": "lessons:l3",
+   "level": 1
+  },
+  {
+   "id": "q9",
+   "type": "order",
+   "q": "Susun tahap keyakinan daripada yang awal kepada yang paling tinggi.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Ilmul yaqin: tahu"
+    },
+    {
+     "id": "b",
+     "text": "Haqqul yaqin: mengalami"
+    },
+    {
+     "id": "c",
+     "text": "'Ainul yaqin: melihat"
+    }
+   ],
+   "answer": [
+    "a",
+    "c",
+    "b"
+   ],
+   "explain": "Ustaz menerangkannya dengan contoh perjalanan ke Bintulu.",
+   "t": 1628,
+   "source": "glossary:g8",
+   "level": 2
+  },
+  {
+   "id": "q10",
+   "type": "match",
+   "q": "Padankan tokoh dengan peranannya dalam kuliah ini.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Hashim"
+    },
+    {
+     "id": "b",
+     "text": "Abdul Muttalib"
+    },
+    {
+     "id": "c",
+     "text": "Nabi Ismail AS"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Menemui semula zamzam"
+    },
+    {
+     "id": "2",
+     "text": "Berkahwin dengan wanita Jurhum"
+    },
+    {
+     "id": "3",
+     "text": "Membuka jalan dagang"
+    }
+   ],
+   "answer": [
+    [
+     "a",
+     "3"
+    ],
+    [
+     "b",
+     "1"
+    ],
+    [
+     "c",
+     "2"
+    ]
+   ],
+   "explain": "Ketiga-tiganya disebut dalam sejarah Mekah sebelum Islam.",
+   "t": 759,
+   "source": "people:p4",
+   "level": 1
+  }
+ ]
+}

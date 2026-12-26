@@ -1,0 +1,133 @@
+{
+ "id": "at-takathur",
+ "questions": [
+  {
+   "id": "q1",
+   "q": "What does at-takathur mean?",
+   "options": [
+    "Visiting neighbours",
+    "Competing over who has more",
+    "Gathering certain knowledge",
+    "Trading in winter"
+   ],
+   "explain": "This competing is what distracts people."
+  },
+  {
+   "id": "q2",
+   "q": "Who opened the Quraysh trade routes to Sham and Yemen?",
+   "options": [
+    "Abu Talib",
+    "Abdul Muttalib",
+    "Hashim",
+    "Prophet Ismail AS"
+   ],
+   "explain": "Makkah went from poor to rich through that trade."
+  },
+  {
+   "id": "q3",
+   "q": "Why is the word \"visit\" used for the grave?",
+   "options": [
+    "Because the grave is near home",
+    "Because only visitors will be asked",
+    "Because Quraysh lived at the graves",
+    "Because the grave is only a temporary stop"
+   ],
+   "explain": "After the barzakh, people will be raised."
+  },
+  {
+   "id": "q4",
+   "q": "Which example illustrates haqq al-yaqin?",
+   "options": [
+    "Living in a place and experiencing it",
+    "Looking for the place on a map",
+    "Seeing it from an aeroplane window",
+    "Hearing about it from a friend"
+   ],
+   "explain": "Haqq al-yaqin is certainty through experience."
+  },
+  {
+   "id": "q5",
+   "q": "What will people be asked about in the last verse?",
+   "options": [
+    "The number of ancestors' graves",
+    "The trade route to Yemen",
+    "The favours Allah gave",
+    "The names of camels"
+   ],
+   "explain": "Every favour will be asked about on the Day of Judgement."
+  },
+  {
+   "id": "q6",
+   "q": "Your friend feels their house is too small. Which advice fits this lecture?",
+   "options": [
+    "Compare it with a millionaire's house",
+    "Remember those with no home, and be grateful",
+    "Hide the house from guests",
+    "Borrow for a bigger house"
+   ],
+   "explain": "In worldly matters, look at those with less."
+  },
+  {
+   "id": "q7",
+   "q": "Allah gives warnings because He wants to save us.",
+   "explain": "True. It is like parents keeping a child from danger."
+  },
+  {
+   "id": "q8",
+   "q": "Social media shows the full picture of other people's lives.",
+   "explain": "False. It mostly shows only the best moments."
+  },
+  {
+   "id": "q9",
+   "q": "Put the levels of certainty in order, from first to highest.",
+   "items": [
+    {
+     "id": "a",
+     "text": "'Ilm al-yaqin: knowing"
+    },
+    {
+     "id": "b",
+     "text": "Haqq al-yaqin: living it"
+    },
+    {
+     "id": "c",
+     "text": "'Ayn al-yaqin: seeing"
+    }
+   ],
+   "explain": "The ustaz explains it with the example of travelling to Bintulu."
+  },
+  {
+   "id": "q10",
+   "q": "Match each person with their role in this lecture.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Hashim"
+    },
+    {
+     "id": "b",
+     "text": "Abdul Muttalib"
+    },
+    {
+     "id": "c",
+     "text": "Ismail AS"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Found Zamzam again"
+    },
+    {
+     "id": "2",
+     "text": "Married a woman of Jurhum"
+    },
+    {
+     "id": "3",
+     "text": "Opened the trade routes"
+    }
+   ],
+   "explain": "All three appear in the history of Makkah before Islam."
+  }
+ ]
+}
