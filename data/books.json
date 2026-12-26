@@ -986,6 +986,27 @@
    "ms": "Video sejarah Bangladesh oleh Dr. Yasir Qadhi",
    "en": null,
    "author": "Dr. Yasir Qadhi"
+  },
+  {
+   "key": "fi-zilal-al-quran",
+   "group": "tafsir",
+   "ms": "Fi Zilal Al-Quran",
+   "en": null,
+   "author": "Sayyid Qutb"
+  },
+  {
+   "key": "balad-novel",
+   "group": "buku",
+   "ms": "Balad: Kota Yang Mulia dan Pendakian Yang Curam",
+   "en": null,
+   "author": "Tan Sri Dr. Mohd Daud Bakar"
+  },
+  {
+   "key": "hind-rajab",
+   "group": "dokumentari",
+   "ms": "The Voice of Hind Rajab",
+   "en": null,
+   "author": null
   }
  ]
 }
