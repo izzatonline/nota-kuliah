@@ -2533,6 +2533,36 @@
    "group": "ulama",
    "ms": "Hasan Al-Basri",
    "en": "Hasan al-Basri"
+  },
+  {
+   "key": "juwairiyah-binti-al-harith",
+   "group": "keluarga",
+   "ms": "Juwairiyah binti Al-Harith RA",
+   "en": "Juwayriyah bint al-Harith"
+  },
+  {
+   "key": "al-walid-bin-uqbah",
+   "group": "lain",
+   "ms": "Al-Walid bin Uqbah",
+   "en": "Al-Walid ibn Uqbah"
+  },
+  {
+   "key": "al-harith-bin-abi-dirar",
+   "group": "lain",
+   "ms": "Al-Harith bin Abi Dirar",
+   "en": "Al-Harith ibn Abi Dirar"
+  },
+  {
+   "key": "safwan-bin-al-muattal",
+   "group": "sahabat",
+   "ms": "Safwan bin Al-Mu'attal RA",
+   "en": "Safwan ibn al-Mu'attal"
+  },
+  {
+   "key": "asyajj-abdul-qais",
+   "group": "sahabat",
+   "ms": "Asyajj Abdul Qais RA",
+   "en": "Ashajj Abd al-Qays"
   }
  ]
 }

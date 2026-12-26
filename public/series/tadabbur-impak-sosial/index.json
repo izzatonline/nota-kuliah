@@ -90,7 +90,9 @@
    "season": 1,
    "duration": 3581,
    "views": 49000,
-   "hasNotes": false
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:49:00",
+   "hasQuiz": true
   },
   {
    "id": "ep4",
