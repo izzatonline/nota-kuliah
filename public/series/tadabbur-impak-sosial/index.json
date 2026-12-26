@@ -42,7 +42,9 @@
    "season": 1,
    "duration": 3007,
    "views": 151000,
-   "hasNotes": false
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:26:46",
+   "hasQuiz": true
   },
   {
    "id": "at-takathur",
