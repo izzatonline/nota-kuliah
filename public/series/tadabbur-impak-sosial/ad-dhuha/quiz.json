@@ -1,0 +1,205 @@
+{
+ "id": "ad-dhuha",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "q": "Apakah yang dimaksudkan dengan fatrah?",
+   "options": [
+    "Waktu pagi yang cerah",
+    "Tempoh terputusnya wahyu",
+    "Upah menggembala kambing",
+    "Rasa cukup di dalam jiwa"
+   ],
+   "answer": 1,
+   "explain": "Surah Ad-Dhuha turun selepas tempoh wahyu terputus.",
+   "t": 549,
+   "source": "glossary:g1",
+   "level": 1
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "q": "Apakah jaminan Allah dalam ayat ketiga Surah Ad-Dhuha?",
+   "options": [
+    "Nabi SAW akan menjadi raja",
+    "Wahyu tidak akan turun lagi",
+    "Dia tidak meninggalkan dan tidak membenci Nabi SAW",
+    "Semua ujian akan berhenti serta-merta"
+   ],
+   "answer": 2,
+   "explain": "Jaminan ini menenangkan Nabi SAW ketika wahyu terputus.",
+   "t": 1361,
+   "source": "dalil:q93-3",
+   "level": 1
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "q": "Menurut ustaz, apakah maksud \"aghna\" yang paling sejati?",
+   "options": [
+    "Harta yang melimpah",
+    "Pangkat yang tinggi",
+    "Keturunan yang mulia",
+    "Rasa cukup di dalam jiwa"
+   ],
+   "answer": 3,
+   "explain": "Kekayaan sebenar ialah kaya jiwa.",
+   "t": 2269,
+   "source": "dalil:q93-8",
+   "level": 1
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "q": "Apakah yang diajar oleh surah ini ketika hati sedang jatuh?",
+   "options": [
+    "Mengingati pertolongan Allah yang lalu",
+    "Membandingkan diri dengan orang lain",
+    "Menyendiri daripada semua orang",
+    "Menunggu orang lain berubah"
+   ],
+   "answer": 0,
+   "explain": "Allah mengajak Nabi SAW melihat tiga nikmat yang telah lalu.",
+   "t": 2161,
+   "source": "lessons:l7",
+   "level": 1
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "q": "Siapakah bapa saudara yang menjaga Nabi SAW dan hidup dalam kemiskinan?",
+   "options": [
+    "Abu Lahab",
+    "Abdul Muttalib",
+    "Abu Talib",
+    "Umar Al-Khattab"
+   ],
+   "answer": 2,
+   "explain": "Nabi SAW menggembala kambing untuk membantu keluarga Abu Talib.",
+   "t": 2272,
+   "source": "people:p7",
+   "level": 1
+  },
+  {
+   "id": "q6",
+   "type": "mcq",
+   "q": "Contoh manakah paling menepati \"zahirkan nikmat Tuhanmu\" menurut ustaz?",
+   "options": [
+    "Memuat naik gambar kereta baharu",
+    "Membawa berita harapan kepada orang yang murung",
+    "Meletakkan telefon baharu di hadapan saf",
+    "Menyebut jumlah sedekah kita"
+   ],
+   "answer": 1,
+   "explain": "Yang dizahirkan ialah petunjuk dan harapan, bukan kemewahan.",
+   "t": 3422,
+   "source": "lessons:l13",
+   "level": 2
+  },
+  {
+   "id": "q7",
+   "type": "tf",
+   "q": "Hidup yang susah ialah tanda seseorang dibenci Allah.",
+   "answer": false,
+   "explain": "Salah. Para nabi pun diuji dengan kesusahan.",
+   "t": 1102,
+   "source": "lessons:l2",
+   "level": 1
+  },
+  {
+   "id": "q8",
+   "type": "tf",
+   "q": "Ayat ke-10 merangkumi orang yang meminta bantuan dan orang yang bertanya.",
+   "answer": true,
+   "explain": "Betul. Kedua-duanya tidak boleh diherdik.",
+   "t": 3073,
+   "source": "dalil:q93-10",
+   "level": 1
+  },
+  {
+   "id": "q9",
+   "type": "match",
+   "q": "Padankan keadaan Nabi SAW dengan nikmat Allah.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Yatim"
+    },
+    {
+     "id": "b",
+     "text": "Mencari"
+    },
+    {
+     "id": "c",
+     "text": "Memerlukan"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Dicukupkan"
+    },
+    {
+     "id": "2",
+     "text": "Dilindungi"
+    },
+    {
+     "id": "3",
+     "text": "Diberi petunjuk"
+    }
+   ],
+   "answer": [
+    [
+     "a",
+     "2"
+    ],
+    [
+     "b",
+     "3"
+    ],
+    [
+     "c",
+     "1"
+    ]
+   ],
+   "explain": "Surah ini menyebut tiga nikmat yang lalu.",
+   "t": 1988,
+   "source": "chapters:c11",
+   "level": 1
+  },
+  {
+   "id": "q10",
+   "type": "order",
+   "q": "Susun mengikut urutan dalam surah.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Jaminan Allah tidak meninggalkan Nabi SAW"
+    },
+    {
+     "id": "b",
+     "text": "Tiga tugas kepada orang lain"
+    },
+    {
+     "id": "c",
+     "text": "Sumpah dengan dhuha dan malam"
+    },
+    {
+     "id": "d",
+     "text": "Tiga nikmat yang lalu"
+    }
+   ],
+   "answer": [
+    "c",
+    "a",
+    "d",
+    "b"
+   ],
+   "explain": "Surah bergerak daripada harapan, kepada kenangan nikmat, kepada tindakan.",
+   "t": 1988,
+   "source": "chapters:c11",
+   "level": 2
+  }
+ ]
+}

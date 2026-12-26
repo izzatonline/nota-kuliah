@@ -9,6 +9,7 @@ import {
 import { Input } from '@/components/ui/input'
 import { Clamp } from '@/components/clamp'
 import { TimelineButton } from '@/components/sirah-timeline'
+import { episodeLabel } from '@/lib/episode-label'
 import { cn } from '@/lib/utils'
 import { epPath, fmt } from '@/lib/data'
 import { useT } from '@/lib/i18n'
@@ -32,7 +33,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
 
   const groups = useMemo(() => {
     const needle = q.trim().toLowerCase()
-    const match = (e: Episode) => (!quizOnly || e.hasQuiz) && (!needle || e.title.toLowerCase().includes(needle) || String(e.number ?? 'prolog').includes(needle))
+    const match = (e: Episode) => (!quizOnly || e.hasQuiz) && (!needle || e.title.toLowerCase().includes(needle) || String(e.number ?? episodeLabel(t, null, e.id).toLowerCase()).includes(needle))
     const bySeason = new Map<number, Episode[]>()
     for (const e of [...index.episodes].reverse().filter(match)) bySeason.set(e.season, [...(bySeason.get(e.season) ?? []), e])
     return [...bySeason.entries()].sort((a, b) => b[0] - a[0])
@@ -99,7 +100,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
               <SidebarMenu>
                 {eps.map((e) => {
                   const active = e.id === activeId
-                  const label = `${e.number ? t('ep', { n: e.number }) : t('sidebar.prolog')}: ${e.title}`
+                  const label = `${episodeLabel(t, e.number, e.id)}: ${e.title}`
                   return (
                     <SidebarMenuItem key={e.id}>
                       <SidebarMenuButton
@@ -119,7 +120,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
                             active ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground',
                           )}
                         >
-                          {e.number ?? 'P'}
+                          {e.number ?? episodeLabel(t, null, e.id)[0]}
                         </span>
                         <span className="min-w-0 flex-1 group-data-[collapsible=icon]:hidden">
                           <Clamp text={e.title} className={cn('line-clamp-2 whitespace-normal text-sm leading-snug', !e.hasNotes && !active && 'text-muted-foreground')} />

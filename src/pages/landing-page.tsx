@@ -15,6 +15,7 @@ import { SavedLink } from '@/components/saved-link'
 import { SearchButton } from '@/components/header-actions'
 import { useSearch } from '@/components/search-palette'
 import { TIMELINE_SERIES } from '@/config'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt, loadAllSeries, loadNotes } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import { getLast, getProgress } from '@/lib/progress'
@@ -32,7 +33,7 @@ function EpisodeCard({ item, badge }: { item: Item; badge?: string }) {
         <CardContent className="flex h-full flex-col gap-3 p-5">
           <div className="flex items-center justify-between gap-2">
             <span className="rounded-md bg-muted px-2 py-0.5 font-mono text-xs text-muted-foreground">
-              {ep.number ? t('ep', { n: ep.number }) : t('sidebar.prolog')}
+              {episodeLabel(t, ep.number, ep.id)}
             </span>
             {badge ? (
               <Badge>{badge}</Badge>
@@ -129,7 +130,7 @@ function ContinueCard({ all }: { all: SeriesIndex[] }) {
       <div className="min-w-0 flex-1">
         <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('resume.last')}</p>
         <p className="truncate text-sm font-semibold tracking-tight sm:text-base">
-          {ep.number ? t('ep', { n: ep.number }) : t('sidebar.prolog')}: {ep.title}
+          {episodeLabel(t, ep.number, ep.id)}: {ep.title}
         </p>
         {started && (
           <div className="mt-1.5 flex items-center gap-3 text-xs text-muted-foreground">

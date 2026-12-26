@@ -1,0 +1,133 @@
+{
+ "id": "ep1",
+ "questions": [
+  {
+   "id": "q1",
+   "q": "What does Al-Hujurat mean?",
+   "options": [
+    "The delegations",
+    "The private rooms",
+    "The voices",
+    "The victory"
+   ],
+   "explain": "The name comes from the fourth verse of the surah."
+  },
+  {
+   "id": "q2",
+   "q": "What does the first verse of Surah Al-Hujurat forbid?",
+   "options": [
+    "Entering a house without greeting",
+    "Talking while eating",
+    "Going ahead of Allah and His Messenger",
+    "Trading at night"
+   ],
+   "explain": "The ustaz calls it the adab of the mind."
+  },
+  {
+   "id": "q3",
+   "q": "Which loud-voiced companion feared his deeds were cancelled?",
+   "options": [
+    "Mu'adh ibn Jabal RA",
+    "Ali ibn Abi Talib RA",
+    "Urwah ibn Mas'ud RA",
+    "Thabit ibn Qays RA"
+   ],
+   "explain": "The Prophet SAW sent word that he was of the people of Paradise."
+  },
+  {
+   "id": "q4",
+   "q": "Who said he had never seen a king honoured as the Prophet SAW was?",
+   "options": [
+    "Urwah ibn Mas'ud",
+    "Suhayl ibn Amr",
+    "Imam Malik",
+    "Thabit ibn Qays"
+   ],
+   "explain": "He had met great kings as an envoy."
+  },
+  {
+   "id": "q5",
+   "q": "What is meant by fatwa shopping?",
+   "options": [
+    "Buying books of fatwas",
+    "Asking a mufti before doing business",
+    "Looking for an opinion that suits what one wants",
+    "Memorising scholars' fatwas"
+   ],
+   "explain": "The decision is made first, and evidence is sought afterwards."
+  },
+  {
+   "id": "q6",
+   "q": "You receive a poster with words attributed to the Prophet SAW and no source. What should you do?",
+   "options": [
+    "Share at once because it sounds good",
+    "Check that it is authentic before sharing",
+    "Change the name to Imam al-Ghazali",
+    "Add words to make it more appealing"
+   ],
+   "explain": "Attributing false words to the Prophet SAW carries a severe warning."
+  },
+  {
+   "id": "q7",
+   "q": "According to the ustaz, high certificates are enough to make a person educated.",
+   "explain": "False. The proof is adab and character."
+  },
+  {
+   "id": "q8",
+   "q": "A Madinan surah means one revealed after the hijrah.",
+   "explain": "True. It refers to the period, not the place."
+  },
+  {
+   "id": "q9",
+   "q": "Match each adab with its verse.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Adab of the mind"
+    },
+    {
+     "id": "b",
+     "text": "Adab of the tongue"
+    },
+    {
+     "id": "c",
+     "text": "Adab of the heart"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Verse 3"
+    },
+    {
+     "id": "2",
+     "text": "Verse 1"
+    },
+    {
+     "id": "3",
+     "text": "Verse 2"
+    }
+   ],
+   "explain": "The first three verses set out three kinds of adab with the Prophet SAW."
+  },
+  {
+   "id": "q10",
+   "q": "Put the steps of deciding in order, by the method of Mu'adh ibn Jabal RA.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Turn to the Quran"
+    },
+    {
+     "id": "b",
+     "text": "Form an opinion under both"
+    },
+    {
+     "id": "c",
+     "text": "Turn to the sunnah"
+    }
+   ],
+   "explain": "One's own opinion comes after the Quran and sunnah."
+  }
+ ]
+}

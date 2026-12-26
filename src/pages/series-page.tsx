@@ -26,6 +26,7 @@ import { ColumnResizer, DEFAULT_WIDTH } from '@/components/column-resizer'
 import { TIMELINE_SERIES } from '@/config'
 import { Toaster } from '@/components/ui/sonner'
 import { useMentionToasts, type Mention } from '@/components/mention-toasts'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt, loadIndex, loadNotes, startEpisode, youtubeUrl } from '@/lib/data'
 import { getLast, getProgress, markVisited, saveTime } from '@/lib/progress'
 import { QuizCta } from '@/components/quiz/quiz-cta'
@@ -99,7 +100,7 @@ export function SeriesPage() {
   }
   if (!episode) return <Navigate to={`/${slug}`} replace />
 
-  const epLabel = episode.number ? t('ep', { n: episode.number }) : t('sidebar.prolog')
+  const epLabel = episodeLabel(t, episode.number, episode.id)
 
   return (
     <SidebarProvider className="h-dvh min-h-0">
@@ -141,7 +142,7 @@ function NoNotes({ episode }: { episode: Episode }) {
     <div className="grid flex-1 place-items-center p-6">
       <Card className="max-w-md">
         <CardContent className="space-y-3 p-6 text-center">
-          <p className="text-sm text-muted-foreground">{episode.number ? t('episode', { n: episode.number }) : t('sidebar.prolog')}</p>
+          <p className="text-sm text-muted-foreground">{episode.number ? t('episode', { n: episode.number }) : episodeLabel(t, null, episode.id)}</p>
           <p className="text-lg font-semibold leading-snug">{episode.title}</p>
           <p className="text-sm text-muted-foreground">{t('noNotes.title')}</p>
           <Button asChild>
@@ -157,7 +158,7 @@ function NoNotes({ episode }: { episode: Episode }) {
 
 function Lecture({ slug, episode, series }: { slug: string; episode: Episode; series: string }) {
   const { t, lang } = useT()
-  const epLabel = episode.number ? t('ep', { n: episode.number }) : t('sidebar.prolog')
+  const epLabel = episodeLabel(t, episode.number, episode.id)
   const [notes, setNotes] = useState<Notes | null>(null)
   const [error, setError] = useState('')
   const [tab, setTab] = useState<TabKey>('topik')

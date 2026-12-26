@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { Skeleton } from '@/components/ui/skeleton'
 import { PageShell } from '@/components/page-shell'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt, loadNotes } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import { toggleSaved, useSaved, type SavedItem, type SavedKind } from '@/lib/saved'
@@ -56,7 +57,7 @@ export function SavedPage() {
   const rows = saved.flatMap((s): Row[] => {
     const n = notes?.get(`${s.slug}/${s.epId}`)
     const f = n ? find(n, s) : undefined
-    const ep = n ? `${n.series} · ${n.episode > 0 ? t('ep', { n: n.episode }) : t('sidebar.prolog')}` : ''
+    const ep = n ? `${n.series} · ${episodeLabel(t, n.episode, s.epId)}` : ''
     return [f ? { saved: s, ...f, epLabel: ep } : { saved: s, title: '', line: '', t: 0, epLabel: '' }]
   })
   const loading = saved.length > 0 && !notes

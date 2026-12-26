@@ -98,12 +98,22 @@ def clean_title(title):
     """
     m = re.match(r"^Ep\s*(\d+)\s*[:|]?\s*(.*)$", title)
     body = re.sub(r"\s*\(Kanak-kanak\)\s*$", "", m.group(2) if m else title)
-    drop = re.compile(r"^(Sirah Impak Sosial|Sirah Nabi Muhammad SAW( \(Kanak-kanak\))?|Sirah Kanak-kanak|Siri Sirah Kanak-kanak|"
+    drop = re.compile(r"^(Sirah Impak Sosial|Tadabbur Impak Sosial|Sirah Nabi Muhammad SAW( \(Kanak-kanak\))?|Sirah Kanak-kanak|Siri Sirah Kanak-kanak|"
                       r"Ustaz Azlan Shah( NK)?|Azlan Shah NK|Kisah Kehidupan Nabi Muhammad SAW|Season 2 Finale.*)$", re.I)
     parts = [p.strip() for p in body.split("|") if p.strip() and not drop.match(p.strip())]
     if not parts:
         return title
-    return parts[0] if m else ": ".join(parts)
+    # a surah alone is not a title when a run of lectures shares it ("Surah Al-Hujurat | Sempadan Privasi")
+    return ": ".join(parts) if not m or parts[0].lower().startswith("surah ") else parts[0]
+
+
+def episode_id(title, vid):
+    """`ep41` for a numbered title, `al-balad` for a standalone "Surah Al-Balad: ...", else `prolog-<video id>`."""
+    m = re.match(r"^Ep\s*(\d+)", title)
+    if m:
+        return f"ep{int(m.group(1))}"
+    m = re.match(r"^Surah\s+([^\s:|]+)", title, re.I)
+    return re.sub(r"[^a-z-]", "", m.group(1).lower()) if m else f"prolog-{vid}"
 
 
 def resolve_workdir(target):
@@ -142,8 +152,7 @@ def stage_fetch(target, args):
         info = json.loads(run(["yt-dlp", "--no-playlist", "--dump-single-json", f"https://www.youtube.com/watch?v={vid}"],
                               capture_output=True, text=True).stdout)
         m = re.match(r"^Ep\s*(\d+)", info["title"])
-        ep = f"ep{int(m.group(1))}" if m else f"prolog-{vid}"
-        workdir = PRIVATE / (args.id or ep)
+        workdir = PRIVATE / (args.id or episode_id(info["title"], vid))
         workdir.mkdir(parents=True, exist_ok=True)
         meta = {
             "id": workdir.name,
@@ -693,7 +702,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("stage", choices=["run", "fetch", "transcribe", "draft", "build", "check", "model"])
     p.add_argument("target", nargs="?", help="YouTube URL or video id, or an existing episode id such as ep41")
-    p.add_argument("--id", help="episode id to use for a new video (default: ep<number> from the title)")
+    p.add_argument("--id", help="episode id to use for a new video (default: ep<number>, or the surah name, from the title)")
     p.add_argument("--lang", default="ms", help="Whisper language (default: ms)")
     p.add_argument("--model", help="Claude model alias for the notes step (default: the CLI's default)")
     p.add_argument("--speaker", default="Ustaz Azlan Shah NK")

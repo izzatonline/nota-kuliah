@@ -1,0 +1,133 @@
+{
+ "id": "al-maun",
+ "questions": [
+  {
+   "id": "q1",
+   "q": "What is the first sign of one who denies the religion in this surah?",
+   "options": [
+    "Never studying",
+    "Pushing the orphan away roughly",
+    "Not knowing Arabic",
+    "Living in poverty"
+   ],
+   "explain": "How one treats the weak is mentioned before prayer."
+  },
+  {
+   "id": "q2",
+   "q": "What does the third verse rebuke?",
+   "options": [
+    "Eating too much",
+    "Forgetting the prayer before eating",
+    "Not encouraging the feeding of the poor",
+    "Wasting food at feasts"
+   ],
+   "explain": "The rebuke is not only for not giving but for not encouraging others."
+  },
+  {
+   "id": "q3",
+   "q": "What does al-ma'un mean?",
+   "options": [
+    "Spoils of war",
+    "Wages for guarding the Kaaba",
+    "Voluntary prayer",
+    "Small help and everyday items people lend"
+   ],
+   "explain": "For example, lending salt to a neighbour."
+  },
+  {
+   "id": "q4",
+   "q": "What does riya mean?",
+   "options": [
+    "Worshipping to be seen and praised",
+    "Forgetting the number of units",
+    "Not attending the mosque",
+    "Praying in a low voice"
+   ],
+   "explain": "Riya comes from a word meaning to see."
+  },
+  {
+   "id": "q5",
+   "q": "Why does the Hijr lie outside the Kaaba building?",
+   "options": [
+    "Makkah ran out of stone",
+    "It was built in Imam Malik's time",
+    "Quraysh ran short of clean funds",
+    "It was a store for idols"
+   ],
+   "explain": "Quraysh refused tainted money, so they rebuilt the Kaaba smaller."
+  },
+  {
+   "id": "q6",
+   "q": "Who prayed for his deed to be accepted after building the Kaaba?",
+   "options": [
+    "Abu Sufyan",
+    "Prophet Ibrahim AS",
+    "Abraha",
+    "Anas ibn Malik RA"
+   ],
+   "explain": "He worried it might not be accepted even while obeying Allah's command."
+  },
+  {
+   "id": "q7",
+   "q": "Which of these is closest to the warning of this surah?",
+   "options": [
+    "Praying at home because of illness",
+    "Learning to pray from a video",
+    "Inviting a neighbour to the mosque",
+    "Recording prayer to chase views"
+   ],
+   "explain": "Worship becomes dangerous when its focus is what people see."
+  },
+  {
+   "id": "q8",
+   "q": "We only need to stand up for the weak who are Muslim.",
+   "explain": "False. The ustaz stresses standing up for all who are weak."
+  },
+  {
+   "id": "q9",
+   "q": "Even after praying we seek forgiveness, out of concern for what it lacked.",
+   "explain": "True. It keeps us from being proud of our worship."
+  },
+  {
+   "id": "q10",
+   "q": "Match each word with its meaning.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Yadu'u"
+    },
+    {
+     "id": "b",
+     "text": "Sahun"
+    },
+    {
+     "id": "c",
+     "text": "Nawafil"
+    },
+    {
+     "id": "d",
+     "text": "Darun Nadwah"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Voluntary prayers"
+    },
+    {
+     "id": "2",
+     "text": "The Quraysh meeting place"
+    },
+    {
+     "id": "3",
+     "text": "Heedless of prayer"
+    },
+    {
+     "id": "4",
+     "text": "To push away roughly"
+    }
+   ],
+   "explain": "These words help in understanding the surah and its Makkan setting."
+  }
+ ]
+}

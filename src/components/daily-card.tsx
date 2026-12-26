@@ -5,6 +5,7 @@ import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
 import { ItemShare } from '@/components/item-share'
 import { SaveButton } from '@/components/save-button'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt } from '@/lib/data'
 import { useT, type Lang } from '@/lib/i18n'
 
@@ -49,7 +50,7 @@ export function DailyCard() {
   }, [lang])
   if (!item) return null
   const tab = item.kind === 'dua' ? 'dalil' : 'pengajaran'
-  const ep = item.epNumber ? t('ep', { n: item.epNumber }) : t('sidebar.prolog')
+  const ep = episodeLabel(t, item.epNumber, item.epId)
   return (
     <section className="mx-auto max-w-6xl px-4 pt-12 sm:px-6" aria-labelledby="daily">
       <Card className="bg-gold-soft/60">

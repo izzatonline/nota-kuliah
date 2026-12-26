@@ -1,0 +1,133 @@
+{
+ "id": "al-balad",
+ "questions": [
+  {
+   "id": "q1",
+   "q": "What is the main theme of Surah Al-Balad according to the ustaz?",
+   "options": [
+    "Saving up wealth before a crisis",
+    "Choosing the hard path in a crisis",
+    "Migrating to another land",
+    "Waiting for the crisis to pass"
+   ],
+   "explain": "The surah calls us to take the steep climb: helping others even when we are struggling."
+  },
+  {
+   "id": "q2",
+   "q": "What does al-'aqabah mean?",
+   "options": [
+    "Piled-up wealth",
+    "Sacred land",
+    "The steep climb",
+    "The people of the left"
+   ],
+   "explain": "Al-'aqabah is the hard path or the steep climb."
+  },
+  {
+   "id": "q3",
+   "q": "What does the fourth verse of this surah state?",
+   "options": [
+    "Humans are created from light",
+    "Humans will not be tested",
+    "All humans are rich",
+    "Humans are created in hardship"
+   ],
+   "explain": "Every human goes through outward and inward hardship."
+  },
+  {
+   "id": "q4",
+   "q": "Which companion is mentioned as freeing many slaves for the sake of Allah?",
+   "options": [
+    "Abu Bakr as-Siddiq RA",
+    "Uthman ibn Affan RA",
+    "Jabir ibn Abdullah RA",
+    "Abu Quhafah"
+   ],
+   "explain": "Quraysh accused him of an agenda, but he sought only the pleasure of Allah."
+  },
+  {
+   "id": "q5",
+   "q": "What is special about the feeding mentioned in verse 14?",
+   "options": [
+    "It is done at a feast",
+    "It is only for wealthy guests",
+    "It is done on a day of hunger",
+    "It uses other people's wealth"
+   ],
+   "explain": "We give what is ours when we are short ourselves."
+  },
+  {
+   "id": "q6",
+   "q": "By the idea of maqrabah, where do we start looking for orphans to help?",
+   "options": [
+    "The most distant country",
+    "Our own family and neighbours",
+    "Social media",
+    "Ramadan events only"
+   ],
+   "explain": "Maqrabah means closeness."
+  },
+  {
+   "id": "q7",
+   "q": "Those who live only for this world will not feel hardship.",
+   "explain": "False. Everyone goes through hardship; what differs is its purpose."
+  },
+  {
+   "id": "q8",
+   "q": "In hard times, giving should continue while waste is cut out.",
+   "explain": "True. Giving is proof of faith."
+  },
+  {
+   "id": "q9",
+   "q": "Match each term with its meaning.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Kabad"
+    },
+    {
+     "id": "b",
+     "text": "Najdain"
+    },
+    {
+     "id": "c",
+     "text": "Marhamah"
+    },
+    {
+     "id": "d",
+     "text": "Lubada"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Two paths, good and evil"
+    },
+    {
+     "id": "2",
+     "text": "Outward and inward hardship"
+    },
+    {
+     "id": "3",
+     "text": "Piled-up wealth"
+    },
+    {
+     "id": "4",
+     "text": "Compassion"
+    }
+   ],
+   "explain": "All these terms come up in the explanation of Surah Al-Balad."
+  },
+  {
+   "id": "q10",
+   "q": "Your neighbour is weighed down by debt and depression. Which action best fits the message of this surah?",
+   "options": [
+    "Wait until they ask",
+    "Tell others about their problem",
+    "Blame them for being in debt",
+    "Reach out and help them out of that burden"
+   ],
+   "explain": "Freeing those in bondage includes the bondage of debt and grief."
+  }
+ ]
+}

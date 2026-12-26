@@ -1,0 +1,217 @@
+{
+ "id": "ep4",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "q": "Apakah perintah pertama dalam ayat kesembilan apabila dua golongan beriman bertelagah?",
+   "options": [
+    "Berpihak kepada yang lebih kuat",
+    "Damaikan antara keduanya",
+    "Jauhkan diri daripada keduanya",
+    "Tunggu sehingga reda sendiri"
+   ],
+   "answer": 1,
+   "explain": "Selepas itu barulah yang melampaui batas dihentikan.",
+   "t": 1153,
+   "source": "dalil:q49-9",
+   "level": 1
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "q": "Apakah yang ditunjukkan oleh huruf \"fa\" dalam \"fa aslihu\"?",
+   "options": [
+    "Keraguan",
+    "Pengecualian",
+    "Kesegeraan",
+    "Pertanyaan"
+   ],
+   "answer": 2,
+   "explain": "Pertelingkahan lebih mudah didamaikan jika ditangani awal.",
+   "t": 1956,
+   "source": "glossary:g1",
+   "level": 1
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "q": "Apakah maksud Al-Haliqah?",
+   "options": [
+    "Penyembuh",
+    "Pendamai",
+    "Penjaga",
+    "Pencukur"
+   ],
+   "answer": 3,
+   "explain": "Rosaknya hubungan sesama manusia menghakis agama.",
+   "t": 49,
+   "source": "glossary:g5",
+   "level": 1
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "q": "Berapa lamakah had memulaukan saudara seagama?",
+   "options": [
+    "Tiga malam",
+    "Sehari",
+    "Tujuh malam",
+    "Sebulan"
+   ],
+   "answer": 0,
+   "explain": "Yang terbaik ialah yang memulakan salam.",
+   "t": 3192,
+   "source": "dalil:h16",
+   "level": 1
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "q": "Siapakah duta pertama Nabi SAW ke Madinah?",
+   "options": [
+    "Abu Musa Al-Asy'ari RA",
+    "Anas bin Malik RA",
+    "Mus'ab bin Umair RA",
+    "Abdullah bin Jud'an"
+   ],
+   "answer": 2,
+   "explain": "Beliau menyediakan Madinah sebelum hijrah Nabi SAW.",
+   "t": 1435,
+   "source": "people:p3",
+   "level": 1
+  },
+  {
+   "id": "q6",
+   "type": "mcq",
+   "q": "Dalam satu pertengkaran, seorang jelas menindas yang lain. Apa tindakan pendamai yang tepat?",
+   "options": [
+    "Kata kedua-duanya sama sahaja",
+    "Hentikan penindasan itu, kemudian damaikan dengan adil",
+    "Minta yang lemah mengalah",
+    "Rakam untuk dikongsi"
+   ],
+   "answer": 1,
+   "explain": "Berdamai tidak bermaksud bersikap neutral terhadap kezaliman.",
+   "t": 2142,
+   "source": "lessons:l7",
+   "level": 2
+  },
+  {
+   "id": "q7",
+   "type": "tf",
+   "q": "Orang yang memeluk Islam perlu memutuskan hubungan dengan keluarganya yang bukan Islam.",
+   "answer": false,
+   "explain": "Salah. Nabi SAW sendiri mengasihi Abu Talib.",
+   "t": 1558,
+   "source": "lessons:l3",
+   "level": 1
+  },
+  {
+   "id": "q8",
+   "type": "tf",
+   "q": "Hilf Al-Fudul membela orang yang dizalimi tanpa mengira kabilahnya.",
+   "answer": true,
+   "explain": "Betul. Ia dibuat selepas seorang peniaga dari Yaman ditipu.",
+   "t": 2237,
+   "source": "glossary:g8",
+   "level": 1
+  },
+  {
+   "id": "q9",
+   "type": "match",
+   "q": "Padankan istilah dengan maksudnya.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Islah"
+    },
+    {
+     "id": "b",
+     "text": "Baghy"
+    },
+    {
+     "id": "c",
+     "text": "Ikhwah"
+    },
+    {
+     "id": "d",
+     "text": "Tauriah"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Melampaui batas"
+    },
+    {
+     "id": "2",
+     "text": "Saudara seperti sedarah"
+    },
+    {
+     "id": "3",
+     "text": "Ungkapan dua makna"
+    },
+    {
+     "id": "4",
+     "text": "Mendamaikan"
+    }
+   ],
+   "answer": [
+    [
+     "a",
+     "4"
+    ],
+    [
+     "b",
+     "1"
+    ],
+    [
+     "c",
+     "2"
+    ],
+    [
+     "d",
+     "3"
+    ]
+   ],
+   "explain": "Istilah-istilah ini menjadi kunci ayat 9 dan 10 serta cara berdamai.",
+   "t": 1406,
+   "source": "glossary:g4",
+   "level": 1
+  },
+  {
+   "id": "q10",
+   "type": "order",
+   "q": "Susun langkah mendamaikan menurut kesimpulan ustaz.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Hentikan kezaliman"
+    },
+    {
+     "id": "b",
+     "text": "Hadir dengan segera"
+    },
+    {
+     "id": "c",
+     "text": "Damaikan dengan adil"
+    },
+    {
+     "id": "d",
+     "text": "Kenal pasti siapa yang zalim"
+    }
+   ],
+   "answer": [
+    "b",
+    "d",
+    "a",
+    "c"
+   ],
+   "explain": "Urutan ini mengikut susunan ayat kesembilan.",
+   "t": 3229,
+   "source": "chapters:c16",
+   "level": 2
+  }
+ ]
+}

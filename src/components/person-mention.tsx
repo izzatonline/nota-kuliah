@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Play } from 'lucide-react'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import type { PersonMention } from '@/lib/types'
@@ -7,7 +8,7 @@ import type { PersonMention } from '@/lib/types'
 /** One lecture's mention of a person: where it is, what the ustaz said, and a link to that moment. */
 export function PersonMentionRow({ m }: { m: PersonMention }) {
   const { t } = useT()
-  const ep = m.epNumber ? t('ep', { n: m.epNumber }) : t('sidebar.prolog')
+  const ep = episodeLabel(t, m.epNumber, m.epId)
   return (
     <li>
       <Link

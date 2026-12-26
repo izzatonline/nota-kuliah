@@ -7,6 +7,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Skeleton } from '@/components/ui/skeleton'
 import { PageShell } from '@/components/page-shell'
+import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import { loadKitab, matchesBook } from '@/lib/kitab'
@@ -16,7 +17,7 @@ import type { BookEntry, BookGroup, BookIndex, BookMention } from '@/lib/types'
 
 function MentionRow({ m }: { m: BookMention }) {
   const { t } = useT()
-  const ep = m.epNumber ? t('ep', { n: m.epNumber }) : t('sidebar.prolog')
+  const ep = episodeLabel(t, m.epNumber, m.epId)
   const at = m.book.t
   return (
     <li>

@@ -1,0 +1,217 @@
+{
+ "id": "ep3",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "q": "Apakah maksud tabayyun?",
+   "options": [
+    "Menyebarkan berita dengan segera",
+    "Mencari kejelasan tentang berita",
+    "Melupakan berita lama",
+    "Menulis berita dengan indah"
+   ],
+   "answer": 1,
+   "explain": "Perkataan ini daripada ayat keenam Surah Al-Hujurat.",
+   "t": 1135,
+   "source": "glossary:g4",
+   "level": 1
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "q": "Siapakah yang dihantar oleh Nabi SAW untuk memastikan berita tentang Bani Mustaliq?",
+   "options": [
+    "Safwan bin Al-Mu'attal RA",
+    "Asyajj Abdul Qais RA",
+    "Khalid Al-Walid RA",
+    "Imam Bukhari"
+   ],
+   "answer": 2,
+   "explain": "Beliau mendapati kaum itu masih beriman.",
+   "t": 710,
+   "source": "people:p3",
+   "level": 1
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "q": "Apakah yang membezakan naba' daripada khabar?",
+   "options": [
+    "Naba' sentiasa palsu",
+    "Khabar hanya ditulis",
+    "Naba' hanya tentang cuaca",
+    "Naba' memberi kesan dan menuntut tindakan"
+   ],
+   "answer": 3,
+   "explain": "Naba' ialah berita penting; khabar mungkin tidak memberi kesan.",
+   "t": 798,
+   "source": "glossary:g1",
+   "level": 1
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "q": "Antara berikut, yang manakah bukan salah satu daripada tiga emosi yang disebut?",
+   "options": [
+    "Rasa bosan",
+    "Marah",
+    "Cemas dan takut",
+    "Kagum atau jijik yang melampau"
+   ],
+   "answer": 0,
+   "explain": "Tiga emosi itu mendorong orang berkongsi sebelum berfikir.",
+   "t": 1359,
+   "source": "chapters:c11",
+   "level": 1
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "q": "Siapakah sahabat yang dipuji kerana hilm dan anah?",
+   "options": [
+    "Al-Walid bin Uqbah",
+    "Al-Harith",
+    "Asyajj Abdul Qais RA",
+    "Khalid Al-Walid RA"
+   ],
+   "answer": 2,
+   "explain": "Beliau bersiap dahulu dan datang dengan tenang.",
+   "t": 2921,
+   "source": "people:p10",
+   "level": 1
+  },
+  {
+   "id": "q6",
+   "type": "mcq",
+   "q": "Anda menerima berita buruk tentang kumpulan yang anda tidak suka, tanpa sumber. Apa yang patut dilakukan?",
+   "options": [
+    "Kongsi dengan tanda soal di hujungnya",
+    "Semak dahulu dan jangan kongsi jika tidak pasti",
+    "Kongsi kepada keluarga sahaja",
+    "Percaya kerana ia sesuai dengan sangkaan anda"
+   ],
+   "answer": 1,
+   "explain": "Bias membuat kita berhenti menyemak berita yang kita suka.",
+   "t": 1653,
+   "source": "lessons:l5",
+   "level": 2
+  },
+  {
+   "id": "q7",
+   "type": "tf",
+   "q": "Berita yang benar semestinya perlu dikongsi.",
+   "answer": false,
+   "explain": "Salah. Tanya dahulu manfaat dan kesannya.",
+   "t": 3273,
+   "source": "lessons:l11",
+   "level": 1
+  },
+  {
+   "id": "q8",
+   "type": "tf",
+   "q": "Jahalah boleh berlaku kepada orang berilmu apabila emosinya menguasai akal.",
+   "answer": true,
+   "explain": "Betul. Abu Jahal dijadikan contoh.",
+   "t": 1247,
+   "source": "glossary:g5",
+   "level": 1
+  },
+  {
+   "id": "q9",
+   "type": "match",
+   "q": "Padankan istilah dengan maksudnya.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Hilm"
+    },
+    {
+     "id": "b",
+     "text": "Anah"
+    },
+    {
+     "id": "c",
+     "text": "Fasik"
+    },
+    {
+     "id": "d",
+     "text": "Haul"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Tempoh setahun"
+    },
+    {
+     "id": "2",
+     "text": "Keluar daripada ketaatan"
+    },
+    {
+     "id": "3",
+     "text": "Sabar mengawal reaksi"
+    },
+    {
+     "id": "4",
+     "text": "Tenang, tidak gopoh"
+    }
+   ],
+   "answer": [
+    [
+     "a",
+     "3"
+    ],
+    [
+     "b",
+     "4"
+    ],
+    [
+     "c",
+     "2"
+    ],
+    [
+     "d",
+     "1"
+    ]
+   ],
+   "explain": "Istilah-istilah ini diterangkan sepanjang kuliah.",
+   "t": 2969,
+   "source": "glossary:g9",
+   "level": 1
+  },
+  {
+   "id": "q10",
+   "type": "order",
+   "q": "Susun peristiwa Bani Mustaliq mengikut urutan.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Al-Walid pulang dengan sangkaan yang salah"
+    },
+    {
+     "id": "b",
+     "text": "Berita itu didapati tidak benar"
+    },
+    {
+     "id": "c",
+     "text": "Khalid dihantar untuk memastikan"
+    },
+    {
+     "id": "d",
+     "text": "Mereka bersetuju membayar zakat"
+    }
+   ],
+   "answer": [
+    "d",
+    "a",
+    "c",
+    "b"
+   ],
+   "explain": "Ayat keenam mengajar supaya berita seperti ini disemak dahulu.",
+   "t": 613,
+   "source": "chapters:c5",
+   "level": 2
+  }
+ ]
+}

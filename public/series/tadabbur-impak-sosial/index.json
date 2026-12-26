@@ -1,0 +1,110 @@
+{
+ "series": {
+  "slug": "tadabbur-impak-sosial",
+  "title": "Tadabbur Impak Sosial",
+  "speaker": "Ustaz Azlan Shah NK",
+  "playlist": "https://www.youtube.com/playlist?list=PLNkHHi4NJZyqLfWVG9rm63BoDSPPL_g1b",
+  "description": {
+   "ms": "Tadabbur surah-surah pilihan Al-Quran dan pengajarannya untuk masyarakat hari ini, disampaikan oleh Ustaz Azlan Shah NK.",
+   "en": "Reflections on selected surahs of the Quran and their lessons for society today, taught by Ustaz Azlan Shah NK."
+  }
+ },
+ "episodes": [
+  {
+   "id": "al-balad",
+   "youtubeId": "MXICObpYdhg",
+   "number": null,
+   "title": "Surah Al-Balad: Pedoman Al-Quran Hadapi Krisis",
+   "season": 1,
+   "duration": 3186,
+   "views": 66000,
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:16:29",
+   "hasQuiz": true
+  },
+  {
+   "id": "ad-dhuha",
+   "youtubeId": "X631d0ZySeU",
+   "number": null,
+   "title": "Surah Ad-Dhuha: Pelukkan Buat Hati yang Bersedih",
+   "season": 1,
+   "duration": 3768,
+   "views": 212000,
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:21:26",
+   "hasQuiz": true
+  },
+  {
+   "id": "al-maun",
+   "youtubeId": "Im-RTrFEr7A",
+   "number": null,
+   "title": "Surah Al-Ma’un: Krisis Ibadah Tanpa Ruh, Akhlak Kian Runtuh",
+   "season": 1,
+   "duration": 3007,
+   "views": 151000,
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:26:46",
+   "hasQuiz": true
+  },
+  {
+   "id": "at-takathur",
+   "youtubeId": "jgLkVjzthjc",
+   "number": null,
+   "title": "Surah At-Takathur: Kejutkan Jiwa yang Kemaruk Dunia",
+   "season": 1,
+   "duration": 2431,
+   "views": 140000,
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:30:19",
+   "hasQuiz": true
+  },
+  {
+   "id": "ep1",
+   "youtubeId": "EqmqsBQVcHo",
+   "number": 1,
+   "title": "Surah Al-Hujurat: Cinta & Hormat kepada Rasulullah SAW",
+   "season": 1,
+   "duration": 3639,
+   "views": 62000,
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:37:11",
+   "hasQuiz": true
+  },
+  {
+   "id": "ep2",
+   "youtubeId": "xCAfyTfVKtc",
+   "number": 2,
+   "title": "Surah Al-Hujurat: Sempadan Privasi & Maruah",
+   "season": 1,
+   "duration": 3672,
+   "views": 62000,
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:43:31",
+   "hasQuiz": true
+  },
+  {
+   "id": "ep3",
+   "youtubeId": "OlgqNO5kyiw",
+   "number": 3,
+   "title": "Surah Al-Hujurat: Intergriti Sumber Maklumat & Badai Algoritma",
+   "season": 1,
+   "duration": 3581,
+   "views": 49000,
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:49:00",
+   "hasQuiz": true
+  },
+  {
+   "id": "ep4",
+   "youtubeId": "GQb4QhBGpgY",
+   "number": 4,
+   "title": "Surah Al-Hujurat: Menjaga Perpaduan & Mengurus Konflik",
+   "season": 1,
+   "duration": 3610,
+   "views": 19000,
+   "hasNotes": true,
+   "notesAddedAt": "2026-12-26T19:55:33",
+   "hasQuiz": true
+  }
+ ]
+}

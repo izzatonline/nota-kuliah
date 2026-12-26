@@ -2491,6 +2491,84 @@
    "aliases": [
     "Raja (disebut Zunawas)"
    ]
+  },
+  {
+   "key": "harun-din",
+   "group": "ulama",
+   "ms": "Tuan Guru Datuk Harun Din",
+   "en": "Tuan Guru Datuk Harun Din"
+  },
+  {
+   "key": "daud-bakar",
+   "group": "ulama",
+   "ms": "Tan Sri Dr. Mohd Daud Bakar",
+   "en": "Tan Sri Dr. Mohd Daud Bakar"
+  },
+  {
+   "key": "thabit-bin-qais",
+   "group": "sahabat",
+   "ms": "Thabit bin Qais RA",
+   "en": "Thabit ibn Qays"
+  },
+  {
+   "key": "al-aqra-bin-habis",
+   "group": "lain",
+   "ms": "Al-Aqra' bin Habis",
+   "en": "Al-Aqra ibn Habis"
+  },
+  {
+   "key": "al-bara-bin-azib",
+   "group": "sahabat",
+   "ms": "Al-Bara' bin Azib RA",
+   "en": "Al-Bara ibn Azib"
+  },
+  {
+   "key": "safiyah-binti-huyai",
+   "group": "keluarga",
+   "ms": "Safiyah binti Huyai RA",
+   "en": "Safiyyah bint Huyayy"
+  },
+  {
+   "key": "hasan-al-basri",
+   "group": "ulama",
+   "ms": "Hasan Al-Basri",
+   "en": "Hasan al-Basri"
+  },
+  {
+   "key": "juwairiyah-binti-al-harith",
+   "group": "keluarga",
+   "ms": "Juwairiyah binti Al-Harith RA",
+   "en": "Juwayriyah bint al-Harith"
+  },
+  {
+   "key": "al-walid-bin-uqbah",
+   "group": "lain",
+   "ms": "Al-Walid bin Uqbah",
+   "en": "Al-Walid ibn Uqbah"
+  },
+  {
+   "key": "al-harith-bin-abi-dirar",
+   "group": "lain",
+   "ms": "Al-Harith bin Abi Dirar",
+   "en": "Al-Harith ibn Abi Dirar"
+  },
+  {
+   "key": "safwan-bin-al-muattal",
+   "group": "sahabat",
+   "ms": "Safwan bin Al-Mu'attal RA",
+   "en": "Safwan ibn al-Mu'attal"
+  },
+  {
+   "key": "asyajj-abdul-qais",
+   "group": "sahabat",
+   "ms": "Asyajj Abdul Qais RA",
+   "en": "Ashajj Abd al-Qays"
+  },
+  {
+   "key": "abu-musa-al-asyari",
+   "group": "sahabat",
+   "ms": "Abu Musa Al-Asy'ari RA",
+   "en": "Abu Musa al-Ash'ari"
   }
  ]
 }
