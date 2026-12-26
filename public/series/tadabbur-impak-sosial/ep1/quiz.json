@@ -1,0 +1,200 @@
+{
+ "id": "ep1",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "q": "Apakah maksud Al-Hujurat?",
+   "options": [
+    "Rombongan-rombongan",
+    "Bilik-bilik",
+    "Suara-suara",
+    "Kemenangan"
+   ],
+   "answer": 1,
+   "explain": "Nama ini diambil daripada ayat keempat surah.",
+   "t": 594,
+   "source": "glossary:g1",
+   "level": 1
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "q": "Apakah larangan dalam ayat pertama Surah Al-Hujurat?",
+   "options": [
+    "Memasuki rumah tanpa salam",
+    "Bercakap ketika makan",
+    "Mendahului Allah dan Rasul-Nya",
+    "Berdagang pada waktu malam"
+   ],
+   "answer": 2,
+   "explain": "Ustaz menamakannya adab akal.",
+   "t": 1499,
+   "source": "dalil:q49-1",
+   "level": 1
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "q": "Siapakah sahabat bersuara lantang yang takut amalnya terhapus?",
+   "options": [
+    "Muaz bin Jabal RA",
+    "Ali bin Abi Talib RA",
+    "Urwah bin Mas'ud RA",
+    "Thabit bin Qais RA"
+   ],
+   "answer": 3,
+   "explain": "Nabi SAW menyampaikan berita bahawa beliau ahli syurga.",
+   "t": 2921,
+   "source": "people:p11",
+   "level": 1
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "q": "Siapakah yang berkata tidak pernah melihat raja dimuliakan seperti Nabi SAW?",
+   "options": [
+    "Urwah bin Mas'ud",
+    "Suhail bin Amr",
+    "Imam Malik",
+    "Thabit bin Qais"
+   ],
+   "answer": 0,
+   "explain": "Beliau pernah menghadap raja-raja besar sebagai utusan.",
+   "t": 1123,
+   "source": "people:p4",
+   "level": 1
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "q": "Apakah yang dimaksudkan dengan fatwa shopping?",
+   "options": [
+    "Membeli buku fatwa",
+    "Bertanya kepada mufti sebelum berniaga",
+    "Mencari pandangan yang sesuai dengan kehendak sendiri",
+    "Menghafal fatwa ulama"
+   ],
+   "answer": 2,
+   "explain": "Keputusan dibuat dahulu, kemudian barulah dicari dalil.",
+   "t": 2487,
+   "source": "glossary:g6",
+   "level": 1
+  },
+  {
+   "id": "q6",
+   "type": "mcq",
+   "q": "Anda menerima poster dengan kata-kata atas nama Nabi SAW tanpa sumber. Apa yang patut dilakukan?",
+   "options": [
+    "Kongsi segera kerana isinya baik",
+    "Semak kesahihannya sebelum berkongsi",
+    "Tukar nama kepada Imam Al-Ghazali",
+    "Tambah ayat supaya lebih menarik"
+   ],
+   "answer": 1,
+   "explain": "Menisbahkan kata-kata palsu kepada Nabi SAW membawa ancaman berat.",
+   "t": 2615,
+   "source": "lessons:l9",
+   "level": 2
+  },
+  {
+   "id": "q7",
+   "type": "tf",
+   "q": "Menurut ustaz, sijil yang tinggi sudah cukup untuk menjadikan seseorang terdidik.",
+   "answer": false,
+   "explain": "Salah. Buktinya ialah adab dan akhlak.",
+   "t": 1009,
+   "source": "lessons:l3",
+   "level": 1
+  },
+  {
+   "id": "q8",
+   "type": "tf",
+   "q": "Surah Madaniyah bermaksud surah yang turun selepas hijrah.",
+   "answer": true,
+   "explain": "Betul. Ia merujuk kepada fasa waktu, bukan tempat.",
+   "t": 666,
+   "source": "glossary:g2",
+   "level": 1
+  },
+  {
+   "id": "q9",
+   "type": "match",
+   "q": "Padankan adab dengan ayatnya.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Adab akal"
+    },
+    {
+     "id": "b",
+     "text": "Adab lidah"
+    },
+    {
+     "id": "c",
+     "text": "Adab hati"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Ayat 3"
+    },
+    {
+     "id": "2",
+     "text": "Ayat 1"
+    },
+    {
+     "id": "3",
+     "text": "Ayat 2"
+    }
+   ],
+   "answer": [
+    [
+     "a",
+     "2"
+    ],
+    [
+     "b",
+     "3"
+    ],
+    [
+     "c",
+     "1"
+    ]
+   ],
+   "explain": "Tiga ayat pertama menyusun tiga adab dengan Nabi SAW.",
+   "t": 1359,
+   "source": "chapters:c10",
+   "level": 1
+  },
+  {
+   "id": "q10",
+   "type": "order",
+   "q": "Susun langkah membuat keputusan menurut kaedah Muaz bin Jabal RA.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Rujuk Al-Quran"
+    },
+    {
+     "id": "b",
+     "text": "Berijtihad dalam payung kedua-duanya"
+    },
+    {
+     "id": "c",
+     "text": "Rujuk sunnah Nabi SAW"
+    }
+   ],
+   "answer": [
+    "a",
+    "c",
+    "b"
+   ],
+   "explain": "Pendapat sendiri datang selepas Al-Quran dan sunnah.",
+   "t": 1920,
+   "source": "people:p5",
+   "level": 2
+  }
+ ]
+}
