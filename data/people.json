@@ -2509,6 +2509,30 @@
    "group": "sahabat",
    "ms": "Thabit bin Qais RA",
    "en": "Thabit ibn Qays"
+  },
+  {
+   "key": "al-aqra-bin-habis",
+   "group": "lain",
+   "ms": "Al-Aqra' bin Habis",
+   "en": "Al-Aqra ibn Habis"
+  },
+  {
+   "key": "al-bara-bin-azib",
+   "group": "sahabat",
+   "ms": "Al-Bara' bin Azib RA",
+   "en": "Al-Bara ibn Azib"
+  },
+  {
+   "key": "safiyah-binti-huyai",
+   "group": "keluarga",
+   "ms": "Safiyah binti Huyai RA",
+   "en": "Safiyyah bint Huyayy"
+  },
+  {
+   "key": "hasan-al-basri",
+   "group": "ulama",
+   "ms": "Hasan Al-Basri",
+   "en": "Hasan al-Basri"
   }
  ]
 }
