@@ -1,0 +1,145 @@
+{
+ "id": "ep4",
+ "questions": [
+  {
+   "id": "q1",
+   "q": "What is the first command in the ninth verse when two groups of believers fight?",
+   "options": [
+    "Side with the stronger",
+    "Reconcile the two",
+    "Stay away from both",
+    "Wait until it settles by itself"
+   ],
+   "explain": "Only after that is the one who crosses the line stopped."
+  },
+  {
+   "id": "q2",
+   "q": "What does the letter \"fa\" in \"fa aslihu\" show?",
+   "options": [
+    "Doubt",
+    "Exception",
+    "Urgency",
+    "A question"
+   ],
+   "explain": "A quarrel is easier to settle if handled early."
+  },
+  {
+   "id": "q3",
+   "q": "What does Al-Haliqah mean?",
+   "options": [
+    "The healer",
+    "The peacemaker",
+    "The guardian",
+    "The shaver"
+   ],
+   "explain": "Broken relations wear away religion."
+  },
+  {
+   "id": "q4",
+   "q": "What is the limit for shunning a fellow believer?",
+   "options": [
+    "Three nights",
+    "One day",
+    "Seven nights",
+    "One month"
+   ],
+   "explain": "The better one is whoever greets first."
+  },
+  {
+   "id": "q5",
+   "q": "Who was the Prophet's SAW first envoy to Madinah?",
+   "options": [
+    "Abu Musa al-Ash'ari RA",
+    "Anas ibn Malik RA",
+    "Mus'ab ibn Umayr RA",
+    "Abdullah ibn Jud'an"
+   ],
+   "explain": "He prepared Madinah before the Prophet's SAW hijrah."
+  },
+  {
+   "id": "q6",
+   "q": "In a quarrel, one person is clearly oppressing the other. What should a peacemaker do?",
+   "options": [
+    "Say they are both the same",
+    "Stop the oppression, then reconcile justly",
+    "Ask the weaker one to give in",
+    "Record it to share"
+   ],
+   "explain": "Making peace does not mean being neutral about injustice."
+  },
+  {
+   "id": "q7",
+   "q": "Someone who embraces Islam must cut ties with family who are not Muslim.",
+   "explain": "False. The Prophet SAW himself loved Abu Talib."
+  },
+  {
+   "id": "q8",
+   "q": "Hilf al-Fudul defended the wronged whatever their tribe.",
+   "explain": "True. It was made after a trader from Yemen was cheated."
+  },
+  {
+   "id": "q9",
+   "q": "Match each term with its meaning.",
+   "left": [
+    {
+     "id": "a",
+     "text": "Islah"
+    },
+    {
+     "id": "b",
+     "text": "Baghy"
+    },
+    {
+     "id": "c",
+     "text": "Ikhwah"
+    },
+    {
+     "id": "d",
+     "text": "Tawriyah"
+    }
+   ],
+   "right": [
+    {
+     "id": "1",
+     "text": "Crossing the line"
+    },
+    {
+     "id": "2",
+     "text": "Brothers as if by blood"
+    },
+    {
+     "id": "3",
+     "text": "Wording with two meanings"
+    },
+    {
+     "id": "4",
+     "text": "Reconciling"
+    }
+   ],
+   "explain": "These terms are key to verses 9 and 10 and to making peace."
+  },
+  {
+   "id": "q10",
+   "q": "Put the steps of reconciling in order, as the ustaz concluded.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Stop the injustice"
+    },
+    {
+     "id": "b",
+     "text": "Step in at once"
+    },
+    {
+     "id": "c",
+     "text": "Reconcile with justice"
+    },
+    {
+     "id": "d",
+     "text": "Identify who is in the wrong"
+    }
+   ],
+   "explain": "This order follows the ninth verse."
+  }
+ ]
+}
