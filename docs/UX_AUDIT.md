@@ -165,7 +165,10 @@ Keep these as they are.
 ## Suggested order
 
 **Step 1 was done on 2026-12-28** (branch `fix/ux-small-fixes`): 5.1, 5.2, 5.3, 6.2, 6.3, 2.5, the translated labels, the
-notes error with a retry, and a link on the empty saved page. The rest is open.
+notes error with a retry, and a link on the empty saved page. 
+**Steps 2 and 3 were done on 2026-12-28** (branch `feat/landing-order-and-nav`): the landing page order (2.1 to 2.4) and
+one shared header with a phone menu (section 1). The quiz page and the episode page keep their own top bars. Steps 4 to 6
+are open.
 
 1. **A day of small fixes:** text floor of 12 px and 44 px targets (5.1, 5.2), gold contrast (5.3), translated labels,
    error and empty states, hover on touch (6.3), quiz link (6.2), calm the timeline button (2.5).
