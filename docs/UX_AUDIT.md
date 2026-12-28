@@ -174,7 +174,11 @@ Ringkasan.
 **The first half of step 5 was done on 2026-12-28** (branch `feat/reading-progress`): the sidebar shows each episode's
 reading state in place of the "Nota" badge (4.1). 
 **The second half of step 5 was done on 2026-12-28** (branch `feat/series-page`): each series has its own page at
-`/:slug` (4.2). Step 6 (text-size control, quiz leave guard) is open.
+`/:slug` (4.2). 
+**Step 6 was done on 2026-12-28** (branch `feat/text-size-and-quiz-resume`): a text-size control with three sizes (5.4),
+and a quiz round that is kept and can be resumed instead of a warning on leaving (6.1). Every numbered step is now done.
+Still open from the smaller items: headings inside the tab panels, a skip link, the Tokoh A to Z row on a phone, the bell's
+label (3.4), the mind map's edge (3.5), sidebar episodes as links (3.6) and export of saved items (4.3).
 
 1. **A day of small fixes:** text floor of 12 px and 44 px targets (5.1, 5.2), gold contrast (5.3), translated labels,
    error and empty states, hover on touch (6.3), quiz link (6.2), calm the timeline button (2.5).

@@ -6,6 +6,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import '@/lib/install' // catches the install prompt, which fires early
+import '@/lib/text-size' // applies the reader's text size before the first paint
 import App from './App'
 import './globals.css'
 

@@ -9,6 +9,7 @@ import { SearchButton } from '@/components/header-actions'
 import { useSearch } from '@/components/search-palette'
 import { SavedLink } from '@/components/saved-link'
 import { ThemeToggle } from '@/components/theme'
+import { TextSizePicker, TextSizeToggle } from '@/components/text-size'
 import { useT, type Key } from '@/lib/i18n'
 import { cn } from '@/lib/utils'
 
@@ -27,17 +28,18 @@ export const NAV: { to: string; k: Key; Icon: LucideIcon }[] = [
 ]
 
 /** The one top bar of the landing page and the catalogue pages. On a wide screen the links sit in the bar; below that they
-    are in a menu, so a phone can reach every page without going through the landing page. */
+    are in a menu, so a phone can reach every page without going through the landing page. "Wide" is measured in text
+    sizes (a container query in rem), so with larger text the bar turns to the menu sooner instead of overflowing. */
 export function SiteHeader() {
   const { t } = useT()
   const { open } = useSearch()
   const [menu, setMenu] = useState(false)
   return (
-    <header className="sticky top-0 z-30 border-b bg-background/80 backdrop-blur">
+    <header className="sticky top-0 z-30 border-b bg-background/80 backdrop-blur @container">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-1 px-4 sm:gap-2 sm:px-6">
         <BrandLink className="shrink-0" />
         <div className="flex-1" />
-        <nav aria-label={t('nav.label')} className="hidden items-center lg:flex">
+        <nav aria-label={t('nav.label')} className="hidden items-center @5xl:flex">
           {NAV.map(({ to, k }) =>
             to === SERIES_HASH ? (
               <Button key={to} asChild variant="ghost" size="sm"><Link to={to}>{t(k)}</Link></Button>
@@ -51,10 +53,11 @@ export function SiteHeader() {
         <SearchButton onClick={open} label={t('search.button')} />
         <SavedLink className="max-sm:hidden" />
         <LanguageSwitch />
+        <TextSizeToggle className="max-sm:hidden" />
         <ThemeToggle />
         <Sheet open={menu} onOpenChange={setMenu}>
           <SheetTrigger asChild>
-            <Button variant="ghost" size="icon" className="size-9 lg:hidden" aria-label={t('nav.menu')}>
+            <Button variant="ghost" size="icon" className="size-9 @5xl:hidden" aria-label={t('nav.menu')}>
               <Menu />
             </Button>
           </SheetTrigger>
@@ -78,6 +81,10 @@ export function SiteHeader() {
                 </NavLink>
               ))}
             </nav>
+            <div className="space-y-2 border-t px-5 py-4">
+              <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('text.label')}</p>
+              <TextSizePicker />
+            </div>
           </SheetContent>
         </Sheet>
       </div>

@@ -8,7 +8,7 @@ import {
   addResult, emptyTally, grade, mulberry32, passed, sample, show, shuffle, speedBonus,
   type Item, type Response, type Shown, type Tally,
 } from '@/lib/quiz'
-import { getRecord, saveAttempt, saveRevision } from '@/lib/quiz-progress'
+import { clearRound, getRecord, getRound, saveAttempt, saveRevision, saveRound } from '@/lib/quiz-progress'
 import { ChoiceQuestion } from './choice'
 import { Burst } from './fx'
 import { MatchQuestion } from './match'
@@ -49,7 +49,28 @@ export function QuizRunner({ storeKey, title, intro, pool, take, back, slug, ext
   const known = useMemo(() => new Set(pool.map((p) => p.uid)), [pool])
   const revise = (record?.wrong ?? []).filter((u) => known.has(u))
 
+  // A round left unfinished (the page was closed, or another page opened) can be picked up from the start screen.
+  const [kept, setKept] = useState(() => getRound(storeKey))
+  useEffect(() => setKept(getRound(storeKey)), [storeKey])
+  const keptItems = useMemo(() => {
+    if (!kept) return null
+    const byUid = new Map(pool.map((p) => [p.uid, p]))
+    const items = kept.uids.map((u) => byUid.get(u))
+    // every question must still exist, and there must be one left to answer
+    return items.every(Boolean) && kept.answers.length > 0 && kept.i < items.length ? (items as Item[]) : null
+  }, [kept, pool])
+  const resume = () => {
+    if (!kept || !keptItems) return
+    const rng = mulberry32(kept.seed) // the same seed gives the options the order they had
+    setRound({ shown: keptItems.map((it) => show(it, rng)), seed: kept.seed, revision: kept.revision })
+    setI(kept.i)
+    setTally(kept.tally as Tally)
+    setAnswers(kept.answers as Answer[])
+  }
+
   const begin = (items: Item[], revision: boolean) => {
+    clearRound(storeKey)
+    setKept(null)
     const seed = Date.now()
     const rng = mulberry32(seed)
     setRound({ shown: items.map((it) => show(it, rng)), seed, revision })
@@ -62,6 +83,13 @@ export function QuizRunner({ storeKey, title, intro, pool, take, back, slug, ext
 
   const total = round?.shown.length ?? 0
   const finished = Boolean(round) && answers.length === total && i >= total
+
+  // keep the round as it goes, from the first answer on; a finished round is not kept
+  useEffect(() => {
+    if (!round) return
+    if (finished) clearRound(storeKey)
+    else if (answers.length > 0) saveRound(storeKey, { seed: round.seed, uids: round.shown.map((s) => s.item.uid), revision: round.revision, i, tally, answers })
+  }, [round, finished, i, tally, answers, storeKey])
 
   // a finished round is saved once
   const saved = useRef<Round | null>(null)
@@ -78,7 +106,7 @@ export function QuizRunner({ storeKey, title, intro, pool, take, back, slug, ext
   }, [round, finished, answers, tally, total, storeKey])
 
   if (!round) {
-    return <StartScreen title={title} intro={intro} count={take ? Math.min(take, pool.length) : pool.length} record={record} revise={revise.length} extra={extra} onStart={startAll} onRevise={startWrong} />
+    return <StartScreen title={title} intro={intro} count={take ? Math.min(take, pool.length) : pool.length} record={record} revise={revise.length} extra={extra} onStart={startAll} onRevise={startWrong} resume={keptItems && kept ? { n: Math.min(kept.i + 1, keptItems.length), total: keptItems.length } : undefined} onResume={resume} />
   }
 
   if (finished) {
@@ -181,8 +209,8 @@ function Playing({ shown, slug, n, total, tally, answer, timed, onAnswer, onNext
               {answer.ok ? t('quiz.correct') : answer.response === null || answer.response === undefined ? t('quiz.timeUp') : t('quiz.wrong')}
             </p>
             <p className="text-sm leading-relaxed">{q.explain}</p>
-{/* in a new tab: the round is not kept if this page is left */}
-            <Link className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline" to={`${epPath(slug, shown.item.epId)}?t=${Math.floor(q.t)}`} target="_blank">
+{/* the round is kept, so coming back offers to carry on from this question */}
+            <Link className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline" to={`${epPath(slug, shown.item.epId)}?t=${Math.floor(q.t)}`}>
               <Play className="size-3.5 fill-current" aria-hidden /> {t('quiz.openPart')}
             </Link>
           </div>

@@ -8,11 +8,13 @@ import {
 import { SavedLink } from '@/components/saved-link'
 import { LanguageSwitch } from '@/components/language-switch'
 import { ThemeToggle, useTheme } from '@/components/theme'
+import { TextSizePicker, TextSizeToggle } from '@/components/text-size'
 import { shortcutLabel, useSearch } from '@/components/search-palette'
 import { useT, type Lang } from '@/lib/i18n'
 import { useShortScreen } from '@/hooks/use-short-screen'
 
-/** Header buttons. On small screens they collapse into one menu so the episode title keeps the room. */
+/** Header buttons. Where the bar is narrow they collapse into one menu so the episode title keeps the room. The bar's
+    width is measured in text sizes (container queries in rem on the header), so larger text collapses them sooner. */
 export function HeaderActions({ watchUrl }: { watchUrl: string }) {
   const { t, lang, setLang } = useT()
   const { theme, toggle } = useTheme()
@@ -21,19 +23,20 @@ export function HeaderActions({ watchUrl }: { watchUrl: string }) {
   return (
     <>
       <SearchButton onClick={open} label={t('search.button')} />
-      {!short && <div className="hidden items-center gap-2 sm:flex">
+      {!short && <div className="hidden items-center gap-2 @2xl:flex">
         <SavedLink />
         <LanguageSwitch />
-        <Button asChild variant="outline" size="sm" className="shrink-0 max-lg:size-8 max-lg:p-0">
+        <Button asChild variant="outline" size="sm" className="size-8 shrink-0 p-0 @5xl:w-auto @5xl:px-3">
           <a href={watchUrl} target="_blank" rel="noreferrer" aria-label={t('header.watch')}>
             <ExternalLink />
-            <span className="hidden lg:inline">{t('header.watch')}</span>
+            <span className="hidden @5xl:inline">{t('header.watch')}</span>
           </a>
         </Button>
+        <TextSizeToggle />
         <ThemeToggle />
       </div>}
 
-      <div className={short ? undefined : 'sm:hidden'}>
+      <div className={short ? undefined : '@2xl:hidden'}>
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <Button variant="ghost" size="icon" className="size-9" aria-label={t('header.more')}>
@@ -46,6 +49,9 @@ export function HeaderActions({ watchUrl }: { watchUrl: string }) {
               <DropdownMenuRadioItem value="ms">Bahasa Melayu</DropdownMenuRadioItem>
               <DropdownMenuRadioItem value="en">English</DropdownMenuRadioItem>
             </DropdownMenuRadioGroup>
+            <DropdownMenuSeparator />
+            <DropdownMenuLabel className="text-xs font-medium text-muted-foreground">{t('text.label')}</DropdownMenuLabel>
+            <div className="px-2 pb-1"><TextSizePicker /></div>
             <DropdownMenuSeparator />
             <DropdownMenuItem onSelect={toggle}>
               {theme === 'dark' ? <Sun className="mr-2 size-4" /> : <Moon className="mr-2 size-4" />}
