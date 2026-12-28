@@ -55,3 +55,29 @@ export function saveRevision(key: string, wrong: string[]) {
   s[key] = { ...s[key], wrong, updatedAt: Date.now() }
   write(s)
 }
+
+/** A round in progress, kept so that leaving the page mid-quiz does not lose it. Only what is needed to rebuild it:
+    the questions by id and the seed their options were shuffled with. Dropped after a day. */
+export type SavedRound = { seed: number; uids: string[]; revision: boolean; i: number; tally: unknown; answers: unknown[]; at: number }
+const ROUND = 'nota-quiz-round:'
+const ROUND_TTL = 24 * 60 * 60 * 1000
+
+export function getRound(storeKey: string): SavedRound | null {
+  try {
+    const r = JSON.parse(localStorage.getItem(ROUND + storeKey) ?? 'null') as SavedRound | null
+    if (r && Array.isArray(r.uids) && Array.isArray(r.answers) && Date.now() - r.at < ROUND_TTL) return r
+  } catch {}
+  return null
+}
+
+export function saveRound(storeKey: string, round: Omit<SavedRound, 'at'>) {
+  try {
+    localStorage.setItem(ROUND + storeKey, JSON.stringify({ ...round, at: Date.now() }))
+  } catch {}
+}
+
+export function clearRound(storeKey: string) {
+  try {
+    localStorage.removeItem(ROUND + storeKey)
+  } catch {}
+}
