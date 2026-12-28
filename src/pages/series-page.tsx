@@ -27,8 +27,9 @@ import { TIMELINE_SERIES } from '@/config'
 import { Toaster } from '@/components/ui/sonner'
 import { useMentionToasts, type Mention } from '@/components/mention-toasts'
 import { episodeLabel } from '@/lib/episode-label'
-import { epPath, fmt, loadIndex, loadNotes, startEpisode, youtubeUrl } from '@/lib/data'
-import { getLast, getProgress, markVisited, saveTime } from '@/lib/progress'
+import { epPath, fmt, loadIndex, loadNotes, youtubeUrl } from '@/lib/data'
+import { getProgress, markVisited, saveTime } from '@/lib/progress'
+import { SeriesOverview } from '@/pages/series-overview'
 import { QuizCta } from '@/components/quiz/quiz-cta'
 import { useT, type Key } from '@/lib/i18n'
 import { useYouTube } from '@/lib/youtube'
@@ -101,11 +102,7 @@ export function SeriesPage() {
   if (!index) return <PageSkeleton />
 
   const episode = index.episodes.find((e) => e.id === epId)
-  if (!epId) {
-    const last = getLast()
-    const back = last && last.slug === slug ? index.episodes.find((e) => e.id === last.ep && e.hasNotes) : undefined
-    return <Navigate to={epPath(slug, (back ?? startEpisode(index)).id)} replace />
-  }
+  if (!epId) return <SeriesOverview index={index} />
   if (!episode) return <Navigate to={`/${slug}`} replace />
 
   const epLabel = episodeLabel(t, episode.number, episode.id)

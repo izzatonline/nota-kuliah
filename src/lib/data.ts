@@ -23,12 +23,6 @@ export const loadAllSeries = async () => Promise.all((await loadSeriesSlugs()).m
 
 export const epPath = (slug: string, id: string) => `/${slug}/${id}`
 
-/** The episode a visitor should land on: the newest notes, else the first episode. */
-export function startEpisode(index: SeriesIndex) {
-  const withNotes = index.episodes.filter((e) => e.hasNotes)
-  return [...withNotes].sort((a, b) => (b.notesAddedAt ?? '').localeCompare(a.notesAddedAt ?? ''))[0] ?? index.episodes[0]
-}
-
 export function fmt(sec: number) {
   const s = Math.max(0, Math.floor(sec))
   const h = Math.floor(s / 3600)
