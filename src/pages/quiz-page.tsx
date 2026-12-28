@@ -10,6 +10,7 @@ import { Badge } from '@/components/ui/badge'
 import { SidebarInset, SidebarProvider, SidebarTrigger } from '@/components/ui/sidebar'
 import { LanguageSwitch } from '@/components/language-switch'
 import { ThemeToggle } from '@/components/theme'
+import { TextSizeToggle } from '@/components/text-size'
 import { QuizRunner } from '@/components/quiz/quiz-runner'
 import { CompactFooter } from '@/components/site-footer'
 import { episodeLabel } from '@/lib/episode-label'
@@ -102,6 +103,7 @@ export function QuizPage() {
             </BreadcrumbList>
           </Breadcrumb>
           <LanguageSwitch />
+          <TextSizeToggle />
           <ThemeToggle />
         </header>
         <main className="mx-auto w-full max-w-xl flex-1 px-4 py-6 sm:py-10">
