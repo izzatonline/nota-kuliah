@@ -14,9 +14,18 @@ export function ScrollRow({ children, className, activeKey }: { children: ReactN
     el.addEventListener('scroll', update, { passive: true })
     const ro = new ResizeObserver(update)
     ro.observe(el)
+    // The row grows after it is first drawn (the counts arrive with the notes), which can push the selected tab back out of
+    // view, so bring it in again whenever the content changes size.
+    const inner = el.firstElementChild
+    const grow = new ResizeObserver(() => {
+      el.querySelector('[data-state="active"]')?.scrollIntoView({ inline: 'nearest', block: 'nearest' })
+      update()
+    })
+    if (inner) grow.observe(inner)
     return () => {
       el.removeEventListener('scroll', update)
       ro.disconnect()
+      grow.disconnect()
     }
   }, [])
 
