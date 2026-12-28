@@ -172,10 +172,10 @@ export function DoaPage() {
   const shown = topic === 'all' ? topics : topics.filter((tp) => tp.key === topic)
 
   return (
-    <div className="min-h-dvh overflow-y-auto bg-background">
+    <div className="min-h-dvh overflow-x-clip bg-background">
       <SiteHeader />
 
-      <main className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-10">
+      <main id="main" tabIndex={-1} className="mx-auto w-full max-w-3xl px-4 py-8 outline-none sm:px-6 sm:py-10">
         <div className="space-y-3">
           <h1 className="text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">{t('doa.title')}</h1>
           <p className="text-[15px] leading-relaxed text-muted-foreground">{t('doa.lede')}</p>

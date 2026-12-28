@@ -68,7 +68,7 @@ export function HandoutPage() {
         </Button>
       </div>
 
-      <main className="mx-auto max-w-[210mm] bg-white p-6 text-[13px] leading-relaxed text-black shadow-sm sm:p-10 print:max-w-none print:p-0 print:shadow-none">
+      <main id="main" tabIndex={-1} className="mx-auto max-w-[210mm] outline-none bg-white p-6 text-[13px] leading-relaxed text-black shadow-sm sm:p-10 print:max-w-none print:p-0 print:shadow-none">
         {notes === undefined ? (
           <div className="space-y-3">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="h-16 w-full" />)}</div>
         ) : notes === null ? (

@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from 'react-router-dom'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { ThemeProvider } from '@/components/theme'
 import { SearchProvider } from '@/components/search-palette'
+import { SkipLink } from '@/components/skip-link'
 import { LangProvider } from '@/lib/i18n'
 import { LandingPage } from '@/pages/landing-page'
 import { SeriesPage } from '@/pages/series-page'
@@ -22,6 +23,7 @@ export default function App() {
       <ThemeProvider>
         <TooltipProvider delayDuration={150}>
           <SearchProvider>
+          <SkipLink />
           <Routes>
             <Route path="/" element={<LandingPage />} />
             <Route path="/doa" element={<DoaPage />} />
