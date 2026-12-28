@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { Link, Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import { Bell, BellOff, BookOpen, ExternalLink, ListOrdered, History, Landmark, MapPin, Languages, Lightbulb, Library, Network, RotateCcw, ScrollText, Trophy, Users, type LucideIcon } from 'lucide-react'
+import { Bell, BellOff, BookOpen, ExternalLink, ListOrdered, History, Landmark, MapPin, Languages, Lightbulb, Library, LibraryBig, Network, RotateCcw, ScrollText, Trophy, Users, type LucideIcon } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
@@ -36,19 +36,27 @@ import { useIsMobile } from '@/hooks/use-mobile'
 import { useShortScreen } from '@/hooks/use-short-screen'
 import type { Episode, Notes, SeriesIndex } from '@/lib/types'
 
-const TABS: { key: TabKey; Icon: LucideIcon; count?: (n: Notes) => number }[] = [
-  { key: 'topik', Icon: ListOrdered, count: (n) => n.chapters.length },
-  { key: 'ringkasan', Icon: BookOpen },
-  { key: 'dalil', Icon: ScrollText, count: (n) => n.dalil.length },
+type TabDef = { key: TabKey; Icon: LucideIcon; count?: (n: Notes) => number }
+/** The tabs that are looked things up in, kept together under "Rujukan" so the row of tabs stays short. */
+const REFERENCE: TabDef[] = [
   { key: 'kitab', Icon: Library, count: (n) => n.books.filter((b) => !b.suggested).length },
   { key: 'tokoh', Icon: Users, count: (n) => n.people.length },
   { key: 'sirah', Icon: Landmark },
   { key: 'tempat', Icon: MapPin, count: (n) => new Set((n.places ?? []).map((p) => p.place ?? p.id)).size },
-  { key: 'pengajaran', Icon: Lightbulb, count: (n) => n.lessons.length },
-  { key: 'peta', Icon: Network },
   { key: 'istilah', Icon: Languages },
+]
+const REFERENCE_KEYS = REFERENCE.map((r) => r.key)
+/** The row of tabs. `rujukan` is not a tab of its own: it stands for whichever reference tab is open. */
+const TOP: { key: TabKey | 'rujukan'; Icon: LucideIcon; count?: (n: Notes) => number }[] = [
+  { key: 'topik', Icon: ListOrdered, count: (n) => n.chapters.length },
+  { key: 'ringkasan', Icon: BookOpen },
+  { key: 'dalil', Icon: ScrollText, count: (n) => n.dalil.length },
+  { key: 'pengajaran', Icon: Lightbulb, count: (n) => n.lessons.length },
+  { key: 'rujukan', Icon: LibraryBig },
+  { key: 'peta', Icon: Network },
   { key: 'kuiz', Icon: Trophy },
 ]
+const ALL_TABS: TabKey[] = ['topik', 'ringkasan', 'dalil', 'pengajaran', 'peta', 'kuiz', ...REFERENCE_KEYS]
 
 /** On a short screen the sidebar starts as the narrow rail, so the lecture gets the width. */
 /** The tabs whose cards can be linked to with `?i=tab:id`. */
@@ -162,7 +170,28 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
   const [notes, setNotes] = useState<Notes | null>(null)
   const [error, setError] = useState(false)
   const [attempt, setAttempt] = useState(0) // raised by "Cuba lagi" to load the notes again
-  const [tab, setTab] = useState<TabKey>('topik')
+  // The open tab is kept in the address (`?tab=dalil`), so a refresh or a copied link opens the same one. Without it the
+  // page opens on the summary where the topic list already sits beside the video, and on the topics where it does not.
+  const [sp, setSp] = useSearchParams()
+  const nav = useLocation()
+  const [defaultTab] = useState<TabKey>(() => (window.matchMedia('(min-width: 1024px)').matches ? 'ringkasan' : 'topik'))
+  const asked = sp.get('tab') as TabKey | null
+  const tab: TabKey = asked && ALL_TABS.includes(asked) && (asked !== 'kuiz' || episode.hasQuiz) ? asked : defaultTab
+  const latestNav = useRef({ sp, state: nav.state as Record<string, unknown> | null })
+  latestNav.current = { sp, state: nav.state as Record<string, unknown> | null }
+  /** Opens a tab. `drop` names a query key to remove in the same step, since two updates in a row would undo each other. */
+  const setTab = useCallback((next: TabKey, drop?: string) => {
+    const { sp: cur, state } = latestNav.current
+    const q = new URLSearchParams(cur)
+    if (next === defaultTab) q.delete('tab')
+    else q.set('tab', next)
+    if (drop) q.delete(drop)
+    if (q.toString() === cur.toString()) return
+    // `focus` is left out of the state: it was acted on already, and keeping it would open that card again
+    setSp(q, { replace: true, state: state ? { ...state, focus: undefined } : undefined })
+  }, [defaultTab, setSp])
+  const lastReference = useRef<TabKey>('kitab') // the reference tab to return to when "Rujukan" is pressed
+  if (REFERENCE_KEYS.includes(tab)) lastReference.current = tab
   const mount = useRef<HTMLDivElement>(null)
   const notesCol = useRef<HTMLDivElement>(null) // the scrolling notes column
   const yt = useYouTube(episode.youtubeId, mount)
@@ -222,7 +251,7 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
   const openMention = useCallback((m: Mention) => {
     setTab(m.tab)
     setFocus((f) => ({ tab: m.tab, id: `${m.tab}:${m.id}`, n: (f?.n ?? 0) + 1 }))
-  }, [])
+  }, [setTab])
   useEffect(() => {
     if (!focus) return
     let tries = 0
@@ -241,7 +270,6 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
   }, [focus])
 
   // Search sends the visitor here with the card to open. Do it once the notes are in, for each navigation.
-  const nav = useLocation()
   const handledNav = useRef('')
   useEffect(() => {
     const f = (nav.state as { focus?: { tab: TabKey; id: string } } | null)?.focus
@@ -249,23 +277,18 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
     handledNav.current = nav.key
     setTab(f.tab)
     setFocus((cur) => ({ tab: f.tab, id: f.id, n: (cur?.n ?? 0) + 1 }))
-  }, [nav, notes])
+  }, [nav, notes, setTab])
 
   // A shared link such as /sirah-impak-sosial/ep23?t=1483&i=tokoh:p4 opens that card: the tab, a scroll and a flash. The `i`
   // is then dropped, so a refresh or a copied address does not open it again.
-  const [sp, setSp] = useSearchParams()
   const itemParam = sp.get('i')
   useEffect(() => {
     if (!itemParam || !notes) return
     const [tabKey, ...rest] = itemParam.split(':')
     const id = rest.join(':')
-    if (tabKey && id && ITEM_TABS.includes(tabKey as TabKey)) {
-      setTab(tabKey as TabKey)
-      setFocus((cur) => ({ tab: tabKey as TabKey, id: itemParam, n: (cur?.n ?? 0) + 1 }))
-    }
-    const next = new URLSearchParams(sp)
-    next.delete('i')
-    setSp(next, { replace: true })
+    const known = Boolean(tabKey && id && ITEM_TABS.includes(tabKey as TabKey))
+    if (known) setFocus((cur) => ({ tab: tabKey as TabKey, id: itemParam, n: (cur?.n ?? 0) + 1 }))
+    setTab(known ? (tabKey as TabKey) : tab, 'i')
   }, [itemParam, notes]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // --- remembering where the visitor was ---
@@ -325,6 +348,9 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
   useMentionToasts(notes, yt.time, yt.playing, toasts, openMention)
   const live = useMemo(() => (notes ? nowTabs(notes, yt.time) : new Set<TabKey>()), [notes, yt.time])
 
+  const top = REFERENCE_KEYS.includes(tab) ? 'rujukan' : tab
+  const references = REFERENCE.filter(({ key }) => key !== 'tempat' || !!notes?.places?.length)
+
   const gutter = 'px-3 @xl:px-5 @3xl:px-8'
   const bleed = '-mx-3 px-3 @xl:-mx-5 @xl:px-5 @3xl:-mx-8 @3xl:px-8'
 
@@ -367,7 +393,7 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
           </div>
 
           {/* notes column: title and tabs stay put, only the content scrolls */}
-          <Tabs value={tab} onValueChange={(v) => setTab(v as TabKey)} className="flex min-h-0 min-w-0 flex-1 flex-col">
+          <Tabs value={top} onValueChange={(v) => setTab(v === 'rujukan' ? lastReference.current : (v as TabKey))} className="flex min-h-0 min-w-0 flex-1 flex-col">
             <div className={`shrink-0 bg-background pt-3 @3xl:pt-5 short:pt-2 ${gutter}`}>
               <div className="flex items-start gap-3 short:hidden">
                 <div className="min-w-0 flex-1">
@@ -381,9 +407,9 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
                 </Button>
                 {notes && <ShareMenu slug={slug} episodeId={episode.id} notes={notes} />}
               </div>
-              <ScrollRow activeKey={tab} className={`mt-2 border-b ${bleed}`}>
+              <ScrollRow activeKey={top} className={`mt-2 border-b ${bleed}`}>
                 <TabsList className="h-auto w-max min-w-full justify-start gap-1 rounded-none bg-transparent p-0">
-                  {TABS.filter(({ key }) => (key !== 'kuiz' || episode.hasQuiz) && (key !== 'tempat' || !!notes?.places?.length)).map(({ key, Icon, count }) => (
+                  {TOP.filter(({ key }) => key !== 'kuiz' || episode.hasQuiz).map(({ key, Icon, count }) => (
                     <TabsTrigger
                       key={key}
                       value={key}
@@ -397,7 +423,7 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
                     >
                       <span className="relative">
                         <Icon className="size-4" />
-                        {live.has(key) && tab !== key && <span className="absolute -right-1 -top-1 size-2 animate-pulse rounded-full bg-primary ring-2 ring-background" />}
+                        {(key === 'rujukan' ? references.some((r) => live.has(r.key)) : live.has(key)) && top !== key && <span className="absolute -right-1 -top-1 size-2 animate-pulse rounded-full bg-primary ring-2 ring-background" />}
                       </span>
                       {t(`tab.${key}` as Key)}
                       {count && notes && (
@@ -440,13 +466,24 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
                   <TabsContent value="topik" className="mt-0"><TopicsTab notes={notes} /></TabsContent>
                   <TabsContent value="ringkasan" className="mt-0"><Overview notes={notes} go={setTab} /></TabsContent>
                   <TabsContent value="dalil" className="mt-0"><DalilTab notes={notes} focusId={focus?.tab === 'dalil' ? focus.id : undefined} /></TabsContent>
-                  <TabsContent value="kitab" className="mt-0"><BooksTab notes={notes} /></TabsContent>
-                  <TabsContent value="tokoh" className="mt-0"><PeopleTab notes={notes} /></TabsContent>
-                  <TabsContent value="sirah" className="mt-0"><SirahTab notes={notes} /></TabsContent>
-                  <TabsContent value="tempat" className="mt-0"><PlacesTab notes={notes} /></TabsContent>
                   <TabsContent value="pengajaran" className="mt-0"><LessonsTab notes={notes} /></TabsContent>
+                  <TabsContent value="rujukan" className="mt-0 space-y-4">
+                    <div role="group" aria-label={t('tab.rujukan')} className="flex flex-wrap gap-2">
+                      {references.map(({ key, Icon, count }) => (
+                        <Button key={key} size="sm" variant={tab === key ? 'default' : 'outline'} aria-pressed={tab === key} onClick={() => setTab(key)} className="relative gap-1.5">
+                          <Icon /> {t(`tab.${key}` as Key)}
+                          {count && <span className="tabular-nums opacity-70">{count(notes)}</span>}
+                          {live.has(key) && tab !== key && <span className="absolute -right-0.5 -top-0.5 size-2 animate-pulse rounded-full bg-primary ring-2 ring-background" />}
+                        </Button>
+                      ))}
+                    </div>
+                    {tab === 'kitab' && <BooksTab notes={notes} />}
+                    {tab === 'tokoh' && <PeopleTab notes={notes} />}
+                    {tab === 'sirah' && <SirahTab notes={notes} />}
+                    {tab === 'tempat' && <PlacesTab notes={notes} />}
+                    {tab === 'istilah' && <GlossaryTab notes={notes} />}
+                  </TabsContent>
                   <TabsContent value="peta" className="mt-0"><MindMap root={notes.mindmap} /></TabsContent>
-                  <TabsContent value="istilah" className="mt-0"><GlossaryTab notes={notes} /></TabsContent>
                   {episode.hasQuiz && <TabsContent value="kuiz" className="mt-0"><QuizCta slug={slug} episodeId={episode.id} /></TabsContent>}
                 </>
               )}
