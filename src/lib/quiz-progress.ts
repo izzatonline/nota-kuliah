@@ -56,6 +56,38 @@ export function saveRevision(key: string, wrong: string[]) {
   write(s)
 }
 
+/** Every quiz record, for an export file. */
+export const getAllRecords = () => read()
+
+const ratio = (b: Best | null) => (b && b.total ? b.correct / b.total : -1)
+const KEY_SHAPE = /^[\w-]+\/[\w-]+$/ // `slug/ep` or `slug/_series`; also keeps out names such as `__proto__`
+
+/** Adds the quiz records of an export file to the ones here: the better score is kept, a pass stays a pass, and the
+    questions to revise come from whichever was played later. Returns how many quizzes changed. */
+export function mergeRecords(incoming: unknown): number {
+  if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming)) return 0
+  const s = read()
+  let changed = 0
+  for (const [k, r] of Object.entries(incoming as Store)) {
+    if (!KEY_SHAPE.test(k) || !r || typeof r !== 'object' || typeof r.attempts !== 'number') continue
+    const theirBest = r.best && typeof r.best.correct === 'number' && typeof r.best.total === 'number' && typeof r.best.points === 'number' ? { correct: r.best.correct, total: r.best.total, points: r.best.points } : null
+    const theirs: QuizRecord = { attempts: r.attempts, best: theirBest, passed: Boolean(r.passed), wrong: Array.isArray(r.wrong) ? r.wrong.filter((w) => typeof w === 'string') : [], updatedAt: Number(r.updatedAt) || 0 }
+    const mine = s[k]
+    if (!mine) {
+      s[k] = theirs
+      changed++
+      continue
+    }
+    const theirBetter = ratio(theirs.best) > ratio(mine.best) || (ratio(theirs.best) === ratio(mine.best) && (theirs.best?.points ?? 0) > (mine.best?.points ?? 0))
+    const later = theirs.updatedAt > mine.updatedAt ? theirs : mine
+    const next: QuizRecord = { attempts: Math.max(mine.attempts, theirs.attempts), best: theirBetter ? theirs.best : mine.best, passed: mine.passed || theirs.passed, wrong: later.wrong, updatedAt: later.updatedAt }
+    if (JSON.stringify(next) !== JSON.stringify(mine)) changed++
+    s[k] = next
+  }
+  if (changed) write(s)
+  return changed
+}
+
 /** A round in progress, kept so that leaving the page mid-quiz does not lose it. Only what is needed to rebuild it:
     the questions by id and the seed their options were shuffled with. Dropped after a day. */
 export type SavedRound = { seed: number; uids: string[]; revision: boolean; i: number; tally: unknown; answers: unknown[]; at: number }

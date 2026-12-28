@@ -12,6 +12,8 @@ const KINDS: SavedKind[] = ['pengajaran', 'dalil', 'tokoh']
 let rawCache: string | null | undefined
 let listCache: SavedItem[] = []
 
+const valid = (x: any): x is SavedItem => Boolean(x) && KINDS.includes(x.kind) && typeof x.slug === 'string' && typeof x.epId === 'string' && typeof x.id === 'string'
+
 function read(): SavedItem[] {
   let raw: string | null = null
   try {
@@ -23,9 +25,7 @@ function read(): SavedItem[] {
   rawCache = raw
   try {
     const v = raw ? JSON.parse(raw) : []
-    listCache = Array.isArray(v)
-      ? v.filter((x): x is SavedItem => x && KINDS.includes(x.kind) && typeof x.slug === 'string' && typeof x.epId === 'string' && typeof x.id === 'string')
-      : []
+    listCache = Array.isArray(v) ? v.filter(valid) : []
   } catch {
     listCache = []
   }
@@ -60,3 +60,17 @@ function subscribe(cb: () => void) {
 }
 
 export const useSaved = () => useSyncExternalStore(subscribe, read, () => [] as SavedItem[])
+
+/** Everything starred, for an export file. */
+export const getSaved = () => read()
+
+/** Adds the stars of an export file to the ones here; nothing is removed. Returns how many were new. */
+export function mergeSaved(incoming: unknown): number {
+  if (!Array.isArray(incoming)) return 0
+  const list = read()
+  const fresh = incoming.filter(valid).filter((x, i, all) => !isSaved(list, x) && all.findIndex((y) => same(y, x)) === i)
+  if (!fresh.length) return 0
+  const clean = fresh.map((x) => ({ kind: x.kind, slug: x.slug, epId: x.epId, id: x.id, savedAt: Number(x.savedAt) || Date.now() }))
+  write([...list, ...clean].sort((a, b) => b.savedAt - a.savedAt))
+  return fresh.length
+}
