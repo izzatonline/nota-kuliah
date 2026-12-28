@@ -1,16 +1,17 @@
 import { Star } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Button } from '@/components/ui/button'
+import { cn } from '@/lib/utils'
 import { useT } from '@/lib/i18n'
 import { useSaved } from '@/lib/saved'
 
 /** Header link to the Simpanan page with how many cards are starred. */
-export function SavedLink() {
+export function SavedLink({ className }: { className?: string }) {
   const { t } = useT()
   const n = useSaved().length
   const label = n ? `${t('nav.saved')} (${n})` : t('nav.saved')
   return (
-    <Button asChild variant="ghost" size="sm" className="relative shrink-0 max-sm:size-8 max-sm:p-0">
+    <Button asChild variant="ghost" size="sm" className={cn('relative shrink-0 max-sm:size-8 max-sm:p-0', className)}>
       <Link to="/simpanan" aria-label={label} title={label}>
         <Star className={n ? 'fill-gold text-gold' : undefined} />
         <span className="hidden sm:inline">{t('nav.saved')}</span>
