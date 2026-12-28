@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Heart, Home, Search, FileText, Trophy, Check, BookOpen, ArrowLeft } from 'lucide-react'
+import { Heart, Home, Search, Trophy, Check, BookOpen, ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { NKMark } from '@/components/brand'
 import {
@@ -13,6 +13,7 @@ import { episodeLabel } from '@/lib/episode-label'
 import { cn } from '@/lib/utils'
 import { epPath, fmt } from '@/lib/data'
 import { useT } from '@/lib/i18n'
+import { readState, useProgress } from '@/lib/progress'
 import { getRecord, quizKey } from '@/lib/quiz-progress'
 import type { Episode, SeriesIndex } from '@/lib/types'
 
@@ -40,6 +41,9 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
   }, [index, q, quizOnly])
 
   const withNotes = index.episodes.filter((e) => e.hasNotes).length
+  const progress = useProgress()
+  const stateOf = (e: Episode) => readState(progress[`${index.series.slug}/${e.id}`], e.duration)
+  const finished = index.episodes.filter((e) => stateOf(e).state === 'done').length
 
   return (
     <Sidebar collapsible="icon" className="border-sidebar-border">
@@ -55,7 +59,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
           <div className="rounded-lg border bg-card px-3 py-2 short:hidden">
             <p className="text-sm font-medium leading-snug">{index.series.title}</p>
             <p className="text-xs text-muted-foreground">
-              {index.series.speaker} · {t('sidebar.episodes', { n: index.episodes.length })} · {t('sidebar.withNotes', { n: withNotes })}
+              {index.series.speaker} · {finished > 0 ? t('progress.series', { done: finished, n: index.episodes.length }) : `${t('sidebar.episodes', { n: index.episodes.length })} · ${t('sidebar.withNotes', { n: withNotes })}`}
             </p>
           </div>
           {onOpenTimeline && (
@@ -101,6 +105,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
                 {eps.map((e) => {
                   const active = e.id === activeId
                   const label = `${episodeLabel(t, e.number, e.id)}: ${e.title}`
+                  const read = stateOf(e)
                   return (
                     <SidebarMenuItem key={e.id}>
                       <SidebarMenuButton
@@ -124,15 +129,22 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
                         </span>
                         <span className="min-w-0 flex-1 group-data-[collapsible=icon]:hidden">
                           <Clamp text={e.title} className={cn('line-clamp-2 whitespace-normal text-sm leading-snug', !e.hasNotes && !active && 'text-muted-foreground')} />
-                          <span className="mt-0.5 flex items-center gap-2 text-xs font-normal text-muted-foreground">
+                          <span className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-normal text-muted-foreground">
                             {e.duration ? fmt(e.duration) : ''}
                             {e.hasQuiz && <QuizBadge slug={index.series.slug} epId={e.id} />}
-                            {e.hasNotes && (
+                            {read.state === 'done' && (
                               <span className="inline-flex items-center gap-1 rounded bg-primary/10 px-1.5 py-px text-xs font-medium text-primary">
-                                <FileText className="size-3" /> {t('sidebar.notes')}
+                                <Check className="size-3" aria-hidden /> {t('progress.done')}
                               </span>
                             )}
+                            {read.state === 'started' && <span className="tabular-nums">{t('progress.pct', { n: read.pct })}</span>}
+                            {!e.hasNotes && <span>{t('sidebar.noNotes')}</span>}
                           </span>
+                          {read.state === 'started' && (
+                            <span aria-hidden className="mt-1.5 block h-1 overflow-hidden rounded-full bg-muted-foreground/20">
+                              <span className="block h-full rounded-full bg-primary" style={{ width: `${read.pct}%` }} />
+                            </span>
+                          )}
                         </span>
                       </SidebarMenuButton>
                       {quizOnly && (

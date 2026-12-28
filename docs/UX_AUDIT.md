@@ -170,7 +170,9 @@ notes error with a retry, and a link on the empty saved page.
 one shared header with a phone menu (section 1). The quiz page and the episode page keep their own top bars. 
 **Step 4 was done on 2026-12-28** (branch `feat/episode-tabs`): the open tab is in the address (`?tab=`), Kitab, Tokoh,
 Zaman sirah, Tempat and Istilah sit under one "Rujukan" tab (eleven tabs became seven), and wide screens open on
-Ringkasan. Steps 5 and 6 are open.
+Ringkasan. 
+**The first half of step 5 was done on 2026-12-28** (branch `feat/reading-progress`): the sidebar shows each episode's
+reading state in place of the "Nota" badge (4.1). The series page (4.2) and step 6 are open.
 
 1. **A day of small fixes:** text floor of 12 px and 44 px targets (5.1, 5.2), gold contrast (5.3), translated labels,
    error and empty states, hover on touch (6.3), quiz link (6.2), calm the timeline button (2.5).
