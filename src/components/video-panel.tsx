@@ -45,7 +45,7 @@ export function SeekBar({ duration }: { duration: number }) {
   }
   return (
     <div className="flex items-center gap-3">
-      <span className="w-11 shrink-0 text-right font-mono text-[11px] tabular-nums text-muted-foreground">{fmt(value)}</span>
+      <span className="w-11 shrink-0 text-right font-mono text-xs tabular-nums text-muted-foreground">{fmt(value)}</span>
       <input
         type="range"
         min={0}
@@ -59,7 +59,7 @@ export function SeekBar({ duration }: { duration: number }) {
         aria-label={t('seekBar')}
         className="nk-range min-w-0 flex-1"
       />
-      <span className="w-11 shrink-0 font-mono text-[11px] tabular-nums text-muted-foreground">{fmt(duration)}</span>
+      <span className="w-11 shrink-0 font-mono text-xs tabular-nums text-muted-foreground">{fmt(duration)}</span>
     </div>
   )
 }
@@ -88,7 +88,7 @@ export function NowPlaying({ notes, compact, onCompact, extra }: { notes: Notes;
           <ChevronLeft />
         </Button>
         <div className="min-w-0 flex-1">
-          <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
+          <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">
             {t('now')} · {idx + 1}/{notes.chapters.length}
           </p>
           <Clamp as="p" text={c.title} className="block truncate text-sm font-medium" />
@@ -151,7 +151,7 @@ export function ChapterList({ notes, className, titlesOnly }: { notes: Notes; cl
               i === active && 'bg-accent ring-1 ring-primary/30',
             )}
           >
-            <span className={cn('grid size-6 shrink-0 place-items-center rounded-full text-[11px] font-medium', !titlesOnly && 'mt-0.5', i === active ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground')}>
+            <span className={cn('grid size-6 shrink-0 place-items-center rounded-full text-xs font-medium', !titlesOnly && 'mt-0.5', i === active ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground')}>
               {i + 1}
             </span>
             <span className="min-w-0 flex-1">
@@ -173,7 +173,7 @@ export function ChapterScroll({ notes }: { notes: Notes }) {
   return (
     <ScrollArea className="min-h-0 flex-1">
       <div className="p-1.5 pb-4">
-        <p className="px-3 pb-2 text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('topics')}</p>
+        <p className="px-3 pb-2 text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('topics')}</p>
         <ChapterList notes={notes} titlesOnly />
       </div>
     </ScrollArea>

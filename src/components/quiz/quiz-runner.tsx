@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { ArrowRight, Check, ExternalLink, Flame, X } from 'lucide-react'
+import { ArrowRight, Check, Flame, Play, X } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { Button } from '@/components/ui/button'
-import { youtubeUrl } from '@/lib/data'
+import { epPath } from '@/lib/data'
 import { useT } from '@/lib/i18n'
 import {
   addResult, emptyTally, grade, mulberry32, passed, sample, show, shuffle, speedBonus,
@@ -24,6 +25,8 @@ type Props = {
   /** Play only this many questions, drawn evenly from the pool (the series quiz). All of them when omitted. */
   take?: number
   back: { to: string; label: string }
+  /** The series, so a question can link to its moment in the notes. */
+  slug: string
   /** Seconds allowed per question (Cabaran). The speed bonus applies only when this is set. */
   timed?: number
   /** Shown on the start screen, such as the mastery ring of the series quiz. */
@@ -34,7 +37,7 @@ type Round = { shown: Shown[]; seed: number; revision: boolean }
 type Answer = { ok: boolean; response: Response }
 
 /** Start screen, one question at a time with instant feedback, then the result. */
-export function QuizRunner({ storeKey, title, intro, pool, take, back, extra, timed }: Props) {
+export function QuizRunner({ storeKey, title, intro, pool, take, back, slug, extra, timed }: Props) {
   const { t } = useT()
   const [round, setRound] = useState<Round | null>(null)
   const [i, setI] = useState(0)
@@ -86,6 +89,7 @@ export function QuizRunner({ storeKey, title, intro, pool, take, back, extra, ti
         tally={tally}
         missed={round.shown.filter((_, n) => !answers[n]?.ok).map((s) => s.item)}
         back={back}
+        slug={slug}
         onRetryWrong={() => begin(round.shown.filter((_, n) => !answers[n]?.ok).map((s) => s.item), true)}
         onRetryAll={startAll}
       />
@@ -96,6 +100,7 @@ export function QuizRunner({ storeKey, title, intro, pool, take, back, extra, ti
     <Playing
       key={`${round.seed}:${i}`}
       shown={round.shown[i]}
+      slug={slug}
       n={i + 1}
       total={total}
       tally={tally}
@@ -113,9 +118,9 @@ export function QuizRunner({ storeKey, title, intro, pool, take, back, extra, ti
   )
 }
 
-type PlayingProps = { shown: Shown; n: number; total: number; tally: Tally; answer?: Answer; timed?: number; onAnswer: (r: Response | null, secondsLeft: number) => void; onNext: () => void; last: boolean }
+type PlayingProps = { shown: Shown; slug: string; n: number; total: number; tally: Tally; answer?: Answer; timed?: number; onAnswer: (r: Response | null, secondsLeft: number) => void; onNext: () => void; last: boolean }
 
-function Playing({ shown, n, total, tally, answer, timed, onAnswer, onNext, last }: PlayingProps) {
+function Playing({ shown, slug, n, total, tally, answer, timed, onAnswer, onNext, last }: PlayingProps) {
   const { t } = useT()
   const q = shown.item.q
   const locked = Boolean(answer)
@@ -176,9 +181,10 @@ function Playing({ shown, n, total, tally, answer, timed, onAnswer, onNext, last
               {answer.ok ? t('quiz.correct') : answer.response === null || answer.response === undefined ? t('quiz.timeUp') : t('quiz.wrong')}
             </p>
             <p className="text-sm leading-relaxed">{q.explain}</p>
-            <a className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline" href={youtubeUrl(shown.item.youtubeId, q.t)} target="_blank" rel="noreferrer">
-              <ExternalLink className="size-3.5" aria-hidden /> {t('quiz.watch')}
-            </a>
+{/* in a new tab: the round is not kept if this page is left */}
+            <Link className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline" to={`${epPath(slug, shown.item.epId)}?t=${Math.floor(q.t)}`} target="_blank">
+              <Play className="size-3.5 fill-current" aria-hidden /> {t('quiz.openPart')}
+            </Link>
           </div>
         )}
       </div>

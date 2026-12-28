@@ -14,7 +14,7 @@ export function SavedLink() {
       <Link to="/simpanan" aria-label={label} title={label}>
         <Star className={n ? 'fill-gold text-gold' : undefined} />
         <span className="hidden sm:inline">{t('nav.saved')}</span>
-        {n > 0 && <span className="rounded-full bg-gold-soft px-1.5 font-mono text-[11px] font-medium text-gold max-sm:absolute max-sm:-right-1 max-sm:-top-1 max-sm:px-1 max-sm:text-[10px]">{n}</span>}
+        {n > 0 && <span className="rounded-full bg-gold-soft px-1.5 font-mono text-xs font-medium text-gold max-sm:absolute max-sm:-right-1 max-sm:-top-1 max-sm:px-1">{n}</span>}
       </Link>
     </Button>
   )

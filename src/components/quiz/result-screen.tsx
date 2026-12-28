@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowLeft, Check, ExternalLink, RotateCcw, Share2, Sparkles } from 'lucide-react'
+import { ArrowLeft, Check, Play, RotateCcw, Share2, Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Button } from '@/components/ui/button'
-import { youtubeUrl } from '@/lib/data'
+import { epPath } from '@/lib/data'
 import { useT, type Key } from '@/lib/i18n'
 import { band, passed, type Item, type Tally } from '@/lib/quiz'
 import { copy } from '@/lib/share'
@@ -14,11 +14,12 @@ type Props = {
   tally: Tally
   missed: Item[]
   back: { to: string; label: string }
+  slug: string
   onRetryWrong: () => void
   onRetryAll: () => void
 }
 
-export function ResultScreen({ title, total, tally, missed, tally: { correct }, back, onRetryWrong, onRetryAll }: Props) {
+export function ResultScreen({ title, total, tally, missed, tally: { correct }, back, slug, onRetryWrong, onRetryAll }: Props) {
   const { t } = useT()
   const ok = passed(correct, total)
   const pct = total ? Math.round((correct / total) * 100) : 0
@@ -76,9 +77,9 @@ export function ResultScreen({ title, total, tally, missed, tally: { correct }, 
               <li key={m.uid} className="rounded-xl border bg-card p-4 text-sm">
                 <p className="font-medium leading-snug">{m.q.q}</p>
                 <p className="mt-2 leading-relaxed text-muted-foreground">{m.q.explain}</p>
-                <a className="mt-2 inline-flex items-center gap-1.5 font-medium text-primary hover:underline" href={youtubeUrl(m.youtubeId, m.q.t)} target="_blank" rel="noreferrer">
-                  <ExternalLink className="size-3.5" aria-hidden /> {t('quiz.watch')}
-                </a>
+                <Link className="mt-2 inline-flex items-center gap-1.5 font-medium text-primary hover:underline" to={`${epPath(slug, m.epId)}?t=${Math.floor(m.q.t)}`}>
+                  <Play className="size-3.5 fill-current" aria-hidden /> {t('quiz.openPart')}
+                </Link>
               </li>
             ))}
           </ul>

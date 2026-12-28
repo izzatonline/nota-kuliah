@@ -62,7 +62,7 @@ export function PersonPage() {
             <p className="text-xs leading-relaxed text-muted-foreground">{t('tokoh.note')}</p>
           </div>
           <section className="mt-8">
-            <p className="mb-1 text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('tokoh.mentioned', { n: found.person.mentions.length })}</p>
+            <p className="mb-1 text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('tokoh.mentioned', { n: found.person.mentions.length })}</p>
             <ul className="-mx-2">{found.person.mentions.map((m) => <PersonMentionRow key={`${m.slug}/${m.epId}/${m.person.id}`} m={m} />)}</ul>
           </section>
           {together.length > 0 && (

@@ -406,7 +406,7 @@ export function SirahTab({ notes }: { notes: Notes }) {
     <div className="space-y-6">
       <Card className="bg-gold-soft/60">
         <CardContent className="space-y-1.5 p-5">
-          <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-gold">{t('sirah.era')}</p>
+          <p className="text-xs font-medium uppercase tracking-[0.14em] text-gold">{t('sirah.era')}</p>
           <p className="text-lg font-semibold tracking-tight">{notes.sirah.era}</p>
           <p className="text-sm leading-relaxed text-muted-foreground">{notes.sirah.summary}</p>
         </CardContent>

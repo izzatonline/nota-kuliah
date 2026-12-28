@@ -115,7 +115,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
                       >
                         <span
                           className={cn(
-                            'mt-0.5 grid h-6 min-w-6 shrink-0 place-items-center rounded-md px-1 font-mono text-[11px] font-medium',
+                            'mt-0.5 grid h-6 min-w-6 shrink-0 place-items-center rounded-md px-1 font-mono text-xs font-medium',
                             'group-data-[collapsible=icon]:mt-0',
                             active ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground',
                           )}
@@ -128,7 +128,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
                             {e.duration ? fmt(e.duration) : ''}
                             {e.hasQuiz && <QuizBadge slug={index.series.slug} epId={e.id} />}
                             {e.hasNotes && (
-                              <span className="inline-flex items-center gap-1 rounded bg-primary/10 px-1.5 py-px text-[10px] font-medium text-primary">
+                              <span className="inline-flex items-center gap-1 rounded bg-primary/10 px-1.5 py-px text-xs font-medium text-primary">
                                 <FileText className="size-3" /> {t('sidebar.notes')}
                               </span>
                             )}
@@ -159,7 +159,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>
-        <p className="flex items-center gap-1.5 px-2 pb-1 text-[11px] text-muted-foreground group-data-[collapsible=icon]:hidden">
+        <p className="flex items-center gap-1.5 px-2 pb-1 text-xs text-muted-foreground group-data-[collapsible=icon]:hidden">
           <Heart className="size-3 fill-primary text-primary" /> {t('footer.title')}
         </p>
       </SidebarFooter>
@@ -173,7 +173,7 @@ function QuizBadge({ slug, epId }: { slug: string; epId: string }) {
   const { t } = useT()
   const rec = getRecord(quizKey(slug, epId))
   return (
-    <span className="inline-flex items-center gap-1 rounded bg-[hsl(var(--gold-soft))] px-1.5 py-px text-[10px] font-medium text-[hsl(var(--gold))]">
+    <span className="inline-flex items-center gap-1 rounded bg-[hsl(var(--gold-soft))] px-1.5 py-px text-xs font-medium text-[hsl(var(--gold))]">
       {rec?.passed ? <Check className="size-3" aria-hidden /> : <Trophy className="size-3" aria-hidden />}
       {rec?.best ? `${rec.best.correct}/${rec.best.total}` : t('quiz.badge')}
     </span>

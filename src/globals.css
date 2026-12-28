@@ -24,7 +24,7 @@
     --input: 120 10% 85%;
     --ring: 163 62% 28%;
     --radius: 0.65rem;
-    --gold: 38 70% 34%;
+    --gold: 38 72% 30%;
     --gold-soft: 42 70% 91%;
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -80,6 +80,15 @@
   }
 }
 
+/* On a touch screen a small button still takes a finger: its tap area grows to 44px without the button looking bigger.
+   In the components layer, so a button placed with `absolute` or `fixed` keeps its own position. */
+@layer components {
+  @media (pointer: coarse) {
+    .nk-tap { position: relative; }
+    .nk-tap::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(100%, 2.75rem); height: max(100%, 2.75rem); transform: translate(-50%, -50%); }
+  }
+}
+
 .font-arabic {
   font-family: "Amiri", "Noto Naskh Arabic", "Geeza Pro", serif;
 }
@@ -108,7 +117,8 @@
 .nk-range::-webkit-slider-thumb { -webkit-appearance: none; margin-top: -9px; width: 26px; height: 26px; border-radius: 9999px; background: hsl(var(--primary)); border: 3px solid hsl(var(--background)); box-shadow: 0 1px 4px rgb(0 0 0 / 0.35); }
 .nk-range::-moz-range-thumb { width: 20px; height: 20px; border-radius: 9999px; background: hsl(var(--primary)); border: 3px solid hsl(var(--background)); box-shadow: 0 1px 4px rgb(0 0 0 / 0.35); }
 
-/* The timeline button: a light runs around its border, with a soft glow behind it. */
+/* The timeline button: a light runs around its border, with a soft glow behind it. It turns three times when it appears,
+   then rests, so it does not pull the eye from the notes for the whole visit. */
 @property --nk-angle {
   syntax: '<angle>';
   initial-value: 0deg;
@@ -124,8 +134,10 @@
   z-index: -1;
   border-radius: inherit;
   background: conic-gradient(from var(--nk-angle), hsl(var(--border)) 0 55%, hsl(var(--gold)) 74%, hsl(45 100% 88%) 86%, hsl(var(--gold)) 94%, hsl(var(--border)) 100%);
-  animation: nk-spin 3.2s linear infinite;
+  animation: nk-spin 3.2s linear 3;
 }
+.nk-shine:hover::before, .nk-shine:hover::after,
+.nk-shine:focus-visible::before, .nk-shine:focus-visible::after { animation-iteration-count: infinite; }
 .nk-shine::before {
   padding: 2px;
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);

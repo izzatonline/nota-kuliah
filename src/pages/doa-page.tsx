@@ -138,7 +138,7 @@ function DuaCard({ dua }: { dua: Dua }) {
           <span className="ml-auto"><Status d={d} /></span>
         </div>
         <div className="border-t pt-3">
-          <p className="mb-1 text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
+          <p className="mb-1 text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">
             {t('doa.mentioned', { n: dua.mentions.length })}
           </p>
           <ul className="-mx-2">

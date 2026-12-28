@@ -239,7 +239,7 @@ export function TimelineDialog({ index, activeId, onSelect, onClose }: { index: 
                         >
                           <div className="sticky left-0 flex w-max max-w-[min(100%,20rem)] flex-col px-3 pt-3 short:pt-1">
                             <span className={cn('text-[13px] font-semibold leading-tight', INK)}>{p[lang]}</span>
-                            <span className="text-[11px] text-muted-foreground short:hidden">
+                            <span className="text-xs text-muted-foreground short:hidden">
                               {t('sidebar.episodes', { n: s.count })}
                               {s.years && ` · ${t('timeline.year', { y: s.years[0] })}${s.years[1] !== s.years[0] ? `–${s.years[1]}` : ''}`}
                             </span>
@@ -276,7 +276,7 @@ export function TimelineDialog({ index, activeId, onSelect, onClose }: { index: 
             )}
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t px-4 py-2.5 text-[11px] text-muted-foreground sm:px-6 short:py-1">
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t px-4 py-2.5 text-xs text-muted-foreground sm:px-6 short:py-1">
             <span className="short:hidden">{t('timeline.hint')}</span>
             <span>{t('timeline.disclaimer')}</span>
           </div>
@@ -325,10 +325,10 @@ function Node({ item, up, phase, birth, slug, current, latest, onGo }: { item: I
         style={{ left: x, ...(up ? { bottom: 'calc(50% + 28px)' } : { top: 'calc(50% + 28px)' }) }}
       >
         <span className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
-          <span className={cn('font-mono text-[11px] font-semibold', INK)}>{label}</span>
-          {current && <span className="rounded bg-primary px-1 text-[10px] font-medium leading-4 text-primary-foreground">{t('timeline.here')}</span>}
-          {!current && latest && <span className="rounded bg-[hsl(var(--gold-soft))] px-1 text-[10px] font-medium leading-4 text-[hsl(var(--gold))]">{t('timeline.latest')}</span>}
-          {!ep.hasNotes && <span className="text-[10px] text-muted-foreground">{t('timeline.noNotes')}</span>}
+          <span className={cn('font-mono text-xs font-semibold', INK)}>{label}</span>
+          {current && <span className="rounded bg-primary px-1 text-xs font-medium leading-4 text-primary-foreground">{t('timeline.here')}</span>}
+          {!current && latest && <span className="rounded bg-[hsl(var(--gold-soft))] px-1 text-xs font-medium leading-4 text-[hsl(var(--gold))]">{t('timeline.latest')}</span>}
+          {!ep.hasNotes && <span className="text-xs text-muted-foreground">{t('timeline.noNotes')}</span>}
         </span>
         <span className="line-clamp-3 text-[12.5px] font-medium leading-snug short:line-clamp-2 short:text-[11.5px]">{ep.title}</span>
         {(when || played) && (

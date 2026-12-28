@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { Link, Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import { Bell, BellOff, BookOpen, ExternalLink, ListOrdered, History, Landmark, MapPin, Languages, Lightbulb, Library, Network, ScrollText, Trophy, Users, type LucideIcon } from 'lucide-react'
+import { Bell, BellOff, BookOpen, ExternalLink, ListOrdered, History, Landmark, MapPin, Languages, Lightbulb, Library, Network, RotateCcw, ScrollText, Trophy, Users, type LucideIcon } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
@@ -160,7 +160,8 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
   const { t, lang } = useT()
   const epLabel = episodeLabel(t, episode.number, episode.id)
   const [notes, setNotes] = useState<Notes | null>(null)
-  const [error, setError] = useState('')
+  const [error, setError] = useState(false)
+  const [attempt, setAttempt] = useState(0) // raised by "Cuba lagi" to load the notes again
   const [tab, setTab] = useState<TabKey>('topik')
   const mount = useRef<HTMLDivElement>(null)
   const notesCol = useRef<HTMLDivElement>(null) // the scrolling notes column
@@ -312,8 +313,9 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
   }, [slug, episode.id])
 
   useEffect(() => {
-    loadNotes(slug, episode.id, lang).then(setNotes).catch((e) => setError(e.message))
-  }, [slug, episode.id, lang])
+    setError(false)
+    loadNotes(slug, episode.id, lang).then(setNotes).catch(() => setError(true))
+  }, [slug, episode.id, lang, attempt])
 
   useEffect(() => {
     document.title = `${episode.title} · Nota Kuliah`
@@ -399,7 +401,7 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
                       </span>
                       {t(`tab.${key}` as Key)}
                       {count && notes && (
-                        <span className="rounded-full bg-muted px-1.5 py-px text-[10px] font-medium tabular-nums text-muted-foreground group-data-[state=active]:bg-primary/10">
+                        <span className="rounded-full bg-muted px-1.5 py-px text-xs font-medium tabular-nums text-muted-foreground group-data-[state=active]:bg-primary/10">
                           {count(notes)}
                         </span>
                       )}
@@ -426,7 +428,12 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
                 </div>
               )}
               {lang === 'en' && notes && !notes.translated && <p className="mb-4 rounded-lg border border-gold/30 bg-gold-soft px-3 py-2 text-xs text-gold">{t('enNotice')}</p>}
-              {error && <p className="text-sm text-destructive">{error}</p>}
+              {error && !notes && (
+                <div role="alert" className="flex flex-col items-center gap-3 rounded-xl border border-dashed px-4 py-12 text-center">
+                  <p className="max-w-sm text-sm text-muted-foreground">{t('notes.loadError')}</p>
+                  <Button variant="outline" onClick={() => setAttempt((n) => n + 1)}><RotateCcw /> {t('retry')}</Button>
+                </div>
+              )}
               {!notes && !error && <NotesSkeleton />}
               {notes && (
                 <>

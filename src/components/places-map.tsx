@@ -10,7 +10,7 @@ const icon = (n: number, active: boolean) =>
     className: '',
     iconSize: [28, 28],
     iconAnchor: [14, 14],
-    html: `<span class="grid size-7 place-items-center rounded-full border-2 border-white font-mono text-[11px] font-semibold text-primary-foreground shadow-md transition-transform ${active ? 'scale-125 bg-gold ring-2 ring-gold/50' : 'bg-primary'}">${n}</span>`,
+    html: `<span class="grid size-7 place-items-center rounded-full border-2 border-white font-mono text-xs font-semibold text-primary-foreground shadow-md transition-transform ${active ? 'scale-125 bg-gold ring-2 ring-gold/50' : 'bg-primary'}">${n}</span>`,
   })
 
 /** A Leaflet map with one pin per place. The tiles come from OpenStreetMap; the pins are ours. */
@@ -31,7 +31,7 @@ export function PlacesMap({ pins, selected, onSelect, label, north, thin, classN
     L.control.scale({ imperial: false, position: 'bottomleft' }).addTo(m)
     const compass = new L.Control({ position: 'topright' })
     compass.onAdd = () => {
-      const el = L.DomUtil.create('div', 'rounded-md border bg-background/90 px-2 py-1 text-center text-[11px] font-semibold leading-tight text-foreground shadow-sm')
+      const el = L.DomUtil.create('div', 'rounded-md border bg-background/90 px-2 py-1 text-center text-xs font-semibold leading-tight text-foreground shadow-sm')
       el.innerHTML = `<span aria-hidden="true" class="block text-base leading-none">↑</span>${north}`
       return el
     }

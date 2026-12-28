@@ -73,7 +73,7 @@ function PlaceCard({ p, makkah, open, onToggle }: { p: PlaceEntry; makkah?: Plac
                 {t('places.source')} <ExternalLink className="size-3" aria-hidden />
               </a>
             )}
-            <p className="mb-1 text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('places.mentioned', { n: p.mentions.length })}</p>
+            <p className="mb-1 text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('places.mentioned', { n: p.mentions.length })}</p>
             <ul className="-mx-2">{p.mentions.map((m) => <MentionRow key={`${m.slug}/${m.epId}/${m.place.id}`} m={m} />)}</ul>
           </div>
         )}

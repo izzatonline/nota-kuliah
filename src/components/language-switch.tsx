@@ -14,7 +14,7 @@ export function LanguageSwitch() {
           key={l}
           onClick={() => setLang(l)}
           aria-pressed={lang === l}
-          className={cn('rounded-md px-2 py-1 transition-colors', lang === l ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground')}
+          className={cn('nk-tap rounded-md px-2 py-1.5 transition-colors', lang === l ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground')}
         >
           {l.toUpperCase()}
         </button>
