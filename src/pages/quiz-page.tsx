@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import { Link, Navigate, useParams } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
@@ -26,7 +26,6 @@ import type { SeriesIndex } from '@/lib/types'
 export function QuizPage() {
   const { t, lang } = useT()
   const { slug = '', epId } = useParams()
-  const navigate = useNavigate()
   const [index, setIndex] = useState<SeriesIndex | null>(null)
   const [pool, setPool] = useState<Item[] | null>(null)
   const [failed, setFailed] = useState(false)
@@ -78,7 +77,7 @@ export function QuizPage() {
 
   return (
     <SidebarProvider className="h-dvh min-h-0">
-      {index && <EpisodeSidebar index={index} activeId={epId ?? ''} quizOnly onSelect={(id) => navigate(`/${slug}/${id}/quiz`)} />}
+      {index && <EpisodeSidebar index={index} activeId={epId ?? ''} quizOnly />}
       <SidebarInset className="min-h-0 overflow-y-auto">
         <header className="sticky top-0 z-10 flex h-14 shrink-0 items-center gap-2 border-b bg-background/80 px-3 backdrop-blur sm:px-4">
           <SidebarTrigger className="-ml-1 shrink-0" />
@@ -106,7 +105,7 @@ export function QuizPage() {
           <TextSizeToggle />
           <ThemeToggle />
         </header>
-        <main className="mx-auto w-full max-w-xl flex-1 px-4 py-6 sm:py-10">
+        <div id="main" tabIndex={-1} className="mx-auto w-full max-w-xl flex-1 px-4 py-6 outline-none sm:py-10">
         <Button asChild variant="ghost" size="sm" className="-ml-2 mb-4 gap-1.5 text-muted-foreground">
           <Link to={back.to}><ArrowLeft aria-hidden /> {back.label}</Link>
         </Button>
@@ -144,7 +143,7 @@ export function QuizPage() {
             }
           />
         )}
-        </main>
+        </div>
         <CompactFooter />
       </SidebarInset>
     </SidebarProvider>

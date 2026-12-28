@@ -17,9 +17,9 @@ import { readState, useProgress } from '@/lib/progress'
 import { getRecord, quizKey } from '@/lib/quiz-progress'
 import type { Episode, SeriesIndex } from '@/lib/types'
 
-type Props = { index: SeriesIndex; activeId: string; onSelect: (id: string) => void; onOpenTimeline?: () => void; /** The quiz page lists only the episodes that have a quiz. */ quizOnly?: boolean }
+type Props = { index: SeriesIndex; activeId: string; onOpenTimeline?: () => void; /** The quiz page lists only the episodes that have a quiz, and each row opens that quiz. */ quizOnly?: boolean }
 
-export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quizOnly }: Props) {
+export function EpisodeSidebar({ index, activeId, onOpenTimeline, quizOnly }: Props) {
   const { t } = useT()
   const { setOpenMobile, state, isMobile } = useSidebar()
   // The row tooltip is only for the icon rail. Expanded, the title's own Clamp tooltip is inside the row, and two nested
@@ -109,15 +109,14 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
                   return (
                     <SidebarMenuItem key={e.id}>
                       <SidebarMenuButton
+                        asChild
                         isActive={active}
                         tooltip={railTooltips ? label : undefined}
                         data-active={active}
-                        onClick={() => {
-                          onSelect(e.id)
-                          setOpenMobile(false)
-                        }}
                         className={cn('h-auto items-start gap-3 py-2 group-data-[collapsible=icon]:!p-1', quizOnly && 'pr-8')}
                       >
+                        {/* a link, so an episode can be opened in a new tab or its address copied */}
+                        <Link to={quizOnly ? `${epPath(index.series.slug, e.id)}/quiz` : epPath(index.series.slug, e.id)} aria-current={active ? 'page' : undefined} onClick={() => setOpenMobile(false)}>
                         <span
                           className={cn(
                             'mt-0.5 grid h-6 min-w-6 shrink-0 place-items-center rounded-md px-1 font-mono text-xs font-medium',
@@ -146,6 +145,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
                             </span>
                           )}
                         </span>
+                        </Link>
                       </SidebarMenuButton>
                       {quizOnly && (
                         <SidebarMenuAction asChild showOnHover={false} className="top-2 group-data-[collapsible=icon]:hidden" title={t('quiz.openNotes', { title: e.title })}>

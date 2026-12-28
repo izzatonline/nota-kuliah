@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { Link, Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Bell, BellOff, BookOpen, ExternalLink, ListOrdered, History, Landmark, MapPin, Languages, Lightbulb, Library, LibraryBig, Network, RotateCcw, ScrollText, Trophy, Users, type LucideIcon } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
@@ -25,6 +25,7 @@ import { Clamp } from '@/components/clamp'
 import { ColumnResizer, DEFAULT_WIDTH } from '@/components/column-resizer'
 import { TIMELINE_SERIES } from '@/config'
 import { Toaster } from '@/components/ui/sonner'
+import { toast } from 'sonner'
 import { useMentionToasts, type Mention } from '@/components/mention-toasts'
 import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt, loadIndex, loadNotes, youtubeUrl } from '@/lib/data'
@@ -62,6 +63,10 @@ const ALL_TABS: TabKey[] = ['topik', 'ringkasan', 'dalil', 'pengajaran', 'peta',
 /** On a short screen the sidebar starts as the narrow rail, so the lecture gets the width. */
 /** The tabs whose cards can be linked to with `?i=tab:id`. */
 const ITEM_TABS: TabKey[] = ['topik', 'dalil', 'kitab', 'tokoh', 'tempat', 'pengajaran', 'istilah']
+
+/** A panel's name as a heading that only a screen reader meets: the visible name is on the tab, and without a heading
+    the page has nothing below its title to jump between. The cards' own headings come under it. */
+const PanelTitle = ({ children }: { children: ReactNode }) => <h2 className="sr-only">{children}</h2>
 
 function CollapseWhenShort() {
   const { setOpen } = useSidebar()
@@ -110,7 +115,7 @@ export function SeriesPage() {
   return (
     <SidebarProvider className="h-dvh min-h-0">
       <CollapseWhenShort />
-      <EpisodeSidebar index={index} activeId={episode.id} onSelect={select} onOpenTimeline={TIMELINE_SERIES.includes(slug) ? () => setTimeline(true) : undefined} />
+      <EpisodeSidebar index={index} activeId={episode.id} onOpenTimeline={TIMELINE_SERIES.includes(slug) ? () => setTimeline(true) : undefined} />
       <SidebarInset className="min-h-0 overflow-hidden">
         <header className="flex h-14 shrink-0 items-center gap-2 border-b bg-background/80 px-3 backdrop-blur @container short:h-11 sm:px-4">
           <SidebarTrigger className="-ml-1 shrink-0" />
@@ -236,13 +241,15 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
       return true
     }
   })
-  const toggleToasts = () =>
-    setToasts((on) => {
-      try {
-        localStorage.setItem('nk:toasts', on ? '0' : '1')
-      } catch {}
-      return !on
-    })
+  // A bell alone reads as "notifications from the site", so pressing it says what was switched and what it does.
+  const toggleToasts = () => {
+    const on = !toasts
+    try {
+      localStorage.setItem('nk:toasts', on ? '1' : '0')
+    } catch {}
+    setToasts(on)
+    toast(t(on ? 'mention.turnedOn' : 'mention.turnedOff'), { id: 'mention-toggle', description: on ? t('mention.hint') : undefined, duration: 5000 })
+  }
   // Tapping a toast opens the item's tab, then scrolls to it and flashes it (the card may not be mounted yet).
   const [focus, setFocus] = useState<{ tab: TabKey; id: string; n: number } | null>(null)
   const openMention = useCallback((m: Mention) => {
@@ -371,7 +378,7 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
                     onCompact={toggleCompact}
                     extra={
                       <>
-                        <Button variant="ghost" size="icon" className="size-9 text-muted-foreground" onClick={toggleToasts} aria-pressed={toasts} aria-label={t(toasts ? 'mention.off' : 'mention.on')} title={t(toasts ? 'mention.off' : 'mention.on')}>
+                        <Button variant="ghost" size="icon" className="size-9 text-muted-foreground" onClick={toggleToasts} aria-pressed={toasts} aria-label={t(toasts ? 'mention.off' : 'mention.on')} title={`${t(toasts ? 'mention.off' : 'mention.on')}. ${t('mention.hint')}`}>
                           {toasts ? <Bell /> : <BellOff />}
                         </Button>
                         <ShareMenu slug={slug} episodeId={episode.id} notes={notes} iconOnly />
@@ -390,7 +397,7 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
           </div>
 
           {/* notes column: title and tabs stay put, only the content scrolls */}
-          <Tabs value={top} onValueChange={(v) => setTab(v === 'rujukan' ? lastReference.current : (v as TabKey))} className="flex min-h-0 min-w-0 flex-1 flex-col">
+          <Tabs id="main" tabIndex={-1} value={top} onValueChange={(v) => setTab(v === 'rujukan' ? lastReference.current : (v as TabKey))} className="flex min-h-0 min-w-0 flex-1 flex-col outline-none">
             <div className={`shrink-0 bg-background pt-3 @3xl:pt-5 short:pt-2 ${gutter}`}>
               <div className="flex items-start gap-3 short:hidden">
                 <div className="min-w-0 flex-1">
@@ -399,8 +406,9 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
                     {notes?.speaker ?? 'Ustaz Azlan Shah NK'} · {series} · {epLabel}
                   </p>
                 </div>
-                <Button variant="ghost" size="icon" className="size-8 shrink-0" onClick={toggleToasts} aria-pressed={toasts} aria-label={t(toasts ? 'mention.off' : 'mention.on')} title={t(toasts ? 'mention.off' : 'mention.on')}>
+                <Button variant="outline" size="sm" className="shrink-0 gap-1.5 max-xl:px-2" onClick={toggleToasts} aria-pressed={toasts} aria-label={t(toasts ? 'mention.off' : 'mention.on')} title={`${t(toasts ? 'mention.off' : 'mention.on')}. ${t('mention.hint')}`}>
                   {toasts ? <Bell /> : <BellOff />}
+                  <span className="hidden xl:inline">{t('mention.label')}</span>
                 </Button>
                 {notes && <ShareMenu slug={slug} episodeId={episode.id} notes={notes} />}
               </div>
@@ -460,11 +468,12 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
               {!notes && !error && <NotesSkeleton />}
               {notes && (
                 <>
-                  <TabsContent value="topik" className="mt-0"><TopicsTab notes={notes} /></TabsContent>
-                  <TabsContent value="ringkasan" className="mt-0"><Overview notes={notes} go={setTab} /></TabsContent>
-                  <TabsContent value="dalil" className="mt-0"><DalilTab notes={notes} focusId={focus?.tab === 'dalil' ? focus.id : undefined} /></TabsContent>
-                  <TabsContent value="pengajaran" className="mt-0"><LessonsTab notes={notes} /></TabsContent>
+                  <TabsContent value="topik" className="mt-0"><PanelTitle>{t('tab.topik')}</PanelTitle><TopicsTab notes={notes} /></TabsContent>
+                  <TabsContent value="ringkasan" className="mt-0"><PanelTitle>{t('tab.ringkasan')}</PanelTitle><Overview notes={notes} go={setTab} /></TabsContent>
+                  <TabsContent value="dalil" className="mt-0"><PanelTitle>{t('tab.dalil')}</PanelTitle><DalilTab notes={notes} focusId={focus?.tab === 'dalil' ? focus.id : undefined} /></TabsContent>
+                  <TabsContent value="pengajaran" className="mt-0"><PanelTitle>{t('tab.pengajaran')}</PanelTitle><LessonsTab notes={notes} /></TabsContent>
                   <TabsContent value="rujukan" className="mt-0 space-y-4">
+                    <PanelTitle>{t('tab.rujukan')}: {t(`tab.${tab}` as Key)}</PanelTitle>
                     <div role="group" aria-label={t('tab.rujukan')} className="flex flex-wrap gap-2">
                       {references.map(({ key, Icon, count }) => (
                         <Button key={key} size="sm" variant={tab === key ? 'default' : 'outline'} aria-pressed={tab === key} onClick={() => setTab(key)} className="relative gap-1.5">
@@ -480,8 +489,8 @@ function Lecture({ slug, episode, series }: { slug: string; episode: Episode; se
                     {tab === 'tempat' && <PlacesTab notes={notes} />}
                     {tab === 'istilah' && <GlossaryTab notes={notes} />}
                   </TabsContent>
-                  <TabsContent value="peta" className="mt-0"><MindMap root={notes.mindmap} /></TabsContent>
-                  {episode.hasQuiz && <TabsContent value="kuiz" className="mt-0"><QuizCta slug={slug} episodeId={episode.id} /></TabsContent>}
+                  <TabsContent value="peta" className="mt-0"><PanelTitle>{t('tab.peta')}</PanelTitle><MindMap root={notes.mindmap} /></TabsContent>
+                  {episode.hasQuiz && <TabsContent value="kuiz" className="mt-0"><PanelTitle>{t('tab.kuiz')}</PanelTitle><QuizCta slug={slug} episodeId={episode.id} /></TabsContent>}
                 </>
               )}
               <p className="mt-10 border-t pt-4 text-xs leading-relaxed text-muted-foreground">{t('disclaimer')}</p>
