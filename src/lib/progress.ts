@@ -74,3 +74,30 @@ export function useProgress(): Record<string, Entry> {
   }, [])
   return eps
 }
+
+/** Everything remembered, for an export file. */
+export const getAllProgress = () => read()
+
+const KEY_SHAPE = /^[\w-]+\/[\w-]+$/ // `slug/ep`; also keeps out names such as `__proto__`
+
+/** Adds the progress of an export file to what is here. For each episode the later position wins and the furthest point
+    reached is kept, so importing never takes progress away. Returns how many episodes changed. */
+export function mergeProgress(incoming: unknown): number {
+  const inc = incoming as Partial<Store> | null
+  if (!inc || typeof inc !== 'object' || !inc.eps || typeof inc.eps !== 'object') return 0
+  const s = read()
+  const stamp = (st: Partial<Store>) => (st.last && st.eps?.[key(st.last.slug, st.last.ep)]?.updatedAt) || 0
+  const theirsIsLater = Boolean(inc.last && typeof inc.last.slug === 'string' && typeof inc.last.ep === 'string') && (!s.last || stamp(inc) > stamp(s))
+  let changed = 0
+  for (const [k, e] of Object.entries(inc.eps)) {
+    if (!KEY_SHAPE.test(k) || !e || typeof e.t !== 'number' || typeof e.updatedAt !== 'number') continue
+    const mine = s.eps[k]
+    const far = Math.max(e.max ?? e.t, mine ? (mine.max ?? mine.t) : 0)
+    const next: Entry = mine && mine.updatedAt >= e.updatedAt ? { ...mine, max: far } : { t: Math.floor(e.t), updatedAt: e.updatedAt, max: far }
+    if (!mine || next.t !== mine.t || next.max !== (mine.max ?? mine.t)) changed++
+    s.eps[k] = next
+  }
+  if (theirsIsLater) s.last = { slug: inc.last!.slug, ep: inc.last!.ep }
+  if (changed || theirsIsLater) write(s)
+  return changed
+}

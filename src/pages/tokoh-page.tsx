@@ -7,6 +7,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Skeleton } from '@/components/ui/skeleton'
 import { PageShell } from '@/components/page-shell'
+import { ScrollRow } from '@/components/scroll-tabs'
 import { PersonMentionRow } from '@/components/person-mention'
 import { useT } from '@/lib/i18n'
 import { byName, fold, letterOf, loadTokoh, matches } from '@/lib/tokoh'
@@ -16,7 +17,7 @@ import type { PersonEntry, PersonIndex } from '@/lib/types'
 function PersonCard({ p, groupTitle, open, onToggle }: { p: PersonEntry; groupTitle: string; open: boolean; onToggle: () => void }) {
   const { t } = useT()
   return (
-    <Card id={p.key} data-letter={letterOf(p.title)} className="scroll-mt-40 target:border-primary/60 target:shadow-[0_0_0_1px_hsl(var(--primary)/0.55)]">
+    <Card id={p.key} data-letter={letterOf(p.title)} className="scroll-mt-52 max-sm:scroll-mt-56 target:border-primary/60 target:shadow-[0_0_0_1px_hsl(var(--primary)/0.55)]">
       <CardContent className="p-0">
         <button
           onClick={onToggle}
@@ -113,16 +114,20 @@ export function TokohPage() {
               ))}
             </div>
             {letters.length > 1 && (
-              <nav aria-label={t('tokoh.jump')} className="-my-0.5 flex gap-0.5 overflow-x-auto py-0.5 text-xs [scrollbar-width:none]">
+              <nav aria-label={t('tokoh.jump')}>
+                <ScrollRow className="-my-0.5 py-0.5">
+                <div className="flex w-max gap-0.5 text-xs max-sm:gap-1 max-sm:text-sm">
                 {letters.map((l) => (
                   <button
                     key={l}
                     onClick={() => document.querySelector(`[data-letter="${l}"]`)?.scrollIntoView({ block: 'start' })}
-                    className="grid h-6 min-w-6 shrink-0 place-items-center rounded font-mono font-medium text-muted-foreground outline-none hover:bg-muted hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring"
+                    className="grid h-6 min-w-6 shrink-0 place-items-center rounded font-mono font-medium text-muted-foreground outline-none hover:bg-muted hover:text-foreground focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring max-sm:h-9 max-sm:min-w-9 max-sm:bg-muted/60"
                   >
                     {l}
                   </button>
                 ))}
+                </div>
+                </ScrollRow>
               </nav>
             )}
           </div>

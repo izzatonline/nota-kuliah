@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Play, Star } from 'lucide-react'
+import { Download, Play, Star, Upload } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
@@ -9,8 +9,51 @@ import { PageShell } from '@/components/page-shell'
 import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt, loadNotes } from '@/lib/data'
 import { useT } from '@/lib/i18n'
+import { MAX_BACKUP_BYTES, downloadBackup, restoreBackup } from '@/lib/backup'
 import { toggleSaved, useSaved, type SavedItem, type SavedKind } from '@/lib/saved'
 import type { Notes } from '@/lib/types'
+
+/** Export and import of one file, so a reader can carry their stars, progress and quiz scores to another device. */
+function Backup() {
+  const { t } = useT()
+  const input = useRef<HTMLInputElement>(null)
+  // said on the page itself (there are no toasts outside a lecture), and read out by a screen reader
+  const [note, setNote] = useState<{ text: string; bad?: boolean } | null>(null)
+
+  const onFile = async (file: File | undefined) => {
+    if (!file) return
+    const done = file.size <= MAX_BACKUP_BYTES ? restoreBackup(await file.text().catch(() => '')) : null
+    if (!done) setNote({ text: t('backup.bad'), bad: true })
+    else if (done.saved + done.episodes + done.quizzes === 0) setNote({ text: t('backup.nothing') })
+    else setNote({ text: `${t('backup.imported')}. ${t('backup.detail', done)}` })
+  }
+
+  return (
+    <section aria-labelledby="backup" className="mt-12 space-y-3 rounded-xl border bg-card p-4 sm:p-5">
+      <h2 id="backup" className="font-semibold tracking-tight">{t('backup.title')}</h2>
+      <p className="text-sm leading-relaxed text-muted-foreground">{t('backup.hint')}</p>
+      <div className="flex flex-wrap gap-2">
+        <Button variant="outline" className="gap-2" onClick={() => { downloadBackup(); setNote({ text: t('backup.exported') }) }}>
+          <Download aria-hidden /> {t('backup.export')}
+        </Button>
+        <Button variant="outline" className="gap-2" onClick={() => input.current?.click()}>
+          <Upload aria-hidden /> {t('backup.import')}
+        </Button>
+        <input
+          ref={input}
+          type="file"
+          accept="application/json,.json"
+          className="hidden"
+          onChange={(e) => {
+            void onFile(e.target.files?.[0])
+            e.target.value = '' // so the same file can be chosen again
+          }}
+        />
+      </div>
+      <p role="status" className={note?.bad ? 'text-sm text-destructive' : 'text-sm text-primary'}>{note?.text}</p>
+    </section>
+  )
+}
 
 type Row = { saved: SavedItem; title: string; line: string; t: number; badge?: string; epLabel: string }
 
@@ -123,6 +166,7 @@ export function SavedPage() {
           })}
         </div>
       )}
+      <Backup />
     </PageShell>
   )
 }

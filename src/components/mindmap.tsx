@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Card, CardContent } from '@/components/ui/card'
+import { ScrollRow } from '@/components/scroll-tabs'
 import { TimeLink } from '@/components/time-link'
 import { usePlayer } from '@/components/player-context'
 import { useT } from '@/lib/i18n'
@@ -78,7 +79,8 @@ export function MindMap({ root }: { root: MapNode }) {
     <div className="space-y-4">
       <p className="text-sm text-muted-foreground">{t('map.hint')}</p>
       <Card>
-        <CardContent className="overflow-x-auto p-3">
+        <CardContent className="p-3">
+          <ScrollRow>
           <svg viewBox={`-4 -4 ${WIDTH + 8} ${height + 8}`} className="block h-auto w-full min-w-[460px]" role="tree">
             {placed
               .filter((p) => p.parent)
@@ -134,6 +136,7 @@ export function MindMap({ root }: { root: MapNode }) {
               )
             })}
           </svg>
+          </ScrollRow>
         </CardContent>
       </Card>
       <Card>

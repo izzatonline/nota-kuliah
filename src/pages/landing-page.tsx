@@ -186,10 +186,10 @@ export function LandingPage() {
   const withTimeline = all?.find((s) => TIMELINE_SERIES.includes(s.series.slug))
 
   return (
-    <div className="min-h-dvh overflow-y-auto bg-background">
+    <div className="min-h-dvh overflow-x-clip bg-background">
       <SiteHeader />
 
-      <main>
+      <main id="main" tabIndex={-1} className="outline-none">
         {/* hero */}
         <section className="border-b bg-[radial-gradient(ellipse_at_85%_0%,hsl(var(--primary)/0.09),transparent_55%)]">
           <div className="mx-auto max-w-6xl space-y-8 px-4 py-8 sm:px-6 md:py-10">
