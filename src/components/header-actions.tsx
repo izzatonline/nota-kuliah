@@ -72,7 +72,7 @@ export function SearchButton({ onClick, label }: { onClick: () => void; label: s
     <Button variant="outline" size="sm" onClick={onClick} aria-label={label} className="shrink-0 gap-2 text-muted-foreground max-sm:size-8 max-sm:p-0">
       <Search />
       <span className="hidden lg:inline">{label}</span>
-      <kbd className="hidden rounded border bg-muted px-1.5 py-0.5 font-mono text-[10px] lg:inline">{shortcutLabel()}</kbd>
+      <kbd className="hidden rounded border bg-muted px-1.5 py-0.5 font-mono text-xs lg:inline">{shortcutLabel()}</kbd>
     </Button>
   )
 }

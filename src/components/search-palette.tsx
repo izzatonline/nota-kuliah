@@ -98,7 +98,7 @@ function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (o:
                 placeholder={t('search.placeholder')}
                 className="h-12 flex-1 bg-transparent text-base outline-none placeholder:text-muted-foreground md:text-sm"
               />
-              <kbd className="hidden rounded border bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground sm:block">Esc</kbd>
+              <kbd className="hidden rounded border bg-muted px-1.5 py-0.5 font-mono text-xs text-muted-foreground sm:block">Esc</kbd>
             </div>
             <Command.List className="max-h-[min(60vh,26rem)] overflow-y-auto p-2">
               {!q.trim() && <p className="px-3 py-8 text-center text-sm text-muted-foreground">{t('search.hint')}</p>}
@@ -109,7 +109,7 @@ function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (o:
                 <Command.Group
                   key={kind}
                   heading={t(`search.kind.${kind}` as Key)}
-                  className="[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:pt-2 [&_[cmdk-group-heading]]:text-[11px] [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-[0.14em] [&_[cmdk-group-heading]]:text-muted-foreground"
+                  className="[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:pt-2 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-[0.14em] [&_[cmdk-group-heading]]:text-muted-foreground"
                 >
                   {items.map((e) => (
                     <Result key={e.key} e={e} q={q} series={Object.keys(seriesTitles).length > 1 ? seriesTitles[e.slug] : undefined} onSelect={() => go(e)} />
@@ -140,7 +140,7 @@ function Result({ e, q, series, onSelect }: { e: Entry; q: string; series?: stri
         <span className="block truncate font-medium">{e.title}</span>
         {sub && <span className="block truncate text-xs text-muted-foreground">{sub}</span>}
       </span>
-      <span className="mt-0.5 shrink-0 text-right font-mono text-[11px] text-muted-foreground">
+      <span className="mt-0.5 shrink-0 text-right font-mono text-xs text-muted-foreground">
         {series && <span className="block font-sans">{series}</span>}
         {where}
       </span>

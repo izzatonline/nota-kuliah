@@ -58,7 +58,7 @@ export function DailyCard() {
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <Sun className="size-4 text-gold" aria-hidden />
-              <h2 id="daily" className="text-[11px] font-medium uppercase tracking-[0.14em] text-gold">{item.kind === 'dua' ? t('daily.dua') : t('daily.lesson')}</h2>
+              <h2 id="daily" className="text-xs font-medium uppercase tracking-[0.14em] text-gold">{item.kind === 'dua' ? t('daily.dua') : t('daily.lesson')}</h2>
               <Badge variant="secondary">{item.kind === 'dua' ? item.title : t('daily.fromLecture')}</Badge>
             </div>
             <div className="flex items-center gap-1">

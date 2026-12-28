@@ -76,12 +76,12 @@ function HeroPreview({ item }: { item: Item }) {
         </div>
         <CardContent className="space-y-3 p-4">
           <div className="space-y-2">
-            <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('now')}</p>
+            <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('now')}</p>
             {chapters.length ? (
               <ol className="space-y-1.5">
                 {chapters.map((c, i) => (
                   <li key={c.id} className={`flex items-center gap-3 rounded-lg px-3 py-2 text-sm ${i === 0 ? 'bg-accent ring-1 ring-primary/30' : 'text-muted-foreground'}`}>
-                    <span className={`grid size-5 place-items-center rounded-full text-[10px] ${i === 0 ? 'bg-primary text-primary-foreground' : 'bg-muted'}`}>{i + 3}</span>
+                    <span className={`grid size-5 place-items-center rounded-full text-xs ${i === 0 ? 'bg-primary text-primary-foreground' : 'bg-muted'}`}>{i + 3}</span>
                     <span className="truncate">{c.title}</span>
                     <span className="ml-auto font-mono text-xs">{fmt(c.start)}</span>
                   </li>
@@ -128,7 +128,7 @@ function ContinueCard({ all }: { all: SeriesIndex[] }) {
       <span aria-hidden className="absolute inset-y-0 left-0 w-1 bg-primary" />
       <div className="grid size-10 shrink-0 place-items-center rounded-lg bg-primary/10 text-primary"><History className="size-5" /></div>
       <div className="min-w-0 flex-1">
-        <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('resume.last')}</p>
+        <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">{t('resume.last')}</p>
         <p className="truncate text-sm font-semibold tracking-tight sm:text-base">
           {episodeLabel(t, ep.number, ep.id)}: {ep.title}
         </p>

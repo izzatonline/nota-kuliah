@@ -16,13 +16,13 @@ export function SaveButton({ kind, id, slug: slugProp, epId: epProp }: { kind: S
     <Button
       variant="ghost"
       size="icon"
-      className="size-7 shrink-0 text-muted-foreground"
+      className="size-8 shrink-0 text-muted-foreground"
       aria-pressed={saved}
       aria-label={saved ? t('saved.remove') : t('saved.add')}
       title={saved ? t('saved.remove') : t('saved.add')}
       onClick={() => toggleSaved({ kind, slug, epId, id })}
     >
-      <Star className={cn('size-3.5', saved && 'fill-gold text-gold')} />
+      <Star className={cn('size-4', saved && 'fill-gold text-gold')} />
     </Button>
   )
 }

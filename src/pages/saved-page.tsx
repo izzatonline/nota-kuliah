@@ -73,7 +73,8 @@ export function SavedPage() {
         <div className="mt-12 flex flex-col items-center gap-3 rounded-xl border border-dashed py-14 text-center">
           <Star className="size-8 text-muted-foreground" aria-hidden />
           <p className="font-medium">{t('saved.empty')}</p>
-          <p className="max-w-sm text-sm text-muted-foreground">{t('saved.emptyHint')}</p>
+          <p className="max-w-sm px-4 text-sm text-muted-foreground">{t('saved.emptyHint')}</p>
+          <Button asChild variant="outline" className="mt-2"><Link to="/">{t('backHome')}</Link></Button>
         </div>
       ) : loading ? (
         <div className="mt-8 space-y-3">{[0, 1, 2].map((i) => <Skeleton key={i} className="h-24 w-full rounded-xl" />)}</div>

@@ -31,8 +31,8 @@ export function ItemShare({ item, slug: slugProp, epId: epProp }: { item: ShareI
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon" className="size-7 shrink-0 text-muted-foreground" aria-label={t('share.item')} title={t('share.item')}>
-          {copied ? <Check className="size-3.5 text-primary" /> : <Share2 className="size-3.5" />}
+        <Button variant="ghost" size="icon" className="size-8 shrink-0 text-muted-foreground" aria-label={t('share.item')} title={t('share.item')}>
+          {copied ? <Check className="size-4 text-primary" /> : <Share2 className="size-4" />}
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-56">

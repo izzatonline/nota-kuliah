@@ -60,7 +60,7 @@ function BookCard({ b, groupTitle, open, onToggle, suggested }: { b: BookEntry; 
         </button>
         {open && (
           <div className="border-t px-4 pb-3 pt-2">
-            <p className="mb-1 text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
+            <p className="mb-1 text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">
               {suggested ? t('kitab.suggestedIn', { n: b.mentions.length }) : t('kitab.mentioned', { n: b.mentions.length })}
             </p>
             <ul className="-mx-2">{b.mentions.map((m) => <MentionRow key={`${m.slug}/${m.epId}/${m.book.id}`} m={m} />)}</ul>

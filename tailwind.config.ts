@@ -5,6 +5,8 @@ import containerQueries from "@tailwindcss/container-queries";
 
 export default {
   darkMode: ["class"],
+  // A tap leaves `:hover` on, which made an answer look chosen before it was. Hover styles only where a pointer can hover.
+  future: { hoverOnlyWhenSupported: true },
   content: ["./index.html", "./src/**/*.{ts,tsx}"],
   theme: {
   	extend: {
