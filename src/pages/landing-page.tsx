@@ -1,19 +1,14 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
-import { ArrowRight, BookMarked, BookOpenCheck, Clock, Eye, FileText, HandHeart, Headphones, History, Languages, Library, MapPin, Play, Users } from 'lucide-react'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
+import { ArrowRight, BookOpenCheck, Clock, Eye, Headphones, History, Play, Trophy, Users } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { Skeleton } from '@/components/ui/skeleton'
-import { BrandLink } from '@/components/brand'
-import { LanguageSwitch } from '@/components/language-switch'
 import { TimelineButton, TimelineDialog } from '@/components/sirah-timeline'
+import { NAV, SERIES_HASH, SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { ThemeToggle } from '@/components/theme'
 import { DailyCard } from '@/components/daily-card'
-import { SavedLink } from '@/components/saved-link'
-import { SearchButton } from '@/components/header-actions'
-import { useSearch } from '@/components/search-palette'
 import { TIMELINE_SERIES } from '@/config'
 import { episodeLabel } from '@/lib/episode-label'
 import { epPath, fmt, loadAllSeries, loadNotes } from '@/lib/data'
@@ -23,7 +18,7 @@ import type { Episode, Notes, SeriesIndex } from '@/lib/types'
 
 type Item = { ep: Episode; series: SeriesIndex['series'] }
 
-function EpisodeCard({ item, badge }: { item: Item; badge?: string }) {
+function EpisodeCard({ item }: { item: Item }) {
   const { t, lang } = useT()
   const { ep, series } = item
   const views = ep.views ? new Intl.NumberFormat(lang, { notation: 'compact' }).format(ep.views) : null
@@ -35,13 +30,7 @@ function EpisodeCard({ item, badge }: { item: Item; badge?: string }) {
             <span className="rounded-md bg-muted px-2 py-0.5 font-mono text-xs text-muted-foreground">
               {episodeLabel(t, ep.number, ep.id)}
             </span>
-            {badge ? (
-              <Badge>{badge}</Badge>
-            ) : ep.hasNotes ? (
-              <Badge variant="secondary" className="gap-1 text-primary"><FileText className="size-3" /> {t('featured.hasNotes')}</Badge>
-            ) : (
-              <Badge variant="outline" className="text-muted-foreground">{t('featured.soon')}</Badge>
-            )}
+            <span className="truncate text-xs text-muted-foreground">{series.title}</span>
           </div>
           <p className="text-base font-semibold leading-snug tracking-tight">{ep.title}</p>
           <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-2 text-xs text-muted-foreground">
@@ -108,17 +97,22 @@ function HeroPreview({ item }: { item: Item }) {
 }
 
 
-/** Shown only when this browser has opened an episode before. */
-function ContinueCard({ all }: { all: SeriesIndex[] }) {
-  const { t } = useT()
-  const last = useMemo(() => getLast(), [])
-  const found = useMemo(() => {
-    if (!last) return null
+type Found = { series: SeriesIndex['series']; ep: Episode } | null
+
+/** The episode this browser opened last, if it still has notes. */
+function useLastOpened(all: SeriesIndex[] | null): Found {
+  return useMemo(() => {
+    const last = getLast()
+    if (!all || !last) return null
     const s = all.find((x) => x.series.slug === last.slug)
     const ep = s?.episodes.find((e) => e.id === last.ep && e.hasNotes)
     return s && ep ? { series: s.series, ep } : null
-  }, [all, last])
-  if (!found) return null
+  }, [all])
+}
+
+/** Shown only when this browser has opened an episode before. */
+function ContinueCard({ found }: { found: NonNullable<Found> }) {
+  const { t } = useT()
   const { series, ep } = found
   const saved = getProgress(series.slug, ep.id)
   const started = Boolean(saved && saved.t > 20)
@@ -150,10 +144,15 @@ function ContinueCard({ all }: { all: SeriesIndex[] }) {
   )
 }
 
+/** The text of each collection card, by the page it opens. */
+const COLLECTION: Record<string, 'doa' | 'tokoh' | 'kitab' | 'ayat' | 'istilah' | 'places'> = {
+  '/doa': 'doa', '/tokoh': 'tokoh', '/kitab': 'kitab', '/ayat': 'ayat', '/istilah': 'istilah', '/tempat': 'places',
+}
+
 export function LandingPage() {
-  const { open } = useSearch()
   const { t, lang } = useT()
   const navigate = useNavigate()
+  const { hash, key } = useLocation()
   const [all, setAll] = useState<SeriesIndex[] | null>(null)
   const [timeline, setTimeline] = useState(false)
   useEffect(() => {
@@ -161,114 +160,126 @@ export function LandingPage() {
     loadAllSeries().then(setAll).catch(() => setAll([]))
   }, [])
 
+  // The series list arrives after the page, so a link to `/#series` is followed here, once the list is in.
+  useEffect(() => {
+    if (!all || hash !== '#series') return
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    document.getElementById('series')?.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' })
+  }, [all, hash, key])
+
   const { latest, popular } = useMemo(() => {
     const items: Item[] = (all ?? []).flatMap((s) => s.episodes.map((ep) => ({ ep, series: s.series })))
-    const latest = items.filter((i) => i.ep.hasNotes).sort((a, b) => (b.ep.notesAddedAt ?? '').localeCompare(a.ep.notesAddedAt ?? ''))[0]
+    const latest = items.filter((i) => i.ep.hasNotes).sort((a, b) => (b.ep.notesAddedAt ?? '').localeCompare(a.ep.notesAddedAt ?? '')).slice(0, 3)
     const popular = items.filter((i) => i.ep.views).sort((a, b) => (b.ep.views ?? 0) - (a.ep.views ?? 0)).slice(0, 3)
     return { latest, popular }
   }, [all])
+  const newest = latest[0]
+  const lastOpened = useLastOpened(all)
 
   const why = [
     { Icon: Headphones, k: 'why.1' },
     { Icon: Users, k: 'why.2' },
     { Icon: BookOpenCheck, k: 'why.3' },
   ] as const
-  // With one series the browse buttons open it; with several they scroll to the series list.
-  const browseTo = all && all.length === 1 ? `/${all[0].series.slug}` : '#series'
+  // With one series the browse buttons open it; with several they go to the series list.
+  const browseTo = all && all.length === 1 ? `/${all[0].series.slug}` : SERIES_HASH
   const withTimeline = all?.find((s) => TIMELINE_SERIES.includes(s.series.slug))
 
   return (
     <div className="min-h-dvh overflow-y-auto bg-background">
-      <header className="sticky top-0 z-30 border-b bg-background/80 backdrop-blur">
-        <div className="mx-auto flex h-14 max-w-6xl items-center gap-1 px-4 sm:gap-2 sm:px-6">
-          <BrandLink className="shrink-0" />
-          <div className="flex-1" />
-          {all && all.length > 0 && (
-            <Button asChild variant="ghost" size="sm" className="hidden md:inline-flex">
-              {browseTo === '#series' ? <a href="#series">{t('nav.episodes')}</a> : <Link to={browseTo}>{t('nav.episodes')}</Link>}
-            </Button>
-          )}
-          <Button asChild variant="ghost" size="sm" className="hidden md:inline-flex">
-            <Link to="/doa">{t('nav.doa')}</Link>
-          </Button>
-          <Button asChild variant="ghost" size="sm" className="hidden md:inline-flex">
-            <Link to="/tokoh">{t('nav.tokoh')}</Link>
-          </Button>
-          <Button asChild variant="ghost" size="sm" className="hidden md:inline-flex">
-            <Link to="/kitab">{t('nav.kitab')}</Link>
-          </Button>
-          <Button asChild variant="ghost" size="sm" className="hidden lg:inline-flex">
-            <Link to="/ayat">{t('nav.ayat')}</Link>
-          </Button>
-          <Button asChild variant="ghost" size="sm" className="hidden lg:inline-flex">
-            <Link to="/istilah">{t('nav.istilah')}</Link>
-          </Button>
-          <Button asChild variant="ghost" size="sm" className="hidden xl:inline-flex">
-            <Link to="/tempat">{t('nav.tempat')}</Link>
-          </Button>
-          <SearchButton onClick={open} label={t('search.button')} />
-          <SavedLink />
-          <LanguageSwitch />
-          <ThemeToggle />
-        </div>
-      </header>
+      <SiteHeader />
 
       <main>
         {/* hero */}
         <section className="border-b bg-[radial-gradient(ellipse_at_85%_0%,hsl(var(--primary)/0.09),transparent_55%)]">
           <div className="mx-auto max-w-6xl space-y-8 px-4 py-8 sm:px-6 md:py-10">
-            {all && <ContinueCard all={all} />}
+            {lastOpened && <ContinueCard found={lastOpened} />}
             <div className="grid items-center gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:gap-12">
               <div className="space-y-4">
                 <Badge variant="secondary" className="px-2.5 py-0.5 text-xs text-primary">{t('hero.badge')}</Badge>
                 <h1 className="text-3xl font-semibold leading-[1.12] tracking-tight sm:text-4xl lg:text-[2.6rem]">{t('hero.title')}</h1>
                 <p className="max-w-xl text-[15px] leading-relaxed text-muted-foreground">{t('hero.lede')}</p>
                 <div className="flex flex-wrap gap-3 pt-1">
-                  {latest && (
-                    <Button asChild>
-                      <Link to={epPath(latest.series.slug, latest.ep.id)}>{t('hero.cta.start')} <ArrowRight /></Link>
+                  {newest && (
+                    // a returning visitor already has "continue" above as the main action
+                    <Button asChild variant={lastOpened ? 'outline' : 'default'}>
+                      <Link to={epPath(newest.series.slug, newest.ep.id)}>{t('hero.cta.start')} <ArrowRight /></Link>
                     </Button>
                   )}
                   {all && all.length > 0 && (
                     <Button asChild variant="outline">
-                      {browseTo === '#series' ? <a href="#series">{t('hero.cta.browse')}</a> : <Link to={browseTo}>{t('hero.cta.browse')}</Link>}
+                      <Link to={browseTo}>{t('hero.cta.browse')}</Link>
                     </Button>
                   )}
                   {withTimeline && <TimelineButton onClick={() => setTimeline(true)} className="h-10" />}
                 </div>
               </div>
-              {latest && <div className="hidden lg:block"><HeroPreview item={latest} /></div>}
+              {newest && <div className="hidden lg:block"><HeroPreview item={newest} /></div>}
             </div>
           </div>
         </section>
 
         <DailyCard />
 
-        {/* why */}
-        <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-          <h2 className="mb-6 text-2xl font-semibold tracking-tight">{t('why.title')}</h2>
-          <div className="grid gap-4 md:grid-cols-3">
-            {why.map(({ Icon, k }) => (
-              <Card key={k}>
-                <CardContent className="space-y-3 p-6">
-                  <div className="grid size-10 place-items-center rounded-lg bg-primary/10 text-primary"><Icon className="size-5" /></div>
-                  <p className="font-semibold tracking-tight">{t(`${k}.title` as 'why.1.title')}</p>
-                  <p className="text-sm leading-relaxed text-muted-foreground">{t(`${k}.body` as 'why.1.body')}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </section>
+        {/* series: what most visitors come back for, so it sits above everything else */}
+        {!all && (
+          <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+            <Skeleton className="mb-5 h-8 w-48" />
+            <div role="status" className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              <span className="sr-only">{t('loading')}</span>
+              {[0, 1, 2].map((i) => (
+                <Card key={i} aria-hidden>
+                  <CardContent className="space-y-3 p-6">
+                    <Skeleton className="h-6 w-2/3" />
+                    <Skeleton className="h-4 w-1/2" />
+                    <Skeleton className="h-4 w-full" />
+                    <Skeleton className="h-4 w-4/5" />
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </section>
+        )}
+        {all && all.length > 0 && (
+          <section id="series" className="mx-auto max-w-6xl scroll-mt-16 px-4 py-12 sm:px-6">
+            <h2 className="mb-5 text-2xl font-semibold tracking-tight">{t('series.title')}</h2>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {all.map((s) => {
+                const quizzes = s.episodes.filter((e) => e.hasQuiz).length
+                return (
+                  // the whole card opens the series (the title's link is stretched over it); the quiz link sits above that
+                  <Card key={s.series.slug} className="group relative h-full transition-all focus-within:ring-2 focus-within:ring-ring hover:border-primary/40 hover:shadow-md">
+                    <CardContent className="flex h-full flex-col gap-2 p-6">
+                      <h3 className="text-lg font-semibold tracking-tight">
+                        <Link to={`/${s.series.slug}`} className="outline-none after:absolute after:inset-0 after:rounded-xl">{s.series.title}</Link>
+                      </h3>
+                      <p className="text-sm text-muted-foreground">{s.series.speaker} · {t('sidebar.episodes', { n: s.episodes.length })} · {t('sidebar.withNotes', { n: s.episodes.filter((e) => e.hasNotes).length })}</p>
+                      <p className="text-sm leading-relaxed text-muted-foreground">{s.series.description[lang]}</p>
+                      <div className="mt-auto flex flex-wrap items-center justify-between gap-x-4 gap-y-2 pt-2">
+                        <span aria-hidden className="inline-flex items-center gap-1 text-sm font-medium text-primary">{t('series.open')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" /></span>
+                        {quizzes > 0 && (
+                          <Link to={`/${s.series.slug}/quiz`} className="relative z-10 inline-flex h-9 items-center gap-1.5 rounded-md border bg-background px-3 text-sm font-medium outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring">
+                            <Trophy className="size-4 text-gold" aria-hidden /> {t('quiz.card')}
+                          </Link>
+                        )}
+                      </div>
+                    </CardContent>
+                  </Card>
+                )
+              })}
+            </div>
+          </section>
+        )}
 
         {/* featured */}
-        {(latest || popular.length > 0) && (
+        {(latest.length > 0 || popular.length > 0) && (
           <section className="border-y bg-muted/40">
             <div className="mx-auto max-w-6xl space-y-10 px-4 py-12 sm:px-6">
-              {latest && (
+              {latest.length > 0 && (
                 <div>
                   <h2 className="mb-5 text-2xl font-semibold tracking-tight">{t('featured.latest')}</h2>
                   <div className="grid gap-4 md:grid-cols-3">
-                    <EpisodeCard item={latest} badge={t('featured.latest')} />
+                    {latest.map((i) => <EpisodeCard key={`${i.series.slug}/${i.ep.id}`} item={i} />)}
                   </div>
                 </div>
               )}
@@ -285,108 +296,46 @@ export function LandingPage() {
           </section>
         )}
 
-        {/* duas and people */}
-        <section className="mx-auto grid max-w-6xl gap-4 px-4 pt-12 sm:px-6 md:grid-cols-2 lg:grid-cols-3">
-          <Link to="/doa" className="group flex flex-col gap-4 rounded-xl border bg-card p-5 outline-none transition-all hover:border-primary/40 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring sm:flex-row sm:items-center lg:flex-col lg:items-start">
-            <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-gold-soft text-gold"><HandHeart className="size-5" /></div>
-            <div className="min-w-0 flex-1">
-              <p className="font-semibold tracking-tight">{t('doa.card.title')}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">{t('doa.card.body')}</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-sm font-medium text-primary">
-              {t('doa.card.cta')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-            </span>
-          </Link>
-          <Link to="/tokoh" className="group flex flex-col gap-4 rounded-xl border bg-card p-5 outline-none transition-all hover:border-primary/40 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring sm:flex-row sm:items-center lg:flex-col lg:items-start">
-            <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-gold-soft text-gold"><Users className="size-5" /></div>
-            <div className="min-w-0 flex-1">
-              <p className="font-semibold tracking-tight">{t('tokoh.card.title')}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">{t('tokoh.card.body')}</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-sm font-medium text-primary">
-              {t('tokoh.card.cta')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-            </span>
-          </Link>
-          <Link to="/kitab" className="group flex flex-col gap-4 rounded-xl border bg-card p-5 outline-none transition-all hover:border-primary/40 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring sm:flex-row sm:items-center lg:flex-col lg:items-start">
-            <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-gold-soft text-gold"><Library className="size-5" /></div>
-            <div className="min-w-0 flex-1">
-              <p className="font-semibold tracking-tight">{t('kitab.card.title')}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">{t('kitab.card.body')}</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-sm font-medium text-primary">
-              {t('kitab.card.cta')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-            </span>
-          </Link>
-          <Link to="/ayat" className="group flex flex-col gap-4 rounded-xl border bg-card p-5 outline-none transition-all hover:border-primary/40 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring sm:flex-row sm:items-center lg:flex-col lg:items-start">
-            <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-gold-soft text-gold"><BookMarked className="size-5" /></div>
-            <div className="min-w-0 flex-1">
-              <p className="font-semibold tracking-tight">{t('ayat.card.title')}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">{t('ayat.card.body')}</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-sm font-medium text-primary">
-              {t('ayat.card.cta')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-            </span>
-          </Link>
-          <Link to="/istilah" className="group flex flex-col gap-4 rounded-xl border bg-card p-5 outline-none transition-all hover:border-primary/40 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring sm:flex-row sm:items-center lg:flex-col lg:items-start">
-            <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-gold-soft text-gold"><Languages className="size-5" /></div>
-            <div className="min-w-0 flex-1">
-              <p className="font-semibold tracking-tight">{t('istilah.card.title')}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">{t('istilah.card.body')}</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-sm font-medium text-primary">
-              {t('istilah.card.cta')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-            </span>
-          </Link>
-          <Link to="/tempat" className="group flex flex-col gap-4 rounded-xl border bg-card p-5 outline-none transition-all hover:border-primary/40 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring sm:flex-row sm:items-center lg:flex-col lg:items-start">
-            <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-gold-soft text-gold"><MapPin className="size-5" /></div>
-            <div className="min-w-0 flex-1">
-              <p className="font-semibold tracking-tight">{t('places.card.title')}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">{t('places.card.body')}</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-sm font-medium text-primary">
-              {t('places.card.cta')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-            </span>
-          </Link>
+        {/* collections */}
+        <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+          <h2 className="text-2xl font-semibold tracking-tight">{t('collections.title')}</h2>
+          <p className="mb-5 mt-1 text-sm text-muted-foreground">{t('collections.hint')}</p>
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {NAV.filter(({ to }) => to in COLLECTION).map(({ to, Icon }) => {
+              const k = COLLECTION[to]
+              return (
+                <Link key={to} to={to} className="group flex flex-col gap-4 rounded-xl border bg-card p-5 outline-none transition-all hover:border-primary/40 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring sm:flex-row sm:items-center lg:flex-col lg:items-start">
+                  <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-gold-soft text-gold"><Icon className="size-5" /></div>
+                  <div className="min-w-0 flex-1">
+                    <p className="font-semibold tracking-tight">{t(`${k}.card.title`)}</p>
+                    <p className="text-sm leading-relaxed text-muted-foreground">{t(`${k}.card.body`)}</p>
+                  </div>
+                  <span className="inline-flex items-center gap-1 text-sm font-medium text-primary">
+                    {t(`${k}.card.cta`)} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                </Link>
+              )
+            })}
+          </div>
         </section>
 
-        {/* series */}
-        {!all && (
-          <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-            <Skeleton className="mb-5 h-8 w-48" />
-            <div role="status" className="grid gap-4 md:grid-cols-2">
-              <span className="sr-only">{t('loading')}</span>
-              {[0, 1].map((i) => (
-                <Card key={i} aria-hidden>
+        {/* why: for a first visit, so it comes last */}
+        <section className="border-t">
+          <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+            <h2 className="mb-6 text-2xl font-semibold tracking-tight">{t('why.title')}</h2>
+            <div className="grid gap-4 md:grid-cols-3">
+              {why.map(({ Icon, k }) => (
+                <Card key={k}>
                   <CardContent className="space-y-3 p-6">
-                    <Skeleton className="h-6 w-2/3" />
-                    <Skeleton className="h-4 w-1/2" />
-                    <Skeleton className="h-4 w-full" />
-                    <Skeleton className="h-4 w-4/5" />
+                    <div className="grid size-10 place-items-center rounded-lg bg-primary/10 text-primary"><Icon className="size-5" /></div>
+                    <p className="font-semibold tracking-tight">{t(`${k}.title` as 'why.1.title')}</p>
+                    <p className="text-sm leading-relaxed text-muted-foreground">{t(`${k}.body` as 'why.1.body')}</p>
                   </CardContent>
                 </Card>
               ))}
             </div>
-          </section>
-        )}
-        {all && all.length > 0 && (
-          <section id="series" className="mx-auto max-w-6xl scroll-mt-16 px-4 py-12 sm:px-6">
-            <h2 className="mb-5 text-2xl font-semibold tracking-tight">{t('series.title')}</h2>
-            <div className="grid gap-4 md:grid-cols-2">
-              {all.map((s) => (
-                <Link key={s.series.slug} to={`/${s.series.slug}`} className="group block rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-ring">
-                  <Card className="h-full transition-all group-hover:border-primary/40 group-hover:shadow-md">
-                    <CardContent className="flex h-full flex-col gap-2 p-6">
-                      <p className="text-lg font-semibold tracking-tight">{s.series.title}</p>
-                      <p className="text-sm text-muted-foreground">{s.series.speaker} · {t('sidebar.episodes', { n: s.episodes.length })} · {t('sidebar.withNotes', { n: s.episodes.filter((e) => e.hasNotes).length })}{s.episodes.some((e) => e.hasQuiz) ? ` · ${t('quiz.badge')} ${s.episodes.filter((e) => e.hasQuiz).length}` : ''}</p>
-                      <p className="text-sm leading-relaxed text-muted-foreground">{s.series.description[lang]}</p>
-                      <span className="mt-auto inline-flex items-center gap-1 pt-1 text-sm font-medium text-primary">{t('series.open')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" /></span>
-                    </CardContent>
-                  </Card>
-                </Link>
-              ))}
-            </div>
-          </section>
-        )}
+          </div>
+        </section>
       </main>
       <SiteFooter />
       {timeline && withTimeline && <TimelineDialog index={withTimeline} activeId={getLast()?.slug === withTimeline.series.slug ? getLast()!.ep : ''} onSelect={(id) => navigate(epPath(withTimeline.series.slug, id))} onClose={() => setTimeline(false)} />}
