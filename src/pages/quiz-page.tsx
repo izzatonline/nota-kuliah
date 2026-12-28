@@ -123,6 +123,7 @@ export function QuizPage() {
             take={epId ? undefined : seriesTake}
             timed={!epId && mode === 'challenge' ? CHALLENGE_SECONDS : undefined}
             back={back}
+            slug={slug}
             extra={
               !epId && index ? (
                 <div className="space-y-4">
