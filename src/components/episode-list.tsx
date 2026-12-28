@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Heart, Home, Search, Trophy, Check, BookOpen, ArrowLeft } from 'lucide-react'
+import { Heart, Home, Search, Trophy, Check, BookOpen, ArrowLeft, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { NKMark } from '@/components/brand'
 import {
@@ -56,12 +56,12 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
           </div>
         </Link>
         <div className="space-y-3 group-data-[collapsible=icon]:hidden short:space-y-2">
-          <div className="rounded-lg border bg-card px-3 py-2 short:hidden">
-            <p className="text-sm font-medium leading-snug">{index.series.title}</p>
+          <Link to={`/${index.series.slug}`} onClick={() => setOpenMobile(false)} title={t('series.all')} className="block rounded-lg border bg-card px-3 py-2 outline-none transition-colors hover:border-primary/40 hover:bg-accent/50 focus-visible:ring-2 focus-visible:ring-sidebar-ring short:hidden">
+            <p className="flex items-center justify-between gap-2 text-sm font-medium leading-snug">{index.series.title} <ArrowRight className="size-3.5 shrink-0 text-muted-foreground" aria-hidden /></p>
             <p className="text-xs text-muted-foreground">
               {index.series.speaker} · {finished > 0 ? t('progress.series', { done: finished, n: index.episodes.length }) : `${t('sidebar.episodes', { n: index.episodes.length })} · ${t('sidebar.withNotes', { n: withNotes })}`}
             </p>
-          </div>
+          </Link>
           {onOpenTimeline && (
             <TimelineButton
               className="w-full"
@@ -181,7 +181,7 @@ export function EpisodeSidebar({ index, activeId, onSelect, onOpenTimeline, quiz
 }
 
 /** Shown in the sidebar when an episode has a quiz: a tick once it was passed, else the best score. */
-function QuizBadge({ slug, epId }: { slug: string; epId: string }) {
+export function QuizBadge({ slug, epId }: { slug: string; epId: string }) {
   const { t } = useT()
   const rec = getRecord(quizKey(slug, epId))
   return (
