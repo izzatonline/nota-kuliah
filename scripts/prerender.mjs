@@ -72,9 +72,11 @@ function page({ path, title, description, body, index = true, jsonLd = [], image
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`)
     .replace('</head>', `    ${head}\n  </head>`)
     .replace('<div id="root"></div>', `<div id="root"><main style="max-width:44rem;margin:0 auto;padding:1.5rem 1rem;font-family:system-ui,sans-serif">${body}</main></div>`)
-  const dir = path === '/' ? dist : join(dist, path)
-  mkdirSync(dir, { recursive: true })
-  writeFileSync(join(dir, 'index.html'), html)
+  // doa.html, not doa/index.html: Cloudflare Pages serves the first at /doa, but redirects /doa to /doa/ for the
+  // second, and then the sitemap and canonical addresses would all be redirects.
+  const file = join(dist, path === '/' ? 'index.html' : `${path}.html`)
+  mkdirSync(dirname(file), { recursive: true })
+  writeFileSync(file, html)
 }
 
 const entries = [] // for the sitemap
