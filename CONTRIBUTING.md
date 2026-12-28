@@ -42,7 +42,10 @@ Hadith text marked as unverified must be checked against a hadith source before 
 ## Verifying hadith
 
 The list of hadith still to check is [docs/hadith-review.md](docs/hadith-review.md). Regenerate it with
-`python3 scripts/hadith_checklist.py`. For each entry:
+`python3 scripts/hadith_checklist.py`. For a teacher who checks on paper, `python3 scripts/hadith_review_pack.py`
+writes the same entries (and the approximate timeline years) to the git-ignored `private/hadith-review-pack.html`:
+open it in a browser and print it on A4. Each printed entry carries its `series/episode/hadith` id, so the marks
+can be entered back here. For each entry:
 
 1. Find the hadith on [sunnah.com](https://sunnah.com) (or [dorar.net](https://dorar.net) for the Arabic and its ruling).
    The "Semak" line has search links to start from. They are searches, not answers.

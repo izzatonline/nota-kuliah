@@ -66,6 +66,7 @@ def unverified():
         for notes_file in index_file.parent.glob("*/notes.json"):
             notes = json.loads(notes_file.read_text())
             notes["_english"] = english_translations(notes_file)
+            notes["_slug"] = index_file.parent.name
             found.append(notes)
         for notes in sorted(found, key=lambda n: order.get(n["id"], 999)):
             for d in notes.get("dalil", []):
