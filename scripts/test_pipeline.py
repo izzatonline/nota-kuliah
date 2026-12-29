@@ -80,6 +80,22 @@ class TranscriptCheckTests(unittest.TestCase):
         self.assertTrue(any("gap" in p for p in pipeline.check_transcript(gap, 420)))
 
 
+class MisreadCapitalITests(unittest.TestCase):
+    def test_puts_back_the_capital_i(self):
+        self.assertEqual(pipeline.fix_misread_i("(laitu) kebiasaan aman"), ("(Iaitu) kebiasaan aman", ["laitu"]))
+        self.assertEqual(pipeline.fix_misread_i("yatim piatu, lalu la memberikan"), ("yatim piatu, lalu Ia memberikan", ["la"]))
+        self.assertEqual(pipeline.fix_misread_i("lalah Tuhan Nabi lbrahim"), ("Ialah Tuhan Nabi Ibrahim", ["lalah", "lbrahim"]))
+
+    def test_leaves_real_words_alone(self):
+        for text in ("lalu lain lagi, laki-laki yang lalai", "la'nat", "Allah, malaikat dan kalam", "Ia berkata: Iaitu"):
+            self.assertEqual(pipeline.fix_misread_i(text), (text, []))
+
+    def test_the_stored_translations_have_no_misread_capital_i(self):
+        cache = json.loads(pipeline.QURAN_CACHE.read_text())
+        bad = {ref: found for ref, v in cache.items() if (found := pipeline.fix_misread_i(v["translation"])[1])}
+        self.assertEqual(bad, {})
+
+
 class HelperTests(unittest.TestCase):
     def test_video_id_from_a_url_and_a_bare_id(self):
         self.assertEqual(pipeline.video_id("https://www.youtube.com/watch?v=NszXGwmnv-I&list=PL1"), "NszXGwmnv-I")

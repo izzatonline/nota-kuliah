@@ -440,6 +440,22 @@ def strip_bismillah(ref, arabic):
     return arabic
 
 
+# The ms.basmeih edition stores some capital "I" as a lowercase "l": "(laitu)" for "(Iaitu)", "lalu la" for "lalu Ia".
+# No Malay word starts with "l" and a consonant, and "la" alone is not a Malay word, so these are safe to put right.
+MISREAD_I = re.compile(r"(?<![A-Za-z'’\-])l(?=(?:a|aitu|aitulah|alah|anya)(?![A-Za-z'’\-])|[b-df-hj-np-tv-z])")
+
+
+def fix_misread_i(text):
+    """Put back a capital I that the translation source stores as a lowercase l. Returns the text and the words changed."""
+    found = []
+
+    def put_back(m):
+        found.append(re.match(r"\w+", text[m.start():]).group())
+        return "I"
+
+    return MISREAD_I.sub(put_back, text), found
+
+
 def fetch_quran(refs):
     cache = json.loads(QURAN_CACHE.read_text()) if QURAN_CACHE.exists() else {}
     for ref, verse in cache.items():  # entries cached before the Bismillah was stripped
@@ -453,6 +469,9 @@ def fetch_quran(refs):
             a, m = data["quran-uthmani"], data["ms.basmeih"]
             cache[ref] = {"surah": a["surah"]["englishName"], "surahArabic": a["surah"]["name"], "ayah": a["numberInSurah"],
                           "arabic": strip_bismillah(ref, a["text"]), "translation": m["text"]}
+            cache[ref]["translation"], misread = fix_misread_i(m["text"])
+            if misread:
+                print(f"  Quran {ref}: put back a capital I in {', '.join(misread)}; check the translation")
         except Exception as e:  # offline or bad reference: keep going, flagged later
             print(f"  could not fetch Quran {ref}: {e}")
     if missing:
