@@ -2,7 +2,8 @@
 
 Usage: python3 scripts/build_index.py <slug> <playlist-url> [--title T] [--speaker S]
 
-Existing values are kept when re-run: the series description, and each episode's `notesAddedAt`.
+Existing values are kept when re-run: the series description and `channelUrl`, and each episode's `notesAddedAt` and
+`uploadedAt`. A playlist listing does not carry upload dates, so run scripts/upload_dates.py afterwards to fill in new ones.
 An episode is marked `hasQuiz` when its quiz.json exists, and `hasNotes` when public/series/<slug>/<id>/notes.json exists, where <id> is ep<number>,
 the surah name for a standalone surah lecture, or prolog-<video id> for other episodes without a number.
 """
@@ -34,6 +35,7 @@ base.mkdir(parents=True, exist_ok=True)
 path = base / "index.json"
 old = json.loads(path.read_text()) if path.exists() else {"series": {}, "episodes": []}
 added = {e["youtubeId"]: e.get("notesAddedAt") for e in old["episodes"]}
+uploaded = {e["youtubeId"]: e.get("uploadedAt") for e in old["episodes"]}
 
 out = subprocess.run(
     ["yt-dlp", "--flat-playlist", "--print", "%(id)s|%(title)s|%(duration)s|%(view_count)s", args.playlist],
@@ -67,6 +69,8 @@ for line in out:
         entry["hasQuiz"] = True
     if has_notes and added.get(vid):
         entry["notesAddedAt"] = added[vid]
+    if uploaded.get(vid):
+        entry["uploadedAt"] = uploaded[vid]
     episodes.append(entry)
 
 episodes.reverse()  # playlist is newest first
@@ -77,6 +81,7 @@ series = {
     "title": args.title,
     "speaker": args.speaker,
     "playlist": args.playlist,
+    **({"channelUrl": old["series"]["channelUrl"]} if old["series"].get("channelUrl") else {}),
     "description": old["series"].get("description", {"ms": "", "en": ""}),
 }
 path.write_text(json.dumps({"series": series, "episodes": episodes}, ensure_ascii=False, indent=1))

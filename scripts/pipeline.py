@@ -28,7 +28,7 @@ import sys
 import tempfile
 import unicodedata
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -142,6 +142,24 @@ def cmd_model(_args):
 
 
 # -------------------------------------------------------------------- fetch
+def video_info(vid):
+    """What YouTube says about one video, as yt-dlp reads it. Nothing is downloaded."""
+    return json.loads(run(["yt-dlp", "--no-playlist", "--skip-download", "--dump-single-json", f"https://www.youtube.com/watch?v={vid}"],
+                          capture_output=True, text=True).stdout)
+
+
+def uploaded_at(info):
+    """When the video went up, as ISO 8601 in UTC, for the uploadDate that Google asks for in video structured data.
+
+    yt-dlp's `timestamp` is the exact moment; `upload_date` (YYYYMMDD) is only the day, so it is the fallback and
+    is written as a plain date, with no time made up. None when YouTube gives neither.
+    """
+    if info.get("timestamp"):
+        return datetime.fromtimestamp(int(info["timestamp"]), timezone.utc).isoformat(timespec="seconds")
+    day = info.get("upload_date") or ""
+    return f"{day[:4]}-{day[4:6]}-{day[6:]}" if re.fullmatch(r"\d{8}", day) else None
+
+
 def stage_fetch(target, args):
     need("yt-dlp", "brew install yt-dlp")
     need("ffmpeg", "brew install ffmpeg")
@@ -149,8 +167,7 @@ def stage_fetch(target, args):
     if workdir is None:
         vid = video_id(target)
         log(f"reading video info for {vid}")
-        info = json.loads(run(["yt-dlp", "--no-playlist", "--dump-single-json", f"https://www.youtube.com/watch?v={vid}"],
-                              capture_output=True, text=True).stdout)
+        info = video_info(vid)
         m = re.match(r"^Ep\s*(\d+)", info["title"])
         workdir = PRIVATE / (args.id or episode_id(info["title"], vid))
         workdir.mkdir(parents=True, exist_ok=True)
@@ -161,7 +178,9 @@ def stage_fetch(target, args):
             "rawTitle": info["title"],
             "title": clean_title(info["title"]),
             "channel": info.get("channel") or info.get("uploader"),
+            "channelUrl": info.get("channel_url"),
             "duration": int(info["duration"]),
+            "uploadedAt": uploaded_at(info),
         }
         (workdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     meta = load_meta(workdir)
@@ -652,10 +671,18 @@ def update_index(meta, notes):
         index["episodes"].append({"id": meta["id"], "youtubeId": meta["youtubeId"], "number": n, "title": meta["title"],
                                   "season": 2 if (n or 0) >= 18 else 1, "duration": meta["duration"], "views": None,
                                   "hasNotes": True, "notesAddedAt": datetime.now().isoformat(timespec="seconds")})
+        ep = index["episodes"][-1]
         index["episodes"].sort(key=lambda e: (e["season"], -1 if e["number"] is None else e["number"]))
     else:
         ep["hasNotes"] = True
         ep["notesAddedAt"] = datetime.now().isoformat(timespec="seconds")
+    # The video's own upload date and channel, for the structured data scripts/prerender.mjs writes.
+    if meta.get("uploadedAt"):
+        ep["uploadedAt"] = meta["uploadedAt"]
+    elif not ep.get("uploadedAt"):
+        log("no upload date for this video: run python3 scripts/upload_dates.py")
+    if meta.get("channelUrl"):
+        index["series"].setdefault("channelUrl", meta["channelUrl"])
     path.write_text(json.dumps(index, ensure_ascii=False, indent=1))
 
 
