@@ -76,6 +76,13 @@ This also records YouTube view counts, which the landing page uses for "most wat
 python3 scripts/build_index.py sirah-impak-sosial "https://www.youtube.com/playlist?list=PLAYLIST_ID"
 ```
 
+A playlist listing has no upload dates. The episode pages give Google each video's upload date and the channel's address
+(video structured data), so fill them in afterwards. They come from YouTube's own metadata, read with `yt-dlp`:
+
+```bash
+python3 scripts/upload_dates.py          # every series; only episodes that have no date yet
+```
+
 
 ## Add a quiz
 

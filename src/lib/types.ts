@@ -9,9 +9,11 @@ export type Episode = {
   hasNotes: boolean
   hasQuiz?: boolean
   notesAddedAt?: string
+  /** When the video went up on YouTube, ISO 8601, from the video's own metadata. */
+  uploadedAt?: string
 }
 export type SeriesIndex = {
-  series: { slug: string; title: string; speaker: string; playlist: string; description: { ms: string; en: string } }
+  series: { slug: string; title: string; speaker: string; playlist: string; channelUrl?: string; description: { ms: string; en: string } }
   episodes: Episode[]
 }
 

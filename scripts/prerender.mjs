@@ -80,6 +80,7 @@ function page({ path, title, description, body, index = true, jsonLd = [], image
 }
 
 const entries = [] // for the sitemap
+const missingVideoData = [] // episode pages whose video has no upload date or channel address
 
 const seriesSlugs = read('series/index.json').series
 const all = seriesSlugs.map((slug) => ({ slug, ...read(`series/${slug}/index.json`) }))
@@ -272,6 +273,7 @@ for (const s of all) {
       })
     } else {
       const n = read(`series/${slug}/${e.id}/notes.json`)
+      if (!e.uploadedAt || !series.channelUrl) missingVideoData.push(path)
       const image = await og(`${slug}/${e.id}`, { kicker: `${series.title} · ${label(e)}`, title: n.title, foot: series.speaker })
       page({
         image,
@@ -298,11 +300,14 @@ for (const s of all) {
             isBasedOn: {
               '@type': 'VideoObject',
               name: n.title,
+              description: clip(n.summary, 300),
+              // Google will not show a video without uploadDate. It is the video's own date on YouTube.
+              ...(e.uploadedAt && { uploadDate: e.uploadedAt }),
               url: `https://www.youtube.com/watch?v=${e.youtubeId}`,
               embedUrl: `https://www.youtube.com/embed/${e.youtubeId}`,
               thumbnailUrl: `https://i.ytimg.com/vi/${e.youtubeId}/hqdefault.jpg`,
               ...(e.duration && { duration: isoDuration(e.duration) }),
-              creator: { '@type': 'Person', name: n.speaker },
+              creator: { '@type': 'Person', name: n.speaker, ...(series.channelUrl && { url: series.channelUrl }) },
             },
           },
           crumbs([[NAME, '/'], [series.title, `/${slug}`], [`${label(e)}: ${n.title}`, path]]),
@@ -324,4 +329,6 @@ writeFileSync(
 )
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
 
+if (missingVideoData.length)
+  console.warn(`WARNING: no video upload date or channel address for ${missingVideoData.join(', ')}. Run: python3 scripts/upload_dates.py`)
 console.log(`prerendered ${pages} pages, ${entries.length} in sitemap.xml, ${ogCount} share images`)

@@ -293,5 +293,28 @@ class AssembleTests(unittest.TestCase):
         self.assertNotIn("careNote", plain)
 
 
+class VideoDataTests(unittest.TestCase):
+    """The upload date and channel address that the video structured data needs (scripts/prerender.mjs)."""
+
+    def test_uploaded_at_is_iso_8601_in_utc(self):
+        self.assertEqual(pipeline.uploaded_at({"timestamp": 1726050069, "upload_date": "20240911"}), "2024-09-11T10:21:09+00:00")
+
+    def test_uploaded_at_falls_back_to_the_day_and_never_makes_one_up(self):
+        self.assertEqual(pipeline.uploaded_at({"upload_date": "20240911"}), "2024-09-11")
+        self.assertIsNone(pipeline.uploaded_at({}))
+        self.assertIsNone(pipeline.uploaded_at({"upload_date": "NA"}))
+
+    def test_every_episode_has_an_upload_date_and_every_series_a_channel(self):
+        from datetime import datetime
+        series = Path(__file__).resolve().parent.parent / "public/series"
+        for slug in json.loads((series / "index.json").read_text())["series"]:
+            index = json.loads((series / slug / "index.json").read_text())
+            self.assertRegex(index["series"].get("channelUrl", ""), r"^https://www\.youtube\.com/", slug)
+            for e in index["episodes"]:
+                with self.subTest(f"{slug}/{e['id']}"):
+                    self.assertIn("uploadedAt", e, "run python3 scripts/upload_dates.py")
+                    self.assertIsNotNone(datetime.fromisoformat(e["uploadedAt"]).tzinfo)
+
+
 if __name__ == "__main__":
     unittest.main()
